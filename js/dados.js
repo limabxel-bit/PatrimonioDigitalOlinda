@@ -3,7 +3,8 @@ const cache = new Map();
 
 export function carregar(nome) {
   if (!cache.has(nome)) {
-    const p = fetch(`dados/${nome}.json`).then((r) => {
+    // "no-cache": o navegador sempre confere com o servidor se há versão nova dos dados.
+    const p = fetch(`dados/${nome}.json`, { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error(`Não foi possível carregar dados/${nome}.json (${r.status})`);
       return r.json();
     });
