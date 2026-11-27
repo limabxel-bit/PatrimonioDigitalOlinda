@@ -150,7 +150,6 @@
       "subtitulo": "Igreja e mosteiro beneditino",
       "tipo": "igrejas",
       "destaque": true,
-      "confirmar": "Confirme se a foto do projeto é mesmo do Mosteiro de São Bento.",
       "resumo": "Mosteiro beneditino com altar-mor em talha dourada; abrigou o primeiro curso de Direito de Olinda.",
       "fatos": [
         {
@@ -832,7 +831,6 @@
       "nome": "Ladeira da Misericórdia",
       "tipo": "ladeiras",
       "destaque": true,
-      "confirmar": "Confirme se as fotos do projeto são da Ladeira da Misericórdia.",
       "resumo": "Ladeira íngreme de pedra que sobe até a Igreja da Misericórdia.",
       "texto": [
         "Uma das ladeiras mais íngremes e conhecidas de Olinda. Calçada de pedra, com escadarias nas laterais, sobe entre casas coloridas até a Igreja da Misericórdia, perto do Alto da Sé.",

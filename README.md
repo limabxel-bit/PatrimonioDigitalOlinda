@@ -79,6 +79,5 @@ HTML, CSS e JavaScript puros (módulos ES), sem compilação. Mapa com [Leaflet]
 ## A definir
 
 - Instituição, curso e equipe do projeto de extensão (página Sobre).
-- Confirmar as fotos marcadas com aviso (Mosteiro de São Bento e Ladeira da Misericórdia).
 - Localização da Casa dos Bonecos Gigantes no mapa.
 - Área de administração para editar o conteúdo (talvez no futuro).
