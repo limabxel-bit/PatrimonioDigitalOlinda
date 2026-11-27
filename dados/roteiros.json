@@ -1,0 +1,69 @@
+{
+  "itens": [
+    {
+      "id": "igrejas-do-alto",
+      "nome": "Igrejas e mirantes do alto",
+      "cor": "#2b6cb0",
+      "duracao": "cerca de 2 horas",
+      "nivel": "Subidas moderadas",
+      "resumo": "Do Carmo ao Alto da Sé, passando pelas igrejas mais antigas e pelos melhores mirantes.",
+      "dicas": [
+        "Vá de manhã cedo ou no fim da tarde: o sol é forte nas ladeiras.",
+        "Use calçado confortável; as ruas são de pedra.",
+        "Confira os horários de visita das igrejas antes de ir."
+      ],
+      "paradas": [
+        { "id": "igreja-do-carmo", "nota": "Comece pela colina do Carmo, perto da praia." },
+        { "id": "convento-de-sao-francisco", "nota": "Reserve tempo para os azulejos do claustro." },
+        { "id": "igreja-da-graca" },
+        { "id": "se-de-olinda" },
+        { "id": "alto-da-se", "nota": "Pare no mirante e prove uma tapioca." },
+        { "id": "museu-de-arte-sacra" },
+        { "id": "igreja-da-misericordia", "nota": "Termine descendo a Ladeira da Misericórdia." }
+      ]
+    },
+    {
+      "id": "casarios-e-ladeiras",
+      "nome": "Casarios e ladeiras",
+      "cor": "#d99a00",
+      "duracao": "cerca de 1h30",
+      "nivel": "Descidas e subidas curtas",
+      "resumo": "Desça da Misericórdia pelas ruas mais coloridas, com ateliês e casas antigas.",
+      "dicas": [
+        "Os ateliês da Rua do Amparo costumam abrir à tarde.",
+        "Olhe para cima: os detalhes das fachadas estão nas platibandas e nos balcões."
+      ],
+      "paradas": [
+        { "id": "igreja-da-misericordia" },
+        { "id": "ladeira-da-misericordia" },
+        { "id": "quatro-cantos" },
+        { "id": "sobrado-mourisco", "nota": "Repare no balcão de muxarabis." },
+        { "id": "rua-do-amparo" },
+        { "id": "igreja-do-amparo" },
+        { "id": "igreja-do-rosario-dos-pretos" },
+        { "id": "igreja-sao-joao-batista-dos-militares" }
+      ]
+    },
+    {
+      "id": "cultura-e-varadouro",
+      "nome": "Cultura, mercados e museus",
+      "cor": "#c8553d",
+      "duracao": "cerca de 2h30",
+      "nivel": "Leve, quase todo em descida",
+      "resumo": "Artesanato, mamulengo, arte contemporânea e o Mosteiro de São Bento, até o Varadouro.",
+      "dicas": [
+        "Os museus têm horários próprios e podem fechar às segundas.",
+        "O Mercado da Ribeira é um bom lugar para comprar lembranças."
+      ],
+      "paradas": [
+        { "id": "casario-rua-prudente-de-morais" },
+        { "id": "mercado-da-ribeira" },
+        { "id": "museu-do-mamulengo" },
+        { "id": "mac-pernambuco" },
+        { "id": "palacio-dos-governadores" },
+        { "id": "mosteiro-de-sao-bento", "nota": "Veja o altar-mor em talha dourada." },
+        { "id": "mercado-eufrasio-barbosa" }
+      ]
+    }
+  ]
+}

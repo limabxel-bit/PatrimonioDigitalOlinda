@@ -2,6 +2,83 @@
 
 Criado em 27/11/2026.
 
-Site sobre o patrimônio de Olinda (PE), cujo centro histórico é Patrimônio Mundial da UNESCO.
+Site do projeto de extensão **Patrimônio Digital de Olinda**, que mostra à população como é o Sítio Histórico de Olinda (PE), Patrimônio Mundial da UNESCO desde 1982. Público principal: turistas e escolas.
 
-> **Aviso:** as telas, o conteúdo e a tecnologia do site ainda serão definidos.
+Visual "casario colorido", com modo escuro automático e layout para computador e celular. Tudo em português.
+
+## O que tem
+
+- **Início:** capa com foto da Sé, números, destaques e atalhos.
+- **Patrimônio:** 26 lugares (igrejas e conventos, monumentos e espaços, casarios, ladeiras e ruas), com busca sem acento e filtro por tipo. Cada lugar tem página com fotos, fatos, texto, curiosidade, mapa e fontes.
+- **Mapa interativo:** todos os lugares no OpenStreetMap, com filtro por tipo e lista lateral.
+- **Roteiros:** 3 roteiros a pé com paradas numeradas no mapa, distância aproximada e dicas.
+- **Cultura:** carnaval, frevo, maracatu, bonecos gigantes, artesanato e arte de rua.
+- **Linha do tempo:** de 1535 a 2012.
+- **Galeria:** todas as fotos, com filtro por tema, opção "só fotos do projeto" e visualizador com crédito.
+- **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
+- **Para escolas:** 5 atividades para professores.
+- **Sobre:** o projeto, de onde vem o conteúdo e os créditos de todas as fotos.
+
+## Usar no computador
+
+Não precisa instalar nem compilar nada. Só é preciso abrir a pasta por um servidor local (abrir o `index.html` com dois cliques não funciona, porque o site lê os arquivos da pasta `dados/`):
+
+```bash
+python3 -m http.server 8080
+```
+
+Depois abra <http://localhost:8080>. O mapa, as fontes e as fotos do Wikimedia Commons precisam de internet.
+
+## Como editar o conteúdo
+
+Todo o conteúdo fica em arquivos JSON na pasta `dados/`, separado do código:
+
+| Arquivo | O que tem |
+| --- | --- |
+| `dados/patrimonio.json` | Tipos e lugares (texto, fatos, coordenadas, fotos, fontes) |
+| `dados/cultura.json` | Carnaval, frevo, maracatu, bonecos, artesanato, arte de rua |
+| `dados/roteiros.json` | Roteiros e as suas paradas (pelo `id` do lugar) |
+| `dados/linha-do-tempo.json` | Datas da linha do tempo |
+| `dados/acervo.json` | Links de documentos e acervos |
+| `dados/escolas.json` | Atividades para escolas |
+| `dados/galeria.json` | Fotos extras da galeria (paisagens etc.) |
+
+### Fotos
+
+Cada foto é de um destes dois jeitos:
+
+- **Foto do projeto:** `{ "arquivo": "img/fotos/nome", "legenda": "...", "autor": "Acervo do projeto" }`. Coloque duas versões na pasta `img/fotos/`: `nome.jpg` (até 1600 px) e `nome-p.jpg` (até 640 px).
+- **Foto do Wikimedia Commons:** `{ "commons": "Nome do arquivo.jpg", "legenda": "..." }`. Depois rode `npm run creditos` para preencher autor e licença automaticamente.
+
+Um lugar com o campo `"confirmar"` mostra um aviso amarelo na página. Apague o campo depois de conferir.
+
+### Conferir antes de publicar
+
+```bash
+npm test
+```
+
+Os testes conferem os dados (ids, coordenadas dentro de Olinda, paradas dos roteiros, fotos que existem, créditos) e as funções do site.
+
+## Publicar na internet (GitHub Pages)
+
+1. Envie o repositório para o GitHub.
+2. Em **Settings → Pages**, escolha **Deploy from a branch**, ramo `main`, pasta `/ (root)`.
+3. O site fica em `https://<usuário>.github.io/PatrimonioDigitalOlinda/`.
+
+## Tecnologia
+
+HTML, CSS e JavaScript puros (módulos ES), sem compilação. Mapa com [Leaflet](https://leafletjs.com) e [OpenStreetMap](https://www.openstreetmap.org). Fontes Fraunces e Nunito (Google Fonts).
+
+## Créditos
+
+- Fotos do acervo do projeto e do [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Olinda) (autor e licença em cada foto e na página Sobre).
+- Mapas © colaboradores do OpenStreetMap (ODbL).
+- Textos da equipe do projeto, com base em fontes públicas citadas em cada página. **Os textos ainda estão em revisão.**
+
+## A definir
+
+- Instituição, curso e equipe do projeto de extensão (página Sobre).
+- Confirmar as fotos marcadas com aviso (Mosteiro de São Bento e Ladeira da Misericórdia).
+- Localização da Casa dos Bonecos Gigantes no mapa.
+- Área de administração para editar o conteúdo (talvez no futuro).

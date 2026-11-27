@@ -1,0 +1,198 @@
+{
+  "itens": [
+    {
+      "id": "carnaval",
+      "nome": "Carnaval de Olinda",
+      "resumo": "Carnaval de rua, gratuito, que toma conta das ladeiras.",
+      "texto": [
+        "O carnaval de Olinda é feito na rua e de graça: blocos, troças, clubes, orquestras de frevo, maracatus e bonecos gigantes sobem e descem as ladeiras do sítio histórico.",
+        "A festa oficial vai do sábado de Zé Pereira à Quarta-feira de Cinzas, mas as prévias animam as ruas durante semanas antes."
+      ],
+      "fotos": [
+        {
+          "commons": "2023-02-19 Carnaval de Olinda (Polo Erasto Vasconcelos) 12.jpg",
+          "legenda": "Carnaval de Olinda em 2023",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Carnaval de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "frevo",
+      "nome": "Frevo",
+      "resumo": "Música e dança pernambucanas, patrimônio imaterial da humanidade.",
+      "fatos": [
+        {
+          "rotulo": "IPHAN",
+          "valor": "Patrimônio Cultural Imaterial do Brasil (2007)"
+        },
+        {
+          "rotulo": "UNESCO",
+          "valor": "Patrimônio Cultural Imaterial da Humanidade (2012)"
+        }
+      ],
+      "texto": [
+        "O frevo nasceu no fim do século XIX nas ruas do Recife e de Olinda, misturando marchas, maxixe e os movimentos da capoeira. A palavra vem de \"ferver\": a música é rápida e a dança, cheia de saltos e passos acrobáticos.",
+        "Os passistas dançam com pequenas sombrinhas coloridas. As orquestras de metais e percussão acompanham os blocos pelas ladeiras."
+      ],
+      "fotos": [
+        {
+          "commons": "Frevo dancers - Olinda, Pernambuco, Brazil.jpg",
+          "legenda": "Passistas de frevo em Olinda",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Frevo (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Frevo"
+        },
+        {
+          "titulo": "Frevo na lista da UNESCO",
+          "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+        }
+      ]
+    },
+    {
+      "id": "maracatu",
+      "nome": "Maracatu",
+      "resumo": "Cortejos de origem afro-brasileira, com batuque, reis, rainhas e caboclos de lança.",
+      "texto": [
+        "O maracatu nação (de baque virado) tem raízes nas coroações de reis e rainhas negros do período colonial. O cortejo leva rei, rainha, damas do paço com a boneca calunga e um batuque forte de alfaias, caixas e gonguês.",
+        "O maracatu rural (de baque solto) vem da Zona da Mata de Pernambuco e é conhecido pelos caboclos de lança, com golas bordadas e cabeleiras coloridas.",
+        "Os dois tipos foram registrados pelo IPHAN como patrimônio cultural imaterial do Brasil."
+      ],
+      "fotos": [
+        {
+          "commons": "Maracatu Nação.jpg",
+          "legenda": "Maracatu nação",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Maracatu rural - Olinda-PE.jpg",
+          "legenda": "Maracatu rural em Olinda",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Maracatu (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Maracatu"
+        }
+      ]
+    },
+    {
+      "id": "bonecos-gigantes",
+      "nome": "Bonecos gigantes",
+      "resumo": "Homem da Meia-Noite, Mulher do Dia, Menino da Tarde e centenas de outros bonecos.",
+      "fatos": [
+        {
+          "rotulo": "Origem",
+          "valor": "Belém do São Francisco (PE), em 1919, por Gumercindo Pires"
+        },
+        {
+          "rotulo": "Em Olinda",
+          "valor": "Desde o início dos anos 1930"
+        },
+        {
+          "rotulo": "Primeiro boneco",
+          "valor": "Homem da Meia-Noite, criado em 1932"
+        }
+      ],
+      "texto": [
+        "A tradição dos bonecos gigantes nasceu em Belém do São Francisco (PE), criada em 1919 por Gumercindo Pires, e chegou a Olinda no início dos anos 1930. Desde então, personagens como o Homem da Meia-Noite, a Mulher do Dia e o Menino da Tarde, este último idealizado pelo artista plástico Silvio Botelho, tornaram-se símbolos do carnaval olindense.",
+        "Hoje há bonecos que retratam de personalidades históricas a celebridades atuais. Fora do carnaval, eles ficam expostos na Casa dos Bonecos Gigantes."
+      ],
+      "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
+      "fotos": [
+        {
+          "commons": "Encontro dos Bonecos Gigantes 04.jpg",
+          "legenda": "Encontro dos Bonecos Gigantes",
+          "autor": "Carnaval de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Homem da Meia Noite - Carnaval 2010 (4357228562).jpg",
+          "legenda": "O Homem da Meia-Noite no carnaval de 2010",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "arquivo": "img/fotos/casa-dos-bonecos",
+          "legenda": "Casa dos Bonecos Gigantes e Mirins de Olinda",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "patrimonio": "casa-dos-bonecos-gigantes",
+      "fontes": [
+        {
+          "titulo": "Carnaval de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "artesanato",
+      "nome": "Artesanato",
+      "resumo": "Miniaturas do casario, sombrinhas de frevo, bonecos e pinturas nas ruas e feiras.",
+      "texto": [
+        "No Alto da Sé, no Mercado da Ribeira e pelas calçadas do sítio histórico, artesãos vendem miniaturas do casario e das igrejas pintadas em madeira, quadrinhos com as fachadas coloridas, sombrinhas de frevo, pulseiras e bonecos.",
+        "Na Rua do Amparo e nas ruas próximas há ateliês de pintores, escultores e gravadores."
+      ],
+      "fotos": [
+        {
+          "arquivo": "img/fotos/artesanato-de-rua-2",
+          "legenda": "Miniaturas do casario pintadas em madeira e sombrinhas de frevo",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "arquivo": "img/fotos/artesanato-de-rua-1",
+          "legenda": "Banca de artesanato no sítio histórico",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda",
+          "url": "https://www.olinda.pe.gov.br"
+        }
+      ]
+    },
+    {
+      "id": "arte-de-rua",
+      "nome": "Arte de rua",
+      "resumo": "Murais e grafites que trazem o carnaval e o amor pela cidade para os muros.",
+      "texto": [
+        "Os muros de Olinda também contam a história da cidade. Murais e grafites retratam personagens do carnaval, como os mascarados, e declarações de amor à cidade, como o mural \"Olinda meu amor\"."
+      ],
+      "fotos": [
+        {
+          "arquivo": "img/fotos/mural-olinda-meu-amor-1",
+          "legenda": "Mural \"Olinda meu amor\" e figuras de mascarados",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "arquivo": "img/fotos/mural-olinda-meu-amor-2",
+          "legenda": "Detalhe do mural \"Olinda meu amor\"",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": []
+    }
+  ]
+}

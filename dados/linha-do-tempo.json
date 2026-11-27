@@ -1,0 +1,27 @@
+{
+  "itens": [
+    { "ano": "1535", "titulo": "Fundação", "texto": "Duarte Coelho, primeiro donatário da Capitania de Pernambuco, funda o povoado de Olinda.", "patrimonio": "alto-da-se" },
+    { "ano": "1537", "titulo": "Olinda vira vila", "texto": "Em 12 de março de 1537, o povoado é elevado a vila. A data é comemorada como aniversário da cidade." },
+    { "ano": "1540", "titulo": "Matriz de São Salvador", "texto": "Construção da igreja matriz que daria origem à Sé.", "patrimonio": "se-de-olinda" },
+    { "ano": "1585", "titulo": "Chegam os franciscanos", "texto": "Começa a construção do Convento de São Francisco, o primeiro da ordem no Brasil.", "patrimonio": "convento-de-sao-francisco" },
+    { "ano": "1613", "titulo": "Igreja do Amparo", "texto": "A Irmandade de Nossa Senhora do Amparo ergue a sua igreja.", "patrimonio": "igreja-do-amparo" },
+    { "ano": "1630", "titulo": "Invasão holandesa", "texto": "A Companhia das Índias Ocidentais toma Olinda." },
+    { "ano": "1631", "titulo": "O incêndio", "texto": "Os holandeses incendeiam Olinda e concentram o governo no Recife. Igrejas e casas são destruídas." },
+    { "ano": "1654", "titulo": "Expulsão dos holandeses", "texto": "Os portugueses retomam Pernambuco e começa a reconstrução da cidade." },
+    { "ano": "1676", "titulo": "Primeiro bispado", "texto": "O prédio da Câmara é doado ao primeiro bispo de Olinda e vira palácio episcopal; a matriz passa a ser a Sé.", "patrimonio": "museu-de-arte-sacra" },
+    { "ano": "1693", "titulo": "Mercado da Ribeira", "texto": "É erguido o Mercado da Ribeira.", "patrimonio": "mercado-da-ribeira" },
+    { "ano": "1710", "titulo": "Guerra dos Mascates", "texto": "Senhores de engenho de Olinda e comerciantes do Recife entram em conflito. Em 10 de novembro, no Senado da Câmara de Olinda, Bernardo Vieira de Melo faz um discurso que muitos consideram um primeiro grito de independência." },
+    { "ano": "1827", "titulo": "Recife vira capital", "texto": "O governo da província é transferido para o Recife e Olinda deixa de ser a capital de Pernambuco." },
+    { "ano": "1828", "titulo": "Curso de Direito", "texto": "Em 15 de maio, um dos dois primeiros cursos jurídicos do Brasil é inaugurado no Mosteiro de São Bento.", "patrimonio": "mosteiro-de-sao-bento" },
+    { "ano": "1932", "titulo": "Homem da Meia-Noite", "texto": "É criado o primeiro boneco gigante de Olinda, o Homem da Meia-Noite.", "cultura": "bonecos-gigantes" },
+    { "ano": "1974", "titulo": "Restauração da Sé", "texto": "Começa a grande obra de restauração da Sé, concluída em 1976.", "patrimonio": "se-de-olinda" },
+    { "ano": "1982", "titulo": "Patrimônio Mundial", "texto": "A UNESCO declara o Centro Histórico de Olinda Patrimônio Mundial." },
+    { "ano": "2006", "titulo": "Capital da Cultura", "texto": "Olinda é eleita a primeira Capital Brasileira da Cultura." },
+    { "ano": "2012", "titulo": "Frevo na UNESCO", "texto": "O frevo é reconhecido como Patrimônio Cultural Imaterial da Humanidade.", "cultura": "frevo" }
+  ],
+  "fontes": [
+    { "titulo": "Olinda (Wikipédia)", "url": "https://pt.wikipedia.org/wiki/Olinda" },
+    { "titulo": "Guerra dos Mascates (Wikipédia)", "url": "https://pt.wikipedia.org/wiki/Guerra_dos_Mascates" },
+    { "titulo": "UNESCO: Historic Centre of the Town of Olinda", "url": "https://whc.unesco.org/en/list/189" }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "extras": [
+    {
+      "arquivo": "img/fotos/mirante-olinda",
+      "legenda": "Mirante com o letreiro de Olinda e o Recife ao fundo",
+      "autor": "Acervo do projeto",
+      "tema": "Paisagens"
+    },
+    {
+      "arquivo": "img/fotos/mirante-placas",
+      "legenda": "Placas indicam Quatro Cantos, Carmo, São Bento, Sé, Amparo e Guadalupe",
+      "autor": "Acervo do projeto",
+      "tema": "Paisagens"
+    },
+    {
+      "arquivo": "img/fotos/vista-telhados-recife",
+      "legenda": "Telhados do sítio histórico com o Recife ao fundo",
+      "autor": "Acervo do projeto",
+      "tema": "Paisagens"
+    },
+    {
+      "commons": "Casario de Olinda - Pernambuco (3495280200).jpg",
+      "legenda": "Casario de Olinda",
+      "tema": "Casarios",
+      "autor": "andressavieira",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "commons": "Ladeira da Misericórdia - panoramio (1).jpg",
+      "legenda": "Ladeira da Misericórdia",
+      "tema": "Ladeiras e ruas",
+      "autor": "Prefeitura de Olinda",
+      "licenca": "CC BY-SA 3.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "commons": "13.02.24 - 35ª Desfile dos Bonecos Gigantes de Olinda (53526173247).jpg",
+      "legenda": "35º Desfile dos Bonecos Gigantes, 2024",
+      "tema": "Cultura",
+      "autor": "Prefeitura de Olinda",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "commons": "Frevo orchestra - Olinda, Pernambuco, Brazil.jpg",
+      "legenda": "Orquestra de frevo",
+      "tema": "Cultura",
+      "autor": "Prefeitura de Olinda",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ]
+}

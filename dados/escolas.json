@@ -1,0 +1,70 @@
+{
+  "introducao": "Sugestões de atividades para professores usarem o site em sala de aula ou numa visita ao sítio histórico. Adapte à idade da turma.",
+  "itens": [
+    {
+      "id": "caca-ao-patrimonio",
+      "titulo": "Caça ao patrimônio no mapa",
+      "publico": "Ensino fundamental (anos finais)",
+      "duracao": "1 aula",
+      "objetivo": "Reconhecer os principais monumentos e a sua localização.",
+      "passos": [
+        "Divida a turma em grupos e dê a cada grupo três monumentos.",
+        "No mapa interativo, cada grupo encontra os seus monumentos e anota o tipo e o século.",
+        "Os grupos apresentam e a turma monta um roteiro com todos os pontos."
+      ],
+      "link": "#/mapa"
+    },
+    {
+      "id": "linha-do-tempo-viva",
+      "titulo": "Linha do tempo viva",
+      "publico": "Ensino fundamental e médio",
+      "duracao": "1 a 2 aulas",
+      "objetivo": "Relacionar a história de Olinda com a história do Brasil.",
+      "passos": [
+        "Cada aluno recebe um ano da linha do tempo.",
+        "Pesquise o que acontecia no Brasil e no mundo nesse ano.",
+        "Monte com a turma um varal com as datas em ordem, ligando Olinda ao contexto maior."
+      ],
+      "link": "#/linha-do-tempo"
+    },
+    {
+      "id": "minha-fachada",
+      "titulo": "Desenhe uma fachada",
+      "publico": "Educação infantil e ensino fundamental",
+      "duracao": "1 aula",
+      "objetivo": "Observar elementos da arquitetura: portas, janelas, platibandas, telhados e cores.",
+      "passos": [
+        "Mostre as fotos do casario na galeria.",
+        "Peça que cada aluno desenhe uma fachada inventada, com os elementos observados.",
+        "Junte os desenhos lado a lado e forme uma rua colorida na parede da sala."
+      ],
+      "link": "#/galeria"
+    },
+    {
+      "id": "entrevista",
+      "titulo": "Quem guarda a memória",
+      "publico": "Ensino médio",
+      "duracao": "2 aulas e trabalho de campo",
+      "objetivo": "Valorizar o patrimônio imaterial e as pessoas que o mantêm vivo.",
+      "passos": [
+        "Prepare com a turma um roteiro de perguntas.",
+        "Entreviste um artesão, um músico de frevo ou maracatu, um bonequeiro ou um morador antigo (com autorização).",
+        "Transcreva trechos e, com permissão, envie ao projeto para o acervo."
+      ],
+      "link": "#/cultura"
+    },
+    {
+      "id": "ritmo",
+      "titulo": "Frevo e maracatu no corpo",
+      "publico": "Todas as idades",
+      "duracao": "1 aula",
+      "objetivo": "Conhecer os ritmos e as suas origens.",
+      "passos": [
+        "Leia com a turma os textos sobre frevo e maracatu.",
+        "Ouça exemplos dos dois ritmos e compare: andamento, instrumentos, dança.",
+        "Experimente passos simples de frevo e o baque do maracatu com palmas e objetos."
+      ],
+      "link": "#/cultura"
+    }
+  ]
+}

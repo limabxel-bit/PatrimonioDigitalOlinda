@@ -1,0 +1,889 @@
+{
+  "tipos": [
+    {
+      "id": "igrejas",
+      "nome": "Igrejas e conventos",
+      "cor": "#2b6cb0"
+    },
+    {
+      "id": "monumentos",
+      "nome": "Monumentos e espaços",
+      "cor": "#c8553d"
+    },
+    {
+      "id": "casarios",
+      "nome": "Casarios",
+      "cor": "#d99a00"
+    },
+    {
+      "id": "ladeiras",
+      "nome": "Ladeiras e ruas",
+      "cor": "#2e9e6b"
+    }
+  ],
+  "itens": [
+    {
+      "id": "se-de-olinda",
+      "nome": "Sé de Olinda",
+      "subtitulo": "Catedral de São Salvador do Mundo",
+      "tipo": "igrejas",
+      "destaque": true,
+      "resumo": "A igreja mais antiga da cidade, no ponto mais alto do sítio histórico.",
+      "fatos": [
+        {
+          "rotulo": "Construção",
+          "valor": "1540, como Matriz de São Salvador"
+        },
+        {
+          "rotulo": "Incêndio",
+          "valor": "Destruída pelos holandeses em 1631 e depois reerguida"
+        },
+        {
+          "rotulo": "Restauro",
+          "valor": "Grande obra de restauração entre 1974 e 1976"
+        }
+      ],
+      "texto": [
+        "A Sé fica no Alto da Sé, o ponto mais elevado do sítio histórico. Foi erguida originalmente em taipa como Matriz de São Salvador e se tornou catedral quando Olinda virou sede do primeiro bispado de Pernambuco, em 1676.",
+        "Como quase toda a cidade, foi incendiada durante a ocupação holandesa, em 1631, e reconstruída depois. Passou por várias reformas ao longo dos séculos; a fachada branca e ocre de hoje, com duas torres, resulta da restauração feita na década de 1970.",
+        "Do adro da igreja se vê o mar, o casario e, ao fundo, os prédios do Recife."
+      ],
+      "lat": -8.0139,
+      "lon": -34.84914,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/se-de-olinda-1",
+          "legenda": "Fachada da Sé, vista do Alto da Sé",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "arquivo": "img/fotos/se-de-olinda-2",
+          "legenda": "A Sé e o cruzeiro do Alto da Sé",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Catedral de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Catedral_de_Olinda"
+        },
+        {
+          "titulo": "Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Olinda"
+        }
+      ]
+    },
+    {
+      "id": "alto-da-se",
+      "nome": "Alto da Sé",
+      "subtitulo": "Mirante histórico e religioso",
+      "tipo": "monumentos",
+      "destaque": true,
+      "resumo": "Largo no topo da colina, com mirante, artesanato e tapioqueiras.",
+      "fatos": [
+        {
+          "rotulo": "Origem",
+          "valor": "1535, com a fundação de Olinda por Duarte Coelho Pereira"
+        },
+        {
+          "rotulo": "No largo",
+          "valor": "Sé, Museu de Arte Sacra, Observatório e Caixa d'Água"
+        }
+      ],
+      "texto": [
+        "O Alto da Sé ocupa o ponto mais elevado do sítio histórico de Olinda e é considerado o marco de nascimento da cidade: foi ali que Duarte Coelho, ao avistar a paisagem em 1535, teria dado origem ao nome \"Olinda\". No local está a Catedral da Sé, o templo mais antigo da cidade, erguida originalmente em taipa e reconstruída após ser incendiada durante a invasão holandesa.",
+        "Hoje o largo reúne feira de artesanato, tapioqueiras tradicionais e um dos mirantes mais fotografados do Nordeste, com vista para o casario colonial e os arranha-céus do Recife ao fundo."
+      ],
+      "curiosidade": "Segundo a tradição local, é do Alto da Sé que nasceu o próprio nome da cidade: a exclamação \"Ó, linda situação para uma vila!\".",
+      "lat": -8.01356,
+      "lon": -34.85031,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/vista-telhados-recife",
+          "legenda": "Telhados do sítio histórico com o Recife ao fundo",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "commons": "Igreja de São Salvador do Mundo (Igreja da Sé) (8738837902).jpg",
+          "legenda": "Igreja da Sé no Alto da Sé",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Olinda"
+        }
+      ]
+    },
+    {
+      "id": "observatorio-alto-da-se",
+      "nome": "Observatório da Sé",
+      "subtitulo": "Torre com cúpula no Alto da Sé",
+      "tipo": "monumentos",
+      "resumo": "Torre cilíndrica com cúpula, um dos marcos visuais do largo da Sé.",
+      "texto": [
+        "A torre cilíndrica com cúpula metálica fica no largo do Alto da Sé, ao lado das barracas de tapioca e de artesanato e a poucos passos do mirante.",
+        "Com a Sé, o Palácio Episcopal e a Caixa d'Água, forma o conjunto de construções que se vê de longe no alto da colina."
+      ],
+      "lat": -8.01339,
+      "lon": -34.85087,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/observatorio-alto-da-se",
+          "legenda": "Observatório da Sé, no largo do Alto da Sé",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/#map=19/-8.01339/-34.85087"
+        }
+      ]
+    },
+    {
+      "id": "mosteiro-de-sao-bento",
+      "nome": "Mosteiro de São Bento",
+      "subtitulo": "Igreja e mosteiro beneditino",
+      "tipo": "igrejas",
+      "destaque": true,
+      "confirmar": "Confirme se a foto do projeto é mesmo do Mosteiro de São Bento.",
+      "resumo": "Mosteiro beneditino com altar-mor em talha dourada; abrigou o primeiro curso de Direito de Olinda.",
+      "fatos": [
+        {
+          "rotulo": "Ordem",
+          "valor": "Beneditinos, em Olinda desde o fim do século XVI"
+        },
+        {
+          "rotulo": "Curso de Direito",
+          "valor": "Inaugurado no mosteiro em 15 de maio de 1828"
+        }
+      ],
+      "texto": [
+        "Os monges beneditinos se instalaram em Olinda no fim do século XVI. O mosteiro foi incendiado pelos holandeses em 1631 e reconstruído nos séculos seguintes. A igreja é conhecida pelo altar-mor em talha dourada.",
+        "Em 15 de maio de 1828, o mosteiro recebeu a inauguração de um dos dois primeiros cursos jurídicos do Brasil, criados por decreto imperial em 1827. O curso funcionou em Olinda até ser transferido para o Recife, onde deu origem à Faculdade de Direito do Recife."
+      ],
+      "lat": -8.01989,
+      "lon": -34.85175,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/mosteiro-de-sao-bento",
+          "legenda": "Fachada da igreja do mosteiro",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "commons": "Mosteiro de São Bento - Olinda - Pernambuco - Brasil.jpg",
+          "legenda": "Vista aérea do mosteiro",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Basílica e Mosteiro de São Bento (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Bas%C3%ADlica_e_Mosteiro_de_S%C3%A3o_Bento"
+        },
+        {
+          "titulo": "Faculdade de Direito do Recife (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Faculdade_de_Direito_do_Recife"
+        }
+      ]
+    },
+    {
+      "id": "convento-de-sao-francisco",
+      "nome": "Convento de São Francisco",
+      "subtitulo": "Convento de Nossa Senhora das Neves",
+      "tipo": "igrejas",
+      "destaque": true,
+      "resumo": "Primeiro convento franciscano fundado no Brasil, famoso pelos azulejos do claustro.",
+      "fatos": [
+        {
+          "rotulo": "Construção inicial",
+          "valor": "A partir de 1585"
+        },
+        {
+          "rotulo": "Reconstrução",
+          "valor": "Depois dos danos da ocupação holandesa (1631)"
+        },
+        {
+          "rotulo": "Distinção",
+          "valor": "Primeiro convento franciscano fundado no Brasil"
+        },
+        {
+          "rotulo": "Azulejaria",
+          "valor": "16 painéis portugueses sobre a vida de São Francisco"
+        }
+      ],
+      "texto": [
+        "Erguido a partir de 1585 pelos frades franciscanos, o convento é considerado o primeiro do Brasil dedicado à ordem de São Francisco. Depois dos danos sofridos durante a dominação holandesa, foi reconstruído e ganhou as feições barrocas que conhecemos hoje.",
+        "O conjunto reúne a igreja de Nossa Senhora das Neves e três capelas: a do Capítulo, a de Sant'Ana e a de São Roque. No claustro, dezesseis painéis de azulejos portugueses narram, em cenas detalhadas, a vida e a morte de São Francisco de Assis."
+      ],
+      "curiosidade": "Os azulejos do claustro e das capelas são de origem portuguesa e estão entre os conjuntos de azulejaria colonial mais completos preservados no país.",
+      "lat": -8.01389,
+      "lon": -34.84737,
+      "fotos": [
+        {
+          "commons": "Convento de São Francisco - Olinda - Pernambuco - Brasil.jpg",
+          "legenda": "Convento de São Francisco",
+          "autor": "Valdiney Pimenta",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Convento de São Francisco (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Convento_de_S%C3%A3o_Francisco_(Olinda)"
+        }
+      ]
+    },
+    {
+      "id": "igreja-do-carmo",
+      "nome": "Igreja do Carmo",
+      "subtitulo": "Convento e Igreja de Nossa Senhora do Carmo",
+      "tipo": "igrejas",
+      "destaque": true,
+      "resumo": "Igreja carmelita de duas torres, no alto de uma colina gramada perto do mar.",
+      "texto": [
+        "Os frades carmelitas chegaram a Olinda no fim do século XVI, e a Igreja do Carmo é considerada uma das primeiras igrejas carmelitas do Brasil.",
+        "Fica no alto de uma colina gramada, de frente para a Praça do Carmo, perto da praia. A fachada tem duas torres com cúpulas e frontão recortado; ao lado, um cruzeiro de pedra marca o adro."
+      ],
+      "lat": -8.0175,
+      "lon": -34.8493,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/igreja-do-carmo",
+          "legenda": "Igreja do Carmo no alto da colina",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "commons": "Church of Carmel, Olinda20150715-DSC05360.JPG",
+          "legenda": "Fachada da Igreja do Carmo",
+          "autor": "Matti Blume",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja do Carmo de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_do_Carmo_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "igreja-da-misericordia",
+      "nome": "Igreja da Misericórdia",
+      "subtitulo": "Igreja de Nossa Senhora da Misericórdia",
+      "tipo": "igrejas",
+      "resumo": "Igreja da Santa Casa, no alto da ladeira que leva o seu nome.",
+      "texto": [
+        "Ligada à Santa Casa de Misericórdia, a igreja fica no alto da colina, perto do Alto da Sé, e dá nome à ladeira mais conhecida de Olinda.",
+        "Construída no século XVI, foi atingida pelo incêndio de 1631 e refeita depois. O interior guarda talha dourada e azulejos."
+      ],
+      "lat": -8.01302,
+      "lon": -34.85225,
+      "fotos": [
+        {
+          "commons": "Igreja da Misericórdia (3424232768).jpg",
+          "legenda": "Fachada da Igreja da Misericórdia",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja de Nossa Senhora da Misericórdia (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_da_Miseric%C3%B3rdia_(Olinda)"
+        }
+      ]
+    },
+    {
+      "id": "igreja-da-graca",
+      "nome": "Igreja da Graça",
+      "subtitulo": "Igreja de Nossa Senhora da Graça",
+      "tipo": "igrejas",
+      "resumo": "Igreja do antigo colégio dos jesuítas, hoje parte do Seminário de Olinda.",
+      "texto": [
+        "A igreja pertenceu ao colégio que os jesuítas mantiveram em Olinda desde o século XVI. Depois da expulsão da Companhia de Jesus, o conjunto passou a abrigar o Seminário de Olinda.",
+        "Fica entre o Alto da Sé e o Convento de São Francisco, numa das encostas voltadas para o mar."
+      ],
+      "lat": -8.01267,
+      "lon": -34.84809,
+      "fotos": [
+        {
+          "commons": "INSG02.jpg",
+          "legenda": "Igreja de Nossa Senhora da Graça",
+          "autor": "Ricardo André Frantz (User:Tetraktys)",
+          "licenca": "CC BY-SA 3.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja de Nossa Senhora da Graça (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_da_Gra%C3%A7a_(Olinda)"
+        }
+      ]
+    },
+    {
+      "id": "igreja-do-amparo",
+      "nome": "Igreja do Amparo",
+      "subtitulo": "Igreja de Nossa Senhora do Amparo",
+      "tipo": "igrejas",
+      "resumo": "Igreja de 1613 que dá nome à Rua do Amparo.",
+      "fatos": [
+        {
+          "rotulo": "Fundação",
+          "valor": "1613, pela Irmandade de Nossa Senhora do Amparo"
+        },
+        {
+          "rotulo": "Reconstrução",
+          "valor": "Incendiada em 1631, reconstruída em 1644"
+        }
+      ],
+      "texto": [
+        "Fundada pela irmandade dos homens pardos no início do século XVII, a igreja foi atingida pelos incêndios da ocupação holandesa e reconstruída depois.",
+        "É reconhecida pelas talhas douradas e imagens barrocas, e dá nome a uma das ruas mais conhecidas do sítio histórico."
+      ],
+      "lat": -8.01192,
+      "lon": -34.85357,
+      "fotos": [
+        {
+          "commons": "Igreja de Nossa Senhora do Amparo (3589937057).jpg",
+          "legenda": "Igreja do Amparo vista do alto",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja de Nossa Senhora do Amparo (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_do_Amparo_(Olinda)"
+        }
+      ]
+    },
+    {
+      "id": "igreja-do-rosario-dos-pretos",
+      "nome": "Igreja do Rosário dos Homens Pretos",
+      "subtitulo": "Igreja de Nossa Senhora do Rosário",
+      "tipo": "igrejas",
+      "resumo": "Igreja erguida por uma irmandade de homens negros, escravizados e libertos.",
+      "texto": [
+        "A igreja foi construída por uma irmandade de homens negros, escravizados e libertos, devotos de Nossa Senhora do Rosário.",
+        "No Brasil colonial, essas irmandades eram espaços de fé, de ajuda mútua e de organização da população negra. A igreja é um testemunho importante dessa história."
+      ],
+      "lat": -8.01005,
+      "lon": -34.85352,
+      "fotos": [
+        {
+          "commons": "Igreja do Rosário dos Homens Pretos (3597939043).jpg",
+          "legenda": "Igreja do Rosário dos Homens Pretos",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja de Nossa Senhora do Rosário dos Homens Pretos (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_do_Ros%C3%A1rio_dos_Homens_Pretos_(Olinda)"
+        }
+      ]
+    },
+    {
+      "id": "igreja-sao-joao-batista-dos-militares",
+      "nome": "Igreja de São João Batista dos Militares",
+      "tipo": "igrejas",
+      "resumo": "Pequena igreja que, segundo a tradição, escapou do incêndio de 1631.",
+      "texto": [
+        "Pequena igreja do período colonial, ligada à irmandade dos militares.",
+        "Segundo a tradição, foi a única igreja de Olinda que não foi destruída no incêndio provocado pelos holandeses em 1631."
+      ],
+      "lat": -8.01025,
+      "lon": -34.85489,
+      "fotos": [
+        {
+          "commons": "Igreja de São João Batista dos Militares (3424245200).jpg",
+          "legenda": "Igreja de São João Batista dos Militares",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Igreja de São João Batista dos Militares (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jo%C3%A3o_Batista_dos_Militares"
+        }
+      ]
+    },
+    {
+      "id": "mosteiro-do-monte",
+      "nome": "Mosteiro de Nossa Senhora do Monte",
+      "tipo": "igrejas",
+      "resumo": "Uma das igrejas mais antigas de Olinda, no alto de uma colina ao norte do sítio histórico.",
+      "texto": [
+        "A igreja de Nossa Senhora do Monte fica no alto de uma das colinas de Olinda, ao norte do centro histórico, e está entre as mais antigas da cidade.",
+        "O mosteiro é habitado por monjas beneditinas."
+      ],
+      "lat": -8.00479,
+      "lon": -34.85032,
+      "fotos": [
+        {
+          "commons": "Fachada da Igreja de Nossa Senhora do Monte em Olinda.jpg",
+          "legenda": "Fachada da Igreja de Nossa Senhora do Monte",
+          "autor": "Karlavidal",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Mosteiro Nossa Senhora do Monte (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Mosteiro_Nossa_Senhora_do_Monte"
+        }
+      ]
+    },
+    {
+      "id": "mercado-da-ribeira",
+      "nome": "Mercado da Ribeira",
+      "subtitulo": "Comércio e artesanato",
+      "tipo": "monumentos",
+      "destaque": true,
+      "resumo": "Mercado colonial de 1693, hoje cheio de bancas de artesanato.",
+      "fatos": [
+        {
+          "rotulo": "Construção",
+          "valor": "Erguido em 1693"
+        },
+        {
+          "rotulo": "Uso original",
+          "valor": "Comércio de carne, farinha, peixe e, tristemente, de pessoas escravizadas"
+        },
+        {
+          "rotulo": "Nova vocação",
+          "valor": "Desde os anos 1960, mercado de artesanato e produtos locais"
+        },
+        {
+          "rotulo": "Arquitetura",
+          "valor": "Dois terraços, colunas e batentes de pedra do período colonial"
+        }
+      ],
+      "texto": [
+        "Erguido no fim do século XVII, o Mercado da Ribeira está entre as construções comerciais mais antigas de Olinda. Funcionou originalmente como local de comércio de mantimentos e também, em um capítulo sombrio da sua história, de comercialização de pessoas escravizadas.",
+        "A partir da década de 1960, o local foi ocupado por artesãos e passou a abrigar bancas de cerâmica, renda, couro e outros produtos típicos, tornando-se ponto de referência do artesanato pernambucano dentro do sítio histórico."
+      ],
+      "curiosidade": "O mercado é alvo de um projeto de restauro da Prefeitura de Olinda, que busca recuperar a sua estrutura colonial original.",
+      "lat": -8.01562,
+      "lon": -34.85264,
+      "fotos": [
+        {
+          "commons": "Vista Aérea do Mercado da Ribeira - panoramio.jpg",
+          "legenda": "Vista aérea do Mercado da Ribeira",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY-SA 3.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda",
+          "url": "https://www.olinda.pe.gov.br"
+        }
+      ]
+    },
+    {
+      "id": "casa-dos-bonecos-gigantes",
+      "nome": "Casa dos Bonecos Gigantes",
+      "subtitulo": "Cultura popular e carnaval",
+      "tipo": "monumentos",
+      "destaque": true,
+      "resumo": "Onde ficam, fora da folia, os bonecos gigantes e mirins de Olinda.",
+      "fatos": [
+        {
+          "rotulo": "Tradição desde",
+          "valor": "1931, quando os bonecos chegaram às ladeiras de Olinda"
+        },
+        {
+          "rotulo": "Primeiro boneco",
+          "valor": "Homem da Meia-Noite, criado em 1932"
+        },
+        {
+          "rotulo": "Mestre bonequeiro",
+          "valor": "Silvio Botelho, autor do Menino da Tarde (1974)"
+        }
+      ],
+      "texto": [
+        "A Casa dos Bonecos Gigantes guarda o acervo fora da folia e expõe as figuras, que retratam desde personalidades históricas até celebridades atuais, para moradores e visitantes durante o ano todo.",
+        "Leia mais sobre a tradição na página de Cultura."
+      ],
+      "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
+      "localizacao": "A posição no mapa ainda não foi definida.",
+      "fotos": [
+        {
+          "arquivo": "img/fotos/casa-dos-bonecos",
+          "legenda": "Fachada da Casa dos Bonecos Gigantes e Mirins de Olinda",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Carnaval de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "museu-de-arte-sacra",
+      "nome": "Museu de Arte Sacra de Pernambuco",
+      "subtitulo": "Antigo Palácio Episcopal",
+      "tipo": "monumentos",
+      "resumo": "Museu no antigo Palácio Episcopal, ao lado da Sé.",
+      "texto": [
+        "O prédio foi construído por ordem de Duarte Coelho para abrigar a Câmara (o Senado) de Olinda. Em 1676 foi doado ao primeiro bispo de Olinda, Dom Estevam Brioso de Oliveira, que o transformou em palácio episcopal.",
+        "Hoje abriga o Museu de Arte Sacra de Pernambuco, com imagens e objetos religiosos."
+      ],
+      "lat": -8.01333,
+      "lon": -34.85026,
+      "fotos": [
+        {
+          "commons": "Museu de Arte Sacra de Pernambuco 01.jpg",
+          "legenda": "Museu de Arte Sacra de Pernambuco",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Museu de Arte Sacra de Pernambuco (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Museu_de_Arte_Sacra_de_Pernambuco"
+        },
+        {
+          "titulo": "Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Olinda"
+        }
+      ]
+    },
+    {
+      "id": "mac-pernambuco",
+      "nome": "Museu de Arte Contemporânea de Pernambuco",
+      "subtitulo": "Antigo Aljube",
+      "tipo": "monumentos",
+      "resumo": "Museu instalado no antigo Aljube, a cadeia eclesiástica de Olinda.",
+      "texto": [
+        "O museu funciona no prédio do antigo Aljube, que serviu de cadeia eclesiástica no período colonial.",
+        "Reúne obras de arte moderna e contemporânea e recebe exposições temporárias."
+      ],
+      "lat": -8.0162,
+      "lon": -34.85346,
+      "fotos": [
+        {
+          "commons": "Museu de Arte Contemporânea de Pernambuco 02.jpg",
+          "legenda": "Museu de Arte Contemporânea de Pernambuco",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Museu de Arte Contemporânea de Pernambuco (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Museu_de_Arte_Contempor%C3%A2nea_de_Pernambuco"
+        }
+      ]
+    },
+    {
+      "id": "museu-do-mamulengo",
+      "nome": "Museu do Mamulengo",
+      "subtitulo": "Espaço Tiridá",
+      "tipo": "monumentos",
+      "resumo": "Museu dedicado ao mamulengo, o teatro popular de bonecos do Nordeste.",
+      "texto": [
+        "O mamulengo é o teatro de bonecos popular de Pernambuco, com personagens que criticam e fazem rir, e diálogo direto com a plateia.",
+        "O museu reúne bonecos de vários mestres mamulengueiros."
+      ],
+      "lat": -8.01631,
+      "lon": -34.8524,
+      "fotos": [
+        {
+          "commons": "Museu do Mamulengo - Olinda, Pernambuco, Brasil(2).jpg",
+          "legenda": "Museu do Mamulengo",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Mamulengo (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Mamulengo"
+        }
+      ]
+    },
+    {
+      "id": "palacio-dos-governadores",
+      "nome": "Palácio dos Governadores",
+      "subtitulo": "Sede da Prefeitura de Olinda",
+      "tipo": "monumentos",
+      "resumo": "Prédio histórico na Rua de São Bento, sede da Prefeitura.",
+      "texto": [
+        "O Palácio dos Governadores fica na Rua de São Bento, a caminho do mosteiro, e hoje é a sede da Prefeitura de Olinda."
+      ],
+      "lat": -8.01841,
+      "lon": -34.85228,
+      "fotos": [
+        {
+          "commons": "Palácio dos Governadores (prefeitura) - Olinda, Pernambuco, Brasil.jpg",
+          "legenda": "Palácio dos Governadores",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda",
+          "url": "https://www.olinda.pe.gov.br"
+        }
+      ]
+    },
+    {
+      "id": "mercado-eufrasio-barbosa",
+      "nome": "Mercado Eufrásio Barbosa",
+      "subtitulo": "Centro cultural no Varadouro",
+      "tipo": "monumentos",
+      "resumo": "Prédio histórico no Varadouro, à entrada do sítio histórico, usado para cultura e eventos.",
+      "texto": [
+        "Fica no bairro do Varadouro, na entrada do sítio histórico para quem vem do Recife.",
+        "O prédio histórico é usado como centro cultural, com feiras, apresentações e eventos."
+      ],
+      "lat": -8.02012,
+      "lon": -34.8535,
+      "fotos": [
+        {
+          "commons": "Mercado Eufrásio Barbosa (49650758947).jpg",
+          "legenda": "Mercado Eufrásio Barbosa",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda",
+          "url": "https://www.olinda.pe.gov.br"
+        }
+      ]
+    },
+    {
+      "id": "fortim-de-sao-francisco",
+      "nome": "Fortim de São Francisco",
+      "subtitulo": "Fortim do Queijo",
+      "tipo": "monumentos",
+      "resumo": "Pequeno forte à beira-mar, apelidado de Fortim do Queijo pelo formato.",
+      "texto": [
+        "Pequena fortificação à beira-mar, do período colonial, que fazia parte da defesa da costa de Olinda.",
+        "É conhecido como Fortim do Queijo por causa do formato arredondado."
+      ],
+      "lat": -8.01583,
+      "lon": -34.84632,
+      "fotos": [
+        {
+          "commons": "Praia do Carmo e Fortim do Queijo (3590085941).jpg",
+          "legenda": "Praia do Carmo e o Fortim do Queijo",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Fortim de São Francisco de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Fortim_de_S%C3%A3o_Francisco_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "farol-de-olinda",
+      "nome": "Farol de Olinda",
+      "tipo": "monumentos",
+      "resumo": "Farol no alto da colina, visto de boa parte da cidade e do mar.",
+      "texto": [
+        "O farol fica no alto de uma das colinas, perto da Igreja da Graça e do Convento de São Francisco, e orienta a navegação na costa de Olinda e do Recife."
+      ],
+      "lat": -8.01124,
+      "lon": -34.84722,
+      "fotos": [
+        {
+          "commons": "Farol de Olinda-1.jpg",
+          "legenda": "Farol de Olinda",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Farol de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Farol_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "casario-rua-prudente-de-morais",
+      "nome": "Casario da Rua Prudente de Morais",
+      "subtitulo": "Fachadas coloridas e ornamentos",
+      "tipo": "casarios",
+      "destaque": true,
+      "resumo": "Fileira de casas coloridas com platibandas, ornamentos e janelas de ferro trabalhado.",
+      "texto": [
+        "A Rua Prudente de Morais tem um dos conjuntos de casario mais coloridos do sítio histórico: fachadas em vermelho, azul, amarelo e laranja, com platibandas, cornijas e ornamentos em relevo.",
+        "Muitas casas abrigam ateliês, espaços culturais e pousadas. As cores fortes são uma das marcas mais conhecidas de Olinda."
+      ],
+      "lat": -8.01558,
+      "lon": -34.85191,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/rua-prudente-de-morais-2",
+          "legenda": "Fachadas coloridas da Rua Prudente de Morais",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "arquivo": "img/fotos/rua-prudente-de-morais-1",
+          "legenda": "Rua Prudente de Morais, calçada de pedra e casario",
+          "autor": "Acervo do projeto"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/#map=18/-8.01558/-34.85191"
+        }
+      ]
+    },
+    {
+      "id": "sobrado-mourisco",
+      "nome": "Sobrado Mourisco",
+      "subtitulo": "Casa com muxarabis da Rua do Amparo",
+      "tipo": "casarios",
+      "resumo": "Sobrado com balcão de madeira fechado por muxarabis, treliças de influência árabe.",
+      "texto": [
+        "O sobrado tem um balcão de madeira fechado por muxarabis: treliças que deixam entrar ar e luz e permitem ver a rua sem ser visto. A técnica tem origem árabe e chegou ao Brasil com os portugueses.",
+        "Balcões assim eram comuns nas cidades coloniais, mas poucos sobreviveram. Por isso esse sobrado é um exemplar raro."
+      ],
+      "lat": -8.01439,
+      "lon": -34.85287,
+      "fotos": [
+        {
+          "commons": "Sobrado Mourisco situado na Rua do Amparo em Olinda.jpg",
+          "legenda": "Sobrado Mourisco na Rua do Amparo",
+          "autor": "Karlavidal",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Wikidata: casa com muxarabi à Rua do Amparo, nº 28",
+          "url": "https://www.wikidata.org/wiki/Q111921559"
+        }
+      ]
+    },
+    {
+      "id": "rua-do-amparo",
+      "nome": "Rua do Amparo",
+      "subtitulo": "Casario colonial e arte",
+      "tipo": "ladeiras",
+      "destaque": true,
+      "resumo": "Ladeira de casario colonial, ateliês e galerias: o coração cultural de Olinda.",
+      "texto": [
+        "Uma das ladeiras mais charmosas do centro histórico, a Rua do Amparo é conhecida como o coração cultural de Olinda. O nome vem da Igreja de Nossa Senhora do Amparo.",
+        "Ao longo do casario colonial, ateliês de artistas plásticos, lojas de artesanato e restaurantes tradicionais transformaram a rua em ponto de encontro entre arte, gastronomia e memória histórica."
+      ],
+      "curiosidade": "A rua abrigou por décadas a sede da Fundação Centro de Preservação dos Sítios Históricos de Olinda, responsável pela documentação da memória do bairro.",
+      "lat": -8.013,
+      "lon": -34.8532,
+      "fotos": [
+        {
+          "commons": "Rua do Amparo (49650769712).jpg",
+          "legenda": "Rua do Amparo",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda",
+          "url": "https://www.olinda.pe.gov.br"
+        }
+      ]
+    },
+    {
+      "id": "ladeira-da-misericordia",
+      "nome": "Ladeira da Misericórdia",
+      "tipo": "ladeiras",
+      "destaque": true,
+      "confirmar": "Confirme se as fotos do projeto são da Ladeira da Misericórdia.",
+      "resumo": "Ladeira íngreme de pedra que sobe até a Igreja da Misericórdia.",
+      "texto": [
+        "Uma das ladeiras mais íngremes e conhecidas de Olinda. Calçada de pedra, com escadarias nas laterais, sobe entre casas coloridas até a Igreja da Misericórdia, perto do Alto da Sé.",
+        "No carnaval, fica tomada por blocos, orquestras de frevo e foliões."
+      ],
+      "lat": -8.01345,
+      "lon": -34.85265,
+      "fotos": [
+        {
+          "arquivo": "img/fotos/ladeira-misericordia-2",
+          "legenda": "A ladeira subindo até a torre da igreja",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "arquivo": "img/fotos/ladeira-misericordia-1",
+          "legenda": "Casario colorido ao longo da ladeira",
+          "autor": "Acervo do projeto"
+        },
+        {
+          "commons": "Vista da Ladeira da Misericórdia em dia de Carnaval.jpg",
+          "legenda": "A ladeira em dia de carnaval",
+          "autor": "Karlavidal",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Carnaval de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        }
+      ]
+    },
+    {
+      "id": "quatro-cantos",
+      "nome": "Quatro Cantos",
+      "tipo": "ladeiras",
+      "resumo": "Cruzamento no coração do sítio histórico, ponto de encontro do carnaval.",
+      "texto": [
+        "Encontro de ruas no meio do sítio histórico, onde quatro esquinas se olham. Perto dali fica a Bica dos Quatro Cantos, antigo chafariz.",
+        "No carnaval, é um dos pontos mais cheios: blocos que descem e sobem as ladeiras passam por aqui."
+      ],
+      "lat": -8.01471,
+      "lon": -34.8528,
+      "fotos": [],
+      "fontes": [
+        {
+          "titulo": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/#map=19/-8.01471/-34.85280"
+        }
+      ]
+    }
+  ]
+}

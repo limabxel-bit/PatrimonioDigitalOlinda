@@ -1,0 +1,30 @@
+{
+  "grupos": [
+    {
+      "nome": "Documentos oficiais",
+      "itens": [
+        { "titulo": "UNESCO: Historic Centre of the Town of Olinda", "descricao": "Página oficial do Patrimônio Mundial, com a justificativa da inscrição (1982), mapas e documentos.", "url": "https://whc.unesco.org/en/list/189", "tipo": "Site" },
+        { "titulo": "IPHAN: Instituto do Patrimônio Histórico e Artístico Nacional", "descricao": "Órgão federal responsável pelo tombamento e pela preservação do sítio histórico.", "url": "https://www.gov.br/iphan/pt-br", "tipo": "Site" },
+        { "titulo": "Frevo: artes do espetáculo do carnaval do Recife (UNESCO)", "descricao": "Inscrição do frevo na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade (2012).", "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603", "tipo": "Site" },
+        { "titulo": "Prefeitura de Olinda", "descricao": "Portal oficial da cidade, com notícias, cultura e turismo.", "url": "https://www.olinda.pe.gov.br", "tipo": "Site" }
+      ]
+    },
+    {
+      "nome": "Imagens e mapas abertos",
+      "itens": [
+        { "titulo": "Wikimedia Commons: categoria Olinda", "descricao": "Milhares de fotos, gravuras e mapas de Olinda com licença aberta.", "url": "https://commons.wikimedia.org/wiki/Category:Olinda", "tipo": "Acervo de imagens" },
+        { "titulo": "OpenStreetMap: Centro Histórico de Olinda", "descricao": "Mapa colaborativo usado no mapa interativo deste site.", "url": "https://www.openstreetmap.org/#map=17/-8.0140/-34.8510", "tipo": "Mapa" }
+      ]
+    },
+    {
+      "nome": "Leituras",
+      "itens": [
+        { "titulo": "Olinda (Wikipédia)", "descricao": "Visão geral da história da cidade.", "url": "https://pt.wikipedia.org/wiki/Olinda", "tipo": "Artigo" },
+        { "titulo": "Centro Histórico de Olinda (Wikipédia)", "descricao": "Artigo sobre o sítio histórico tombado.", "url": "https://pt.wikipedia.org/wiki/Centro_Hist%C3%B3rico_de_Olinda", "tipo": "Artigo" },
+        { "titulo": "Carnaval de Olinda (Wikipédia)", "descricao": "Blocos, troças, bonecos e a história da festa.", "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda", "tipo": "Artigo" },
+        { "titulo": "Guerra dos Mascates (Wikipédia)", "descricao": "O conflito entre Olinda e Recife em 1710 e 1711.", "url": "https://pt.wikipedia.org/wiki/Guerra_dos_Mascates", "tipo": "Artigo" }
+      ]
+    }
+  ],
+  "aviso": "Esta lista é um ponto de partida. A equipe do projeto pode acrescentar aqui documentos digitalizados, entrevistas, mapas antigos e fotos do acervo próprio."
+}
