@@ -71,20 +71,20 @@ export function construirBase(dados) {
   for (const i of patrimonio.itens) {
     addEntidade({
       id: i.id, tipo: 'patrimonio', nome: i.nome, subtitulo: i.subtitulo, resumo: i.resumo,
-      textos: i.texto || [], fatos: i.fatos || [], curiosidade: i.curiosidade,
-      link: `#/patrimonio/${i.id}`, temMapa: Number.isFinite(i.lat), categoria: nomeTipo[i.tipo],
+      textos: i.texto || [], fatos: i.fatos || [], curiosidade: i.curiosidade, fotos: i.fotos || [],
+      endereco: i.endereco, link: `#/patrimonio/${i.id}`, temMapa: Number.isFinite(i.lat), categoria: nomeTipo[i.tipo],
     });
   }
   for (const i of cultura.itens) {
     addEntidade({
       id: i.id, tipo: 'cultura', nome: i.nome, resumo: i.resumo, textos: i.texto || [],
-      fatos: i.fatos || [], curiosidade: i.curiosidade, link: `#/cultura/${i.id}`,
+      fatos: i.fatos || [], curiosidade: i.curiosidade, fotos: i.fotos || [], link: `#/cultura/${i.id}`,
     });
   }
   for (const r of roteiros.itens) {
     addEntidade({
       id: r.id, tipo: 'roteiro', nome: `Roteiro ${r.nome}`, resumo: r.resumo,
-      textos: [`Duração: ${r.duracao}. ${r.nivel}.`], fatos: [], link: `#/roteiros/${r.id}`,
+      textos: [`Duração: ${r.duracao}. ${r.nivel}.`], fatos: [], fotos: [], link: `#/roteiros/${r.id}`,
     });
   }
 
@@ -113,10 +113,23 @@ export function construirBase(dados) {
   const idf = (t) => Math.log((docs.length + 1) / ((df.get(t) || 0) + 0.5));
 
   // Perguntas frequentes: cada grupo é uma lista de expressões já limpas.
-  const intencoes = chat.intencoes.map((i) => ({ ...i, grupos: i.grupos.map((g) => g.map(limpar)) }));
+  // Fotos das respostas: "id" (1ª foto do lugar), "id#2" (2ª foto), "cidade#1" (fotos da página A cidade) ou a própria foto.
+  const porId = new Map(entidades.map((e) => [e.id, e]));
+  const resolverFoto = (ref) => {
+    if (ref && typeof ref === 'object') return ref;
+    const [id, n = '1'] = String(ref).split('#');
+    const lista = id === 'cidade' ? cidade.fotos || [] : porId.get(id)?.fotos || [];
+    return lista[Number(n) - 1] || null;
+  };
+  const intencoes = chat.intencoes.map((i) => ({
+    ...i,
+    grupos: i.grupos.map((g) => g.map(limpar)),
+    resposta: { ...i.resposta, fotos: (i.resposta.fotos || []).map(resolverFoto).filter(Boolean) },
+  }));
+  const entidadePorLink = new Map(entidades.map((e) => [e.link, e]));
   const fora = Object.entries(chat.foraDoSite.temas).map(([tema, palavras]) => ({ tema, palavras: palavras.map(limpar) }));
 
-  return { chat, entidades, docs, idf, intencoes, fora };
+  return { chat, entidades, docs, idf, intencoes, fora, resolverFoto, entidadePorLink };
 }
 
 function acharEntidade(base, q) {
@@ -217,6 +230,7 @@ function respostaEntidade(base, e, q) {
     const local = frasesRelevantes(base, e, 'fica localizado onde alto rua largo praia perto lado colina', 2);
     paragrafos.push(e.resumo);
     if (local.length) paragrafos.push(...local);
+    if (e.endereco) paragrafos.push(`Endereço: ${e.endereco}.`);
     paragrafos.push(e.temMapa ? 'Toque em "Ver no mapa" para ver a localização exata.' : 'A localização exata ainda não está no mapa do site.');
   } else if (tipo === 'quando') {
     const comAno = frasesRelevantes(base, e, q + ' ' + q, 2, (f) => /\b1[5-9]\d\d\b|\b20\d\d\b/.test(f));
@@ -235,6 +249,7 @@ function respostaEntidade(base, e, q) {
     paragrafos: [...new Set(paragrafos.filter(Boolean))],
     lista,
     links: linksDaEntidade(e),
+    fotos: e.fotos.slice(0, 3),
     sugestoes: sugestoesDaEntidade(e),
   };
 }
@@ -263,6 +278,7 @@ function buscaLivre(base, q) {
   return {
     paragrafos: ['Encontrei isto no site:', ...escolhidas.map((x) => x.d.texto)],
     links: [...new Map(escolhidas.map((x) => [x.d.link, { texto: `Ver ${x.d.titulo}`, url: x.d.link }])).values()],
+    fotos: escolhidas.map((x) => base.entidadePorLink.get(x.d.link)?.fotos?.[0]).filter(Boolean).slice(0, 2),
   };
 }
 
@@ -292,7 +308,10 @@ export function responder(base, pergunta, contexto = {}) {
     const paragrafos = f.paragrafos.map((p) => p.replace('{tema}', fora));
     if (e) paragrafos.push(`Sobre ${e.nome}: ${e.resumo}`);
     return {
-      resposta: { paragrafos, links: [...(e ? linksDaEntidade(e) : []), ...f.links], sugestoes: ['O que visitar em um dia?', 'Dicas para visitar'] },
+      resposta: {
+        paragrafos, links: [...(e ? linksDaEntidade(e) : []), ...f.links],
+        fotos: e ? e.fotos.slice(0, 1) : [], sugestoes: ['O que visitar em um dia?', 'Dicas para visitar'],
+      },
       contexto: novo(e),
     };
   }

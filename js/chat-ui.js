@@ -1,6 +1,7 @@
 // Janela de chat da Linda: botão flutuante em todas as páginas e painel de conversa.
 import { carregarVarios } from './dados.js';
-import { esc } from './util.js';
+import { esc, urlFoto } from './util.js';
+import { abrirVisualizador } from './ui.js';
 import { construirBase, responder } from './chat.js';
 
 let base = null;
@@ -21,6 +22,12 @@ async function obterBase() {
 function htmlResposta(r) {
   const partes = [];
   if (r.titulo) partes.push(`<strong class="chat-titulo">${esc(r.titulo)}</strong>`);
+  if (r.fotos?.length) {
+    partes.push(`<div class="chat-fotos fotos-${Math.min(r.fotos.length, 3)}">${r.fotos.slice(0, 3).map((f, i) => `
+      <button type="button" class="chat-foto" data-indice="${i}" aria-label="Ampliar foto: ${esc(f.legenda || '')}">
+        <img src="${esc(urlFoto(f, 'pequena'))}" alt="${esc(f.legenda || '')}" loading="lazy" decoding="async">
+      </button>`).join('')}</div>`);
+  }
   for (const p of r.paragrafos || []) partes.push(`<p>${esc(p)}</p>`);
   if (r.lista?.length) partes.push(`<ul>${r.lista.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`);
   if (r.links?.length) {
@@ -66,6 +73,7 @@ async function perguntar(texto) {
     await new Promise((ok) => setTimeout(ok, 350));
     digitando.remove();
     const msg = adicionar('linda', htmlResposta(resposta));
+    msg.fotos = resposta.fotos || [];
     mostrarSugestoes(resposta.sugestoes, { ultimaPergunta: pergunta, rolar: false });
     // Mostra o começo da resposta (respostas longas não ficam cortadas no topo).
     mensagens.scrollTop = msg.offsetTop - mensagens.offsetTop - 8;
@@ -140,6 +148,12 @@ export function montarChat() {
   mensagens.addEventListener('click', (ev) => {
     const sugestao = ev.target.closest('.chat-sugestoes button');
     if (sugestao) { perguntar(sugestao.textContent); return; }
+    const foto = ev.target.closest('.chat-foto');
+    if (foto) {
+      const msg = foto.closest('.chat-msg');
+      if (msg?.fotos?.length) abrirVisualizador(msg.fotos, Number(foto.dataset.indice) || 0);
+      return;
+    }
     // No celular o painel cobre a tela: fecha ao seguir um link interno.
     const link = ev.target.closest('a[href^="#"]');
     if (link && window.matchMedia('(max-width: 600px)').matches) fechar();

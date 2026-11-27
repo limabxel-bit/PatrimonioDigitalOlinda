@@ -10,7 +10,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 
 - **Início:** capa com foto da Sé, números, destaques e atalhos.
 - **A cidade:** Olinda em números, onde fica, origem do nome, história, o sítio histórico, arquitetura, Semana Santa e os Passos, calendário, sabores, Olinda hoje e dicas de visita.
-- **Patrimônio:** 26 lugares (igrejas e conventos, monumentos e espaços, casarios, ladeiras e ruas), com busca sem acento e filtro por tipo. Cada lugar tem página com fotos, fatos, texto, curiosidade, mapa e fontes.
+- **Patrimônio:** 27 lugares (igrejas e conventos, monumentos e espaços, casarios, ladeiras e ruas), com busca sem acento e filtro por tipo. Cada lugar tem página com fotos, fatos, texto, curiosidade, mapa e fontes.
 - **Mapa interativo:** todos os lugares no OpenStreetMap, com filtro por tipo e lista lateral.
 - **Roteiros:** 3 roteiros a pé com paradas numeradas no mapa, distância aproximada e dicas.
 - **Cultura:** carnaval, frevo, maracatu, bonecos gigantes, artesanato e arte de rua.
@@ -19,7 +19,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 - **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
 - **Para escolas:** 5 atividades para professores.
 - **Sobre:** o projeto, de onde vem o conteúdo e os créditos de todas as fotos.
-- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas). Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura.
+- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas), com fotos que abrem em tamanho grande com o crédito. Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura.
 
 ## Usar no computador
 

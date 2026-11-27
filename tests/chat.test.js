@@ -81,7 +81,27 @@ const casos = [
   ['o que significa sé', /bispo/, null],
   ['o que é barroco', /Barroco: estilo/, '#/cidade/glossario'],
   ['o que é platibanda', /Platibanda:/, '#/cidade/glossario'],
+  // Sedes dos bonecos.
+  ['onde fica a sede do homem da meia noite', /Estrada do Bom Sucesso/, '#/patrimonio/sede-homem-da-meia-noite'],
+  ['onde fica a sede dos bonecos gigantes', /Rua Bispo Coutinho/, '#/patrimonio/casa-dos-bonecos-gigantes'],
+  ['qual o endereço da casa dos bonecos', /Alto da Sé/, '#/patrimonio/casa-dos-bonecos-gigantes'],
+  ['onde ficam os bonecos fora do carnaval', /Casa dos Bonecos/, null],
 ];
+
+test('respostas trazem fotos', () => {
+  for (const p of ['onde fica a sede do homem da meia noite', 'Quando é o carnaval?', 'Me fale da Sé', 'o que é afoxé', 'onde comprar artesanato', 'Por que o nome Olinda?']) {
+    const fotos = pergunta(p).resposta.fotos || [];
+    assert.ok(fotos.length > 0, `sem foto: ${p}`);
+    for (const f of fotos) assert.ok(f.arquivo || f.commons, `foto inválida em: ${p}`);
+  }
+});
+
+test('toda foto pedida nas respostas da Linda existe', () => {
+  const pedidas = Object.fromEntries(ler('chat').intencoes.map((i) => [i.id, (i.resposta.fotos || []).length]));
+  for (const i of base.intencoes) {
+    assert.equal(i.resposta.fotos.length, pedidas[i.id], `foto não encontrada na resposta "${i.id}"`);
+  }
+});
 
 for (const [p, esperado, link] of casos) {
   test(`responde: "${p}"`, () => {

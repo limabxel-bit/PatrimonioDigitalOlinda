@@ -13,13 +13,31 @@
         "Confira os horários de visita das igrejas antes de ir."
       ],
       "paradas": [
-        { "id": "igreja-do-carmo", "nota": "Comece pela colina do Carmo, perto da praia." },
-        { "id": "convento-de-sao-francisco", "nota": "Reserve tempo para os azulejos do claustro." },
-        { "id": "igreja-da-graca" },
-        { "id": "se-de-olinda" },
-        { "id": "alto-da-se", "nota": "Pare no mirante e prove uma tapioca." },
-        { "id": "museu-de-arte-sacra" },
-        { "id": "igreja-da-misericordia", "nota": "Termine descendo a Ladeira da Misericórdia." }
+        {
+          "id": "igreja-do-carmo",
+          "nota": "Comece pela colina do Carmo, perto da praia."
+        },
+        {
+          "id": "convento-de-sao-francisco",
+          "nota": "Reserve tempo para os azulejos do claustro."
+        },
+        {
+          "id": "igreja-da-graca"
+        },
+        {
+          "id": "se-de-olinda"
+        },
+        {
+          "id": "alto-da-se",
+          "nota": "Pare no mirante e prove uma tapioca."
+        },
+        {
+          "id": "museu-de-arte-sacra"
+        },
+        {
+          "id": "igreja-da-misericordia",
+          "nota": "Termine descendo a Ladeira da Misericórdia."
+        }
       ]
     },
     {
@@ -34,14 +52,35 @@
         "Olhe para cima: os detalhes das fachadas estão nas platibandas e nos balcões."
       ],
       "paradas": [
-        { "id": "igreja-da-misericordia" },
-        { "id": "ladeira-da-misericordia" },
-        { "id": "quatro-cantos" },
-        { "id": "sobrado-mourisco", "nota": "Repare no balcão de muxarabis." },
-        { "id": "rua-do-amparo" },
-        { "id": "igreja-do-amparo" },
-        { "id": "igreja-do-rosario-dos-pretos" },
-        { "id": "igreja-sao-joao-batista-dos-militares" }
+        {
+          "id": "igreja-da-misericordia"
+        },
+        {
+          "id": "ladeira-da-misericordia"
+        },
+        {
+          "id": "quatro-cantos"
+        },
+        {
+          "id": "sobrado-mourisco",
+          "nota": "Repare no balcão de muxarabis."
+        },
+        {
+          "id": "rua-do-amparo"
+        },
+        {
+          "id": "igreja-do-amparo"
+        },
+        {
+          "id": "igreja-do-rosario-dos-pretos"
+        },
+        {
+          "id": "sede-homem-da-meia-noite",
+          "nota": "Veja a fachada do clube do boneco mais famoso de Olinda."
+        },
+        {
+          "id": "igreja-sao-joao-batista-dos-militares"
+        }
       ]
     },
     {
@@ -56,13 +95,28 @@
         "O Mercado da Ribeira é um bom lugar para comprar lembranças."
       ],
       "paradas": [
-        { "id": "casario-rua-prudente-de-morais" },
-        { "id": "mercado-da-ribeira" },
-        { "id": "museu-do-mamulengo" },
-        { "id": "mac-pernambuco" },
-        { "id": "palacio-dos-governadores" },
-        { "id": "mosteiro-de-sao-bento", "nota": "Veja o altar-mor em talha dourada." },
-        { "id": "mercado-eufrasio-barbosa" }
+        {
+          "id": "casario-rua-prudente-de-morais"
+        },
+        {
+          "id": "mercado-da-ribeira"
+        },
+        {
+          "id": "museu-do-mamulengo"
+        },
+        {
+          "id": "mac-pernambuco"
+        },
+        {
+          "id": "palacio-dos-governadores"
+        },
+        {
+          "id": "mosteiro-de-sao-bento",
+          "nota": "Veja o altar-mor em talha dourada."
+        },
+        {
+          "id": "mercado-eufrasio-barbosa"
+        }
       ]
     }
   ]

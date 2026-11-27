@@ -103,8 +103,7 @@
         "telefone",
         "whatsapp",
         "contato",
-        "email",
-        "endereco"
+        "email"
       ],
       "banheiro": [
         "banheiro",
@@ -141,6 +140,104 @@
     ]
   },
   "intencoes": [
+    {
+      "id": "sede-bonecos",
+      "grupos": [
+        [
+          "bonecos",
+          "boneco",
+          "bonecos gigantes"
+        ],
+        [
+          "sede",
+          "casa",
+          "onde ficam",
+          "onde fica",
+          "onde estao",
+          "guardados",
+          "guardam",
+          "endereco",
+          "visitar",
+          "ver de perto",
+          "museu",
+          "exposicao",
+          "fora do carnaval"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Fora do carnaval, os bonecos gigantes ficam expostos na Casa dos Bonecos Gigantes de Olinda, no Alto da Sé, na Rua Bispo Coutinho, perto da Sé e do mirante.",
+          "O Homem da Meia-Noite tem sede própria, na Estrada do Bom Sucesso, 132, em frente à Igreja do Rosário dos Homens Pretos. Já no Recife, a Embaixada dos Bonecos Gigantes, na Rua do Bom Jesus, também expõe bonecos de Olinda."
+        ],
+        "links": [
+          {
+            "texto": "Casa dos Bonecos Gigantes",
+            "url": "#/patrimonio/casa-dos-bonecos-gigantes"
+          },
+          {
+            "texto": "Sede do Homem da Meia-Noite",
+            "url": "#/patrimonio/sede-homem-da-meia-noite"
+          },
+          {
+            "texto": "Ver no mapa",
+            "url": "#/mapa?foco=casa-dos-bonecos-gigantes"
+          }
+        ],
+        "fotos": [
+          "casa-dos-bonecos-gigantes",
+          "casa-dos-bonecos-gigantes#2",
+          "sede-homem-da-meia-noite"
+        ],
+        "sugestoes": [
+          "Quem é o Homem da Meia-Noite?",
+          "O que é o Encontro dos Bonecos?"
+        ]
+      }
+    },
+    {
+      "id": "sede-meia-noite",
+      "grupos": [
+        [
+          "meia noite"
+        ],
+        [
+          "sede",
+          "clube",
+          "onde fica",
+          "onde e",
+          "fica onde",
+          "endereco",
+          "casa",
+          "visitar",
+          "localizacao",
+          "onde esta"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "A sede do Homem da Meia-Noite fica na Estrada do Bom Sucesso, 132, no Amparo, bem em frente à Igreja do Rosário dos Homens Pretos, no sítio histórico. A fachada é pintada com o boneco de cartola.",
+          "É de lá que o boneco sai à meia-noite do sábado de Zé Pereira para abrir o carnaval. Antes, a sede ficava na Rua do Amparo, nº 31."
+        ],
+        "links": [
+          {
+            "texto": "Sede do Homem da Meia-Noite",
+            "url": "#/patrimonio/sede-homem-da-meia-noite"
+          },
+          {
+            "texto": "Ver no mapa",
+            "url": "#/mapa?foco=sede-homem-da-meia-noite"
+          }
+        ],
+        "fotos": [
+          "sede-homem-da-meia-noite",
+          "sede-homem-da-meia-noite#2"
+        ],
+        "sugestoes": [
+          "Quando sai o Homem da Meia-Noite?",
+          "Onde ficam os bonecos gigantes?"
+        ]
+      }
+    },
     {
       "id": "saudacao",
       "grupos": [
@@ -315,6 +412,11 @@
           "Onde ver o pôr do sol?",
           "Onde comprar artesanato?",
           "Quais são as igrejas?"
+        ],
+        "fotos": [
+          "se-de-olinda",
+          "rua-do-amparo",
+          "alto-da-se"
         ]
       }
     },
@@ -359,6 +461,11 @@
           "Quem é o Homem da Meia-Noite?",
           "O que é frevo?",
           "Onde o carnaval é mais cheio?"
+        ],
+        "fotos": [
+          "carnaval",
+          "carnaval#3",
+          "bonecos-gigantes#2"
         ]
       }
     },
@@ -401,6 +508,10 @@
         "sugestoes": [
           "Quando é o carnaval?",
           "O que são os bonecos gigantes?"
+        ],
+        "fotos": [
+          "carnaval#2",
+          "carnaval#6"
         ]
       }
     },
@@ -438,6 +549,9 @@
         "sugestoes": [
           "Quando Olinda foi fundada?",
           "Me conte a história de Olinda"
+        ],
+        "fotos": [
+          "cidade#2"
         ]
       }
     },
@@ -475,6 +589,9 @@
         "sugestoes": [
           "Por que o nome Olinda?",
           "O que aconteceu em 1631?"
+        ],
+        "fotos": [
+          "se-de-olinda"
         ]
       }
     },
@@ -512,6 +629,10 @@
         "sugestoes": [
           "Por que Olinda é patrimônio da UNESCO?",
           "Qual é a igreja mais antiga?"
+        ],
+        "fotos": [
+          "mosteiro-de-sao-bento",
+          "igreja-do-carmo"
         ]
       }
     },
@@ -544,6 +665,10 @@
         "sugestoes": [
           "Me conte a história de Olinda",
           "Quais são as igrejas?"
+        ],
+        "fotos": [
+          "cidade#1",
+          "alto-da-se"
         ]
       }
     },
@@ -591,6 +716,11 @@
           "Me fale do Mosteiro de São Bento",
           "Me fale da Sé",
           "Onde ver o pôr do sol?"
+        ],
+        "fotos": [
+          "se-de-olinda",
+          "mosteiro-de-sao-bento",
+          "igreja-do-carmo"
         ]
       }
     },
@@ -623,6 +753,11 @@
         "sugestoes": [
           "O que é mamulengo?",
           "Onde comprar artesanato?"
+        ],
+        "fotos": [
+          "museu-de-arte-sacra",
+          "mac-pernambuco",
+          "museu-do-mamulengo"
         ]
       }
     },
@@ -655,6 +790,11 @@
         "sugestoes": [
           "Onde comer tapioca?",
           "Me fale da Sé"
+        ],
+        "fotos": [
+          "alto-da-se",
+          "cidade#2",
+          "cidade#4"
         ]
       }
     },
@@ -740,6 +880,11 @@
         "sugestoes": [
           "Onde comer tapioca?",
           "O que visitar em um dia?"
+        ],
+        "fotos": [
+          "artesanato",
+          "artesanato#2",
+          "artesanato#3"
         ]
       }
     },
@@ -890,6 +1035,10 @@
         "sugestoes": [
           "Onde ver o pôr do sol?",
           "O que visitar em um dia?"
+        ],
+        "fotos": [
+          "fortim-de-sao-francisco",
+          "farol-de-olinda"
         ]
       }
     },
@@ -952,6 +1101,9 @@
             "texto": "Semana Santa e os Passos",
             "url": "#/cidade/semana-santa"
           }
+        ],
+        "fotos": [
+          "se-de-olinda#2"
         ]
       }
     },
@@ -975,6 +1127,11 @@
             "texto": "Abrir a galeria",
             "url": "#/galeria"
           }
+        ],
+        "fotos": [
+          "cidade#1",
+          "carnaval",
+          "bonecos-gigantes"
         ]
       }
     },
@@ -1095,6 +1252,10 @@
         "sugestoes": [
           "Quando é o carnaval?",
           "Quais são os blocos mais famosos?"
+        ],
+        "fotos": [
+          "carnaval",
+          "carnaval#5"
         ]
       }
     },
@@ -1145,6 +1306,11 @@
         "sugestoes": [
           "Quando sai o Homem da Meia-Noite?",
           "O carnaval é pago?"
+        ],
+        "fotos": [
+          "carnaval#3",
+          "carnaval#4",
+          "carnaval#7"
         ]
       }
     },
@@ -1175,6 +1341,9 @@
             "texto": "Pequeno glossário",
             "url": "#/cidade/glossario"
           }
+        ],
+        "fotos": [
+          "carnaval#3"
         ]
       }
     },
@@ -1226,6 +1395,9 @@
         "sugestoes": [
           "O que é o Elefante de Olinda?",
           "Quais são os blocos mais famosos?"
+        ],
+        "fotos": [
+          "carnaval#4"
         ]
       }
     },
@@ -1286,6 +1458,10 @@
         "sugestoes": [
           "Quem é a Mulher do Dia?",
           "O que é o Encontro dos Bonecos?"
+        ],
+        "fotos": [
+          "bonecos-gigantes",
+          "sede-homem-da-meia-noite"
         ]
       }
     },
@@ -1312,6 +1488,11 @@
         "sugestoes": [
           "Quando sai o Homem da Meia-Noite?",
           "Onde ficam os bonecos fora do carnaval?"
+        ],
+        "fotos": [
+          "bonecos-gigantes#2",
+          "bonecos-gigantes#5",
+          "bonecos-gigantes#8"
         ]
       }
     },
@@ -1345,6 +1526,9 @@
         "sugestoes": [
           "O que visitar em um dia?",
           "Onde ver o pôr do sol?"
+        ],
+        "fotos": [
+          "alto-da-se"
         ]
       }
     },
@@ -1381,6 +1565,11 @@
         "sugestoes": [
           "O que visitar em um dia?",
           "Quanto tempo preciso para conhecer?"
+        ],
+        "fotos": [
+          "se-de-olinda",
+          "casario-rua-prudente-de-morais",
+          "carnaval"
         ]
       }
     },
@@ -1425,6 +1614,10 @@
         "sugestoes": [
           "Quando é o carnaval?",
           "O que é afoxé?"
+        ],
+        "fotos": [
+          "outros-ritmos",
+          "carnaval#5"
         ]
       }
     },
@@ -1496,6 +1689,9 @@
         "sugestoes": [
           "Quanto tempo preciso para conhecer?",
           "Onde comer tapioca?"
+        ],
+        "fotos": [
+          "bonecos-gigantes#3"
         ]
       }
     },
@@ -1562,6 +1758,10 @@
             "texto": "Ladeiras e ruas",
             "url": "#/patrimonio?tipo=ladeiras"
           }
+        ],
+        "fotos": [
+          "ladeira-da-misericordia",
+          "rua-do-amparo"
         ]
       }
     },
@@ -1597,6 +1797,11 @@
             "texto": "Casarios",
             "url": "#/patrimonio?tipo=casarios"
           }
+        ],
+        "fotos": [
+          "casario-rua-prudente-de-morais",
+          "casario-rua-prudente-de-morais#2",
+          "sobrado-mourisco"
         ]
       }
     },
@@ -1667,6 +1872,10 @@
         "sugestoes": [
           "O que visitar em um dia?",
           "Quais são as igrejas?"
+        ],
+        "fotos": [
+          "cidade#1",
+          "alto-da-se"
         ]
       }
     },
@@ -1707,6 +1916,11 @@
         "sugestoes": [
           "O que é frevo?",
           "O que é maracatu?"
+        ],
+        "fotos": [
+          "outros-ritmos",
+          "outros-ritmos#3",
+          "outros-ritmos#4"
         ]
       }
     },
@@ -1735,6 +1949,9 @@
             "texto": "Pequeno glossário",
             "url": "#/cidade/glossario"
           }
+        ],
+        "fotos": [
+          "se-de-olinda"
         ]
       }
     }
@@ -1813,7 +2030,11 @@
     ],
     "casa-dos-bonecos-gigantes": [
       "casa dos bonecos",
-      "embaixada dos bonecos"
+      "casa dos bonecos gigantes",
+      "embaixada dos bonecos",
+      "sede dos bonecos",
+      "onde ficam os bonecos",
+      "onde estao os bonecos"
     ],
     "museu-de-arte-sacra": [
       "arte sacra",
@@ -1905,6 +2126,12 @@
       "murais",
       "arte de rua"
     ],
-    "outros-ritmos": []
+    "outros-ritmos": [],
+    "sede-homem-da-meia-noite": [
+      "sede do homem da meia noite",
+      "sede da meia noite",
+      "clube do homem da meia noite",
+      "sede do clube"
+    ]
   }
 }

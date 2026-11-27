@@ -97,6 +97,7 @@ function detalhe(main, patrimonio, roteiros, id) {
       </div>
       <section class="detalhe-mapa">
         <h2>Onde fica</h2>
+        ${item.endereco ? `<p class="endereco"><strong>Endereço:</strong> ${esc(item.endereco)}</p>` : ''}
         ${temLocal
           ? `<div class="mapa pequeno" role="region" aria-label="Mapa de ${esc(item.nome)}"></div>
              <p><a href="#/mapa?foco=${esc(item.id)}">Ver no mapa completo →</a> ·

@@ -654,12 +654,11 @@
         }
       ],
       "texto": [
-        "A Casa dos Bonecos Gigantes guarda o acervo fora da folia e expõe as figuras, que retratam personagens da cultura popular, artistas e celebridades, para moradores e visitantes durante o ano todo.",
-        "Entre os mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974).",
+        "A Casa dos Bonecos Gigantes de Olinda fica no Alto da Sé, na Rua Bispo Coutinho, perto da Sé e do mirante. Ali o acervo fica guardado fora da folia, e as figuras, que retratam personagens da cultura popular, artistas e celebridades, ficam expostas para moradores e visitantes durante o ano todo.",
+        "Entre os mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974). O Homem da Meia-Noite tem uma sede própria, na Estrada do Bom Sucesso, em frente à Igreja do Rosário dos Homens Pretos.",
         "Leia mais sobre a tradição na página de Cultura."
       ],
       "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
-      "localizacao": "A posição no mapa ainda não foi definida.",
       "fotos": [
         {
           "commons": "Homem da Meia Noite (3236834622) (2).jpg",
@@ -706,6 +705,80 @@
         {
           "titulo": "Carnaval de Olinda (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        },
+        {
+          "titulo": "OpenStreetMap: Casa dos Bonecos Gigantes de Olinda",
+          "url": "https://www.openstreetmap.org/way/574705243"
+        }
+      ],
+      "lat": -8.01286,
+      "lon": -34.85092,
+      "endereco": "Rua Bispo Coutinho, no Alto da Sé"
+    },
+    {
+      "id": "sede-homem-da-meia-noite",
+      "nome": "Sede do Homem da Meia-Noite",
+      "subtitulo": "Clube Carnavalesco de Alegoria e Crítica O Homem da Meia-Noite",
+      "tipo": "monumentos",
+      "resumo": "Casa do clube que, desde 1931, abre o carnaval de Olinda com o boneco gigante mais famoso da cidade.",
+      "endereco": "Estrada do Bom Sucesso, 132, Amparo, em frente à Igreja do Rosário dos Homens Pretos",
+      "fatos": [
+        {
+          "rotulo": "Fundação do clube",
+          "valor": "2 de fevereiro de 1931"
+        },
+        {
+          "rotulo": "Endereço",
+          "valor": "Estrada do Bom Sucesso, 132, Amparo"
+        },
+        {
+          "rotulo": "Título",
+          "valor": "Patrimônio Vivo de Pernambuco desde 2006"
+        },
+        {
+          "rotulo": "Saída no carnaval",
+          "valor": "À meia-noite do sábado de Zé Pereira para o domingo"
+        }
+      ],
+      "texto": [
+        "A sede do clube O Homem da Meia-Noite fica na Estrada do Bom Sucesso, em frente à Igreja do Rosário dos Homens Pretos, no sítio histórico. Antes, a sede ficava na Rua do Amparo, nº 31. A fachada é pintada com o boneco de cartola e o letreiro \"Patrimônio Vivo de Pernambuco\".",
+        "O clube foi criado em 2 de fevereiro de 1931 por um grupo de trabalhadores de Olinda: um pintor de paredes, um carpinteiro, encadernadores e um sapateiro. O hino, letra e música, é do mestre Bernardino da Silva.",
+        "Nos primeiros anos, o desfile tinha apenas o estandarte, bordado com um relógio marcando doze horas, e o boneco gigante. É daqui que o Homem da Meia-Noite sai, à meia-noite do sábado de Zé Pereira, para abrir o carnaval de Olinda."
+      ],
+      "curiosidade": "O nome teria vindo de um filme, \"O ladrão da meia-noite\", sobre um ladrão elegante que saía de um relógio sempre à meia-noite. Durante 57 anos, o boneco foi carregado pela mesma pessoa, o bonequeiro Cidinho.",
+      "lat": -8.0106,
+      "lon": -34.85288,
+      "fotos": [
+        {
+          "commons": "O Homem da Meia-Noite Sede.jpg",
+          "legenda": "Fachada da sede do Homem da Meia-Noite",
+          "autor": "ZackTheJack",
+          "licenca": "CC BY-SA 3.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "commons": "Homem da Meia Noite - Carnaval 2010 (4356476051).jpg",
+          "legenda": "O Homem da Meia-Noite na sede do clube, no carnaval de 2010",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Homem da Meia Noite (3236834622) (2).jpg",
+          "legenda": "O Homem da Meia-Noite nas ruas de Olinda",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "O Homem da Meia-Noite (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/O_Homem_da_Meia-Noite"
+        },
+        {
+          "titulo": "OpenStreetMap: Homem da Meia Noite",
+          "url": "https://www.openstreetmap.org/node/5044095562"
         }
       ]
     },
