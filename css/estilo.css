@@ -349,6 +349,35 @@ main { min-height: 60vh; outline: none; }
 .vis-anterior { left: 12px; top: 50%; transform: translateY(-50%); }
 .vis-proxima { right: 12px; top: 50%; transform: translateY(-50%); }
 
+/* ---------- A cidade ---------- */
+.numeros-cidade { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 20px 0; }
+.numeros-cidade div { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: 14px; text-align: center; border-top: 5px solid var(--amarelo); }
+.numeros-cidade div:nth-child(6n+2) { border-color: var(--rosa); }
+.numeros-cidade div:nth-child(6n+3) { border-color: var(--verde); }
+.numeros-cidade div:nth-child(6n+4) { border-color: var(--azul); }
+.numeros-cidade div:nth-child(6n+5) { border-color: var(--terracota); }
+.numeros-cidade div:nth-child(6n+6) { border-color: #8a6bbf; }
+.numeros-cidade strong { display: block; font-family: var(--titulo); font-size: 1.6rem; }
+.numeros-cidade span { color: var(--tinta-suave); font-size: 0.9rem; }
+.fotos-cidade { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.fotos-cidade .foto-botao { aspect-ratio: 3 / 4; }
+.fotos-cidade .principal .foto-botao { aspect-ratio: 16 / 10; }
+.fotos-cidade .foto:not(.principal) figcaption small { display: none; }
+@media (max-width: 860px) {
+  .fotos-cidade { grid-template-columns: repeat(3, 1fr); }
+  .fotos-cidade .principal { grid-column: 1 / -1; }
+}
+.indice-cidade { margin-top: 8px; }
+.secao-cidade { border-top: 6px solid var(--cor); }
+.secao-cidade h2 { margin-top: 0; color: var(--cor); }
+.secao-cidade p { max-width: 75ch; }
+.secao-grade { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.secao-grade .mapa { margin-bottom: 16px; }
+@media (max-width: 860px) { .secao-grade { grid-template-columns: 1fr; } }
+.lista-cidade { padding-left: 1.2em; max-width: 75ch; }
+.lista-cidade li { margin-bottom: 6px; }
+.lista-cidade li::marker { color: var(--cor); }
+
 /* ---------- Acervo, escolas, sobre ---------- */
 .lista-acervo { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 .lista-acervo li { background: var(--papel); border-radius: var(--raio); padding: 14px 18px; box-shadow: var(--sombra); }

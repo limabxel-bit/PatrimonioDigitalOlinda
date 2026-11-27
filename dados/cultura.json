@@ -104,37 +104,77 @@
           "valor": "Belém do São Francisco (PE), em 1919, por Gumercindo Pires"
         },
         {
-          "rotulo": "Em Olinda",
-          "valor": "Desde o início dos anos 1930"
+          "rotulo": "Homem da Meia-Noite",
+          "valor": "O primeiro boneco de Olinda, criado em 1932"
         },
         {
-          "rotulo": "Primeiro boneco",
-          "valor": "Homem da Meia-Noite, criado em 1932"
+          "rotulo": "Mulher do Dia",
+          "valor": "Criada em 1967 para acabar com a solidão do Homem da Meia-Noite"
+        },
+        {
+          "rotulo": "Menino da Tarde",
+          "valor": "Criado em 1974 pelo artista Silvio Botelho"
         }
       ],
       "texto": [
-        "A tradição dos bonecos gigantes nasceu em Belém do São Francisco (PE), criada em 1919 por Gumercindo Pires, e chegou a Olinda no início dos anos 1930. Desde então, personagens como o Homem da Meia-Noite, a Mulher do Dia e o Menino da Tarde, este último idealizado pelo artista plástico Silvio Botelho, tornaram-se símbolos do carnaval olindense.",
-        "Hoje há bonecos que retratam de personalidades históricas a celebridades atuais. Fora do carnaval, eles ficam expostos na Casa dos Bonecos Gigantes."
+        "A tradição dos bonecos gigantes nasceu em Belém do São Francisco (PE), criada em 1919 por Gumercindo Pires, e chegou a Olinda no início dos anos 1930.",
+        "O mais famoso é o Homem da Meia-Noite, de cartola, bigode fino e dente de ouro, criado em 1932. Em 1967 ganhou companhia: a Mulher do Dia. Em 1974, o artista plástico Silvio Botelho criou o Menino da Tarde. Os três viraram símbolos do carnaval olindense.",
+        "Hoje há bonecos que retratam de personalidades históricas a celebridades atuais, e eles desfilam juntos no Encontro dos Bonecos Gigantes. Fora do carnaval, ficam expostos na Casa dos Bonecos Gigantes."
       ],
       "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
       "fotos": [
         {
-          "commons": "Encontro dos Bonecos Gigantes 04.jpg",
-          "legenda": "Encontro dos Bonecos Gigantes",
-          "autor": "Carnaval de Olinda",
+          "commons": "Homem da Meia Noite (3236834622) (2).jpg",
+          "legenda": "O Homem da Meia-Noite, com o Mosteiro de São Bento ao fundo",
+          "autor": "Prefeitura de Olinda from Brasil",
           "licenca": "CC BY 2.0",
           "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
         },
         {
-          "commons": "Homem da Meia Noite - Carnaval 2010 (4357228562).jpg",
-          "legenda": "O Homem da Meia-Noite no carnaval de 2010",
+          "commons": "Mulher do Dia (4343555549) (2).jpg",
+          "legenda": "A Mulher do Dia, criada em 1967 para fazer companhia ao Homem da Meia-Noite",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "AvaMen.jpg",
+          "legenda": "O Menino da Tarde (de terno branco) ao lado da boneca A Vaidosa",
+          "autor": "EDMILSON NASCIMENTO",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "commons": "O Homem da Meia-noite e A Mulher do Dia.jpg",
+          "legenda": "Figuras do Homem da Meia-Noite e da Mulher do Dia numa janela",
+          "autor": "ZackTheJack",
+          "licenca": "CC BY-SA 3.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "commons": "Bonecos Gigantes de Olinda (3707791752).jpg",
+          "legenda": "Bonecos gigantes de Olinda",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "13.02.24 - 35ª Desfile dos Bonecos Gigantes de Olinda (53527385014).jpg",
+          "legenda": "Bonecos no 35º Desfile dos Bonecos Gigantes, em 2024",
+          "autor": "Prefeitura de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Homem da Meia Noite - Carnaval 2010 (4356476051).jpg",
+          "legenda": "O Homem da Meia-Noite na sede do clube, no carnaval de 2010",
           "autor": "Prefeitura de Olinda from Brasil",
           "licenca": "CC BY 2.0",
           "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
         },
         {
           "arquivo": "img/fotos/casa-dos-bonecos",
-          "legenda": "Casa dos Bonecos Gigantes e Mirins de Olinda",
+          "legenda": "Fachada da Casa dos Bonecos Gigantes e Mirins de Olinda",
           "autor": "Acervo do projeto"
         }
       ],
@@ -151,14 +191,56 @@
       "nome": "Artesanato",
       "resumo": "Miniaturas do casario, sombrinhas de frevo, bonecos e pinturas nas ruas e feiras.",
       "texto": [
-        "No Alto da Sé, no Mercado da Ribeira e pelas calçadas do sítio histórico, artesãos vendem miniaturas do casario e das igrejas pintadas em madeira, quadrinhos com as fachadas coloridas, sombrinhas de frevo, pulseiras e bonecos.",
-        "Na Rua do Amparo e nas ruas próximas há ateliês de pintores, escultores e gravadores."
+        "No Alto da Sé, no Mercado de Artesanato e no Mercado da Ribeira, artesãos vendem miniaturas do casario e das igrejas pintadas em madeira, quadrinhos com as fachadas coloridas, santos de madeira e de barro, bonecos de papel machê, sombrinhas de frevo e pulseiras.",
+        "Muitos trabalham ali mesmo, na calçada, entalhando e pintando as peças. Na Rua do Amparo e nas ruas próximas há ateliês de pintores, escultores e gravadores, muitos com cenas do carnaval e do casario."
       ],
       "fotos": [
         {
           "arquivo": "img/fotos/artesanato-de-rua-2",
           "legenda": "Miniaturas do casario pintadas em madeira e sombrinhas de frevo",
           "autor": "Acervo do projeto"
+        },
+        {
+          "commons": "Street Craftsman in Olinda.jpg",
+          "legenda": "Artesão trabalhando na calçada",
+          "autor": "Wilfredor",
+          "licenca": "CC0",
+          "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        {
+          "commons": "Artesanato - Olinda - Casario (3495223634).jpg",
+          "legenda": "Miniaturas do casario de Olinda",
+          "autor": "andressavieira",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Artesanato - Olinda - Santos (3495254728).jpg",
+          "legenda": "Santos de madeira pintados à mão",
+          "autor": "andressavieira",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Artesanato - Olinda - Carnaval (3495261944).jpg",
+          "legenda": "Pintura com cenas do carnaval e do casario",
+          "autor": "andressavieira",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Artesanato - Olinda - Boneco de Papier maché (3494441135).jpg",
+          "legenda": "Boneco de papel machê",
+          "autor": "andressavieira",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Mercado de Artesanato do Alto da Sé.jpg",
+          "legenda": "Mercado de Artesanato do Alto da Sé",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
         },
         {
           "arquivo": "img/fotos/artesanato-de-rua-1",

@@ -1,0 +1,249 @@
+{
+  "introducao": "Olinda fica no litoral de Pernambuco, a poucos quilômetros do Recife. Fundada em 1535, foi uma das vilas mais ricas do Brasil colonial e hoje guarda, nas colinas da Cidade Alta, um dos conjuntos históricos mais completos do país.",
+  "numeros": [
+    {
+      "valor": "1535",
+      "rotulo": "ano de fundação"
+    },
+    {
+      "valor": "349.976",
+      "rotulo": "habitantes (IBGE, Censo 2022)"
+    },
+    {
+      "valor": "41,3 km²",
+      "rotulo": "área do município"
+    },
+    {
+      "valor": "6 km",
+      "rotulo": "de distância do Recife"
+    },
+    {
+      "valor": "16 m",
+      "rotulo": "de altitude média"
+    },
+    {
+      "valor": "190,9 ha",
+      "rotulo": "de Patrimônio Mundial"
+    }
+  ],
+  "secoes": [
+    {
+      "id": "onde-fica",
+      "titulo": "Onde fica",
+      "cor": "#2b6cb0",
+      "mapa": true,
+      "texto": [
+        "Olinda está no litoral de Pernambuco e faz parte da Região Metropolitana do Recife. Tem o Oceano Atlântico a leste, o município de Paulista ao norte e o Recife ao sul e a oeste.",
+        "O relevo mistura planícies e colinas, algumas bem íngremes. Foi no alto dessas colinas que a vila nasceu, num lugar fácil de defender e com vista para o mar. Essa parte antiga é chamada de Cidade Alta, e a vegetação de Mata Atlântica ainda aparece entre as casas e nos quintais.",
+        "O clima é tropical úmido: faz calor o ano inteiro, com temperaturas médias sempre acima de 18 °C, e chove bastante, principalmente entre o outono e o inverno."
+      ],
+      "fatos": [
+        {
+          "rotulo": "Estado",
+          "valor": "Pernambuco, Região Nordeste"
+        },
+        {
+          "rotulo": "Vizinhos",
+          "valor": "Recife (sul e oeste) e Paulista (norte)"
+        },
+        {
+          "rotulo": "Clima",
+          "valor": "Tropical úmido"
+        }
+      ]
+    },
+    {
+      "id": "nome",
+      "titulo": "De onde vem o nome",
+      "cor": "#e0607e",
+      "texto": [
+        "A explicação mais conhecida é uma lenda: Duarte Coelho, o primeiro donatário da Capitania de Pernambuco, ou um dos seus colonos, teria exclamado ao ver a paisagem: \"Ó, linda situação para se construir uma vila!\".",
+        "Historiadores duvidam dessa história. Francisco Adolfo de Varnhagen achava mais provável que o nome viesse de lugares de Portugal, como Linda-a-Velha ou Linda-a-Pastora, ou de Olinda, uma personagem do romance de cavalaria Amadis de Gaula, muito lido na época da fundação."
+      ]
+    },
+    {
+      "id": "historia",
+      "titulo": "Uma história de quase 500 anos",
+      "cor": "#c8553d",
+      "texto": [
+        "Antes da chegada dos portugueses, a região era ocupada pelos caetés, um povo tupi. Em 1535, Duarte Coelho fundou ali o povoado que, em 12 de março de 1537, virou vila e sede da Capitania de Pernambuco.",
+        "Com a cana-de-açúcar, Olinda enriqueceu depressa. Escritores da época a chamavam de \"Lisboa pequena\" e, em 1612, a vila concentrava a produção de todos os engenhos de Pernambuco. Entre 1624 e 1625 chegou a ser a sede do governo do Brasil colonial.",
+        "Tanta riqueza atraiu os holandeses. Em 1630 eles tomaram a vila e, em 1631, a incendiaram, depois de levar materiais das construções para o Recife, que virou a capital da Nova Holanda. Depois da expulsão dos holandeses, em 1654, Olinda foi reconstruída e voltou a ser capital, mas a rivalidade com o Recife levou à Guerra dos Mascates (1710–1711).",
+        "Em 1676 virou cidade e sede do primeiro bispado de Pernambuco. Por volta de 1800, com o Seminário, e a partir de 1828, com o curso de Direito no Mosteiro de São Bento, tornou-se uma cidade de estudantes. Em 1827 o Recife passou a ser a capital, e Olinda ficou quase parada no tempo durante o século XIX. Foi justamente isso que ajudou a preservar o casario. No século XX, a cidade renasceu com o turismo e a cultura."
+      ],
+      "curiosidade": "Em 1860, o astrônomo francês Emmanuel Liais descobriu, do Observatório do Alto da Sé, o Cometa Olinda: o primeiro cometa relatado a partir de observações na América Latina e o único descoberto no Brasil.",
+      "link": {
+        "texto": "Veja a linha do tempo completa",
+        "url": "#/linha-do-tempo"
+      }
+    },
+    {
+      "id": "sitio-historico",
+      "titulo": "O Sítio Histórico",
+      "cor": "#2e9e6b",
+      "texto": [
+        "Quase um terço do município é tombado. A proteção começou na década de 1930, com o tombamento dos principais monumentos pelo IPHAN, e depois se estendeu ao conjunto da cidade antiga.",
+        "Em 1980, uma lei federal (Lei nº 6.863) declarou Olinda Monumento Nacional. Em 1982, o Centro Histórico entrou na Lista do Patrimônio Mundial da UNESCO, dois anos depois de Ouro Preto.",
+        "Para a UNESCO, o valor de Olinda está no equilíbrio entre as construções e os jardins e quintais, que vem da divisão original dos lotes. É uma cidade de surpresas: a cada esquina aparece uma igreja, um convento ou uma capela dos Passos, e a riqueza das igrejas contrasta com a simplicidade do casario colorido."
+      ],
+      "fatos": [
+        {
+          "rotulo": "Monumento Nacional",
+          "valor": "Lei federal nº 6.863, de 26 de novembro de 1980"
+        },
+        {
+          "rotulo": "Patrimônio Mundial",
+          "valor": "UNESCO, 1982, critérios (ii) e (iv)"
+        },
+        {
+          "rotulo": "Área protegida",
+          "valor": "190,9 hectares, com zona de proteção de 624 hectares ao redor"
+        },
+        {
+          "rotulo": "Capital da Cultura",
+          "valor": "Primeira Capital Brasileira da Cultura, em 2006"
+        }
+      ]
+    },
+    {
+      "id": "arquitetura",
+      "titulo": "Casas, ruas e quintais",
+      "cor": "#d99a00",
+      "texto": [
+        "As ruas da Cidade Alta não são retas: seguem as curvas das colinas, num traçado irregular de influência medieval portuguesa. Ladeiras, becos e largos se abrem de repente para o mar ou para as torres das igrejas.",
+        "O casario é de tradição portuguesa, com fachadas coladas umas nas outras, sacadas de pedra ou de madeira, balcões com muxarabis e grandes quintais nos fundos, adaptados ao clima quente. Ao longo dos séculos, muitas fachadas ganharam platibandas e ornamentos, e hoje as cores fortes são a marca da cidade.",
+        "Nas igrejas predominam o maneirismo e o barroco, com talha dourada, painéis de azulejos portugueses e tetos pintados. Boa parte foi reconstruída depois do incêndio de 1631, por isso a arquitetura que vemos hoje é, em grande parte, dos séculos XVII e XVIII."
+      ],
+      "link": {
+        "texto": "Conheça os casarios e as igrejas",
+        "url": "#/patrimonio"
+      }
+    },
+    {
+      "id": "semana-santa",
+      "titulo": "Semana Santa e os Passos",
+      "cor": "#8a6bbf",
+      "texto": [
+        "Na Semana Santa, a Procissão dos Passos percorre o sítio histórico representando o caminho de Jesus até o Calvário. Os fiéis param em pequenas capelas, os Passos, construídas entre 1773 e 1809, que só abrem durante a procissão."
+      ],
+      "lista": [
+        "Passo da Sé",
+        "Passo do Amparo",
+        "Passo dos Quatro Cantos",
+        "Passo da Ribeira",
+        "Passo do Senhor Apresentado ao Povo"
+      ]
+    },
+    {
+      "id": "calendario",
+      "titulo": "Calendário da cidade",
+      "cor": "#e0607e",
+      "lista": [
+        "12 de março: aniversário de Olinda (elevação a vila, em 1537).",
+        "Fevereiro ou março: Carnaval, com prévias nas semanas anteriores.",
+        "Março ou abril: Semana Santa e Procissão dos Passos.",
+        "O ano todo: feiras de artesanato, rodas de samba, maracatus, afoxés e música ao vivo no sítio histórico."
+      ],
+      "link": {
+        "texto": "Saiba mais sobre o carnaval, o frevo e o maracatu",
+        "url": "#/cultura"
+      }
+    },
+    {
+      "id": "sabores",
+      "titulo": "Sabores e fazeres",
+      "cor": "#c8553d",
+      "texto": [
+        "A tapioca é um dos símbolos da cidade. No Alto da Sé, as tapioqueiras preparam na hora versões doces e salgadas, com coco, queijo coalho, carne de sol e muito mais.",
+        "Olinda também é conhecida pela cerâmica, pela talha em madeira e pelos ateliês de pintores e gravadores. Nas ruas, artesãos vendem miniaturas do casario, sombrinhas de frevo e bonecos."
+      ],
+      "link": {
+        "texto": "Veja o artesanato",
+        "url": "#/cultura/artesanato"
+      }
+    },
+    {
+      "id": "hoje",
+      "titulo": "Olinda hoje",
+      "cor": "#2b6cb0",
+      "texto": [
+        "Com cerca de 350 mil habitantes em apenas 41,3 km², Olinda é a cidade mais densamente povoada do Nordeste: são mais de 8 mil pessoas por quilômetro quadrado. Quase todo o território (96%) é urbano.",
+        "Muita gente mora em Olinda e trabalha no Recife. A economia gira em torno do comércio, dos serviços e do turismo.",
+        "Além do sítio histórico, a cidade tem bairros à beira-mar, como Bairro Novo, Casa Caiada e Rio Doce, e bairros populares cheios de cultura, como Peixinhos, Amaro Branco e Guadalupe. Há campus do IFPE e várias faculdades, e o transporte por ônibus é integrado ao do Recife."
+      ],
+      "fatos": [
+        {
+          "rotulo": "Densidade",
+          "valor": "8.474 habitantes por km², a maior do Nordeste"
+        },
+        {
+          "rotulo": "Economia",
+          "valor": "Comércio, serviços e turismo"
+        },
+        {
+          "rotulo": "Cidades-irmãs",
+          "valor": "Colônia do Sacramento (Uruguai), Vila do Conde (Portugal) e Cassino (Itália)"
+        }
+      ]
+    },
+    {
+      "id": "visitar",
+      "titulo": "Dicas para visitar",
+      "cor": "#2e9e6b",
+      "lista": [
+        "O sítio histórico fica a cerca de 6 km do centro do Recife e tem linhas de ônibus integradas ao sistema metropolitano.",
+        "Use calçado confortável: as ladeiras são íngremes e calçadas de pedra.",
+        "Vá de manhã cedo ou no fim da tarde, leve água e protetor solar.",
+        "Confira os horários das igrejas e dos museus antes de ir, porque eles variam bastante.",
+        "Prove a tapioca do Alto da Sé e assista ao pôr do sol de um dos mirantes.",
+        "Lembre que o sítio histórico é um bairro onde as pessoas moram: respeite os moradores e o patrimônio."
+      ],
+      "link": {
+        "texto": "Escolha um roteiro a pé",
+        "url": "#/roteiros"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "commons": "Centro Histórico de Olinda - Pernambuco.jpg",
+      "legenda": "Centro Histórico de Olinda",
+      "autor": "Prefeitura de Olinda",
+      "licenca": "CC BY 2.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "arquivo": "img/fotos/mirante-olinda",
+      "legenda": "Mirante com o letreiro de Olinda e o Recife ao fundo",
+      "autor": "Acervo do projeto"
+    },
+    {
+      "arquivo": "img/fotos/mirante-placas",
+      "legenda": "Placas indicam os bairros e monumentos a partir do mirante",
+      "autor": "Acervo do projeto"
+    },
+    {
+      "arquivo": "img/fotos/vista-telhados-recife",
+      "legenda": "Telhados da Cidade Alta com o Recife ao fundo",
+      "autor": "Acervo do projeto"
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Olinda (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Olinda"
+    },
+    {
+      "titulo": "Centro Histórico de Olinda (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Centro_Hist%C3%B3rico_de_Olinda"
+    },
+    {
+      "titulo": "UNESCO: Historic Centre of the Town of Olinda",
+      "url": "https://whc.unesco.org/en/list/189"
+    },
+    {
+      "titulo": "Prefeitura de Olinda",
+      "url": "https://www.olinda.pe.gov.br"
+    }
+  ]
+}

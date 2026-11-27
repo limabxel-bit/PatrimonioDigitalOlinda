@@ -2,6 +2,7 @@
 import { lerRota, esc } from './util.js';
 import { faixaCasario, fecharVisualizador } from './ui.js';
 import * as inicio from './telas/inicio.js';
+import * as cidade from './telas/cidade.js';
 import * as patrimonio from './telas/patrimonio.js';
 import * as mapa from './telas/mapa.js';
 import * as roteiros from './telas/roteiros.js';
@@ -13,6 +14,7 @@ import * as escolas from './telas/escolas.js';
 import * as sobre from './telas/sobre.js';
 
 const MENU = [
+  { rota: 'cidade', nome: 'A cidade', tela: cidade },
   { rota: 'patrimonio', nome: 'Patrimônio', tela: patrimonio },
   { rota: 'mapa', nome: 'Mapa', tela: mapa },
   { rota: 'roteiros', nome: 'Roteiros', tela: roteiros },

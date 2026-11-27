@@ -9,11 +9,12 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 ## O que tem
 
 - **Início:** capa com foto da Sé, números, destaques e atalhos.
+- **A cidade:** Olinda em números, onde fica, origem do nome, história, o sítio histórico, arquitetura, Semana Santa e os Passos, calendário, sabores, Olinda hoje e dicas de visita.
 - **Patrimônio:** 26 lugares (igrejas e conventos, monumentos e espaços, casarios, ladeiras e ruas), com busca sem acento e filtro por tipo. Cada lugar tem página com fotos, fatos, texto, curiosidade, mapa e fontes.
 - **Mapa interativo:** todos os lugares no OpenStreetMap, com filtro por tipo e lista lateral.
 - **Roteiros:** 3 roteiros a pé com paradas numeradas no mapa, distância aproximada e dicas.
 - **Cultura:** carnaval, frevo, maracatu, bonecos gigantes, artesanato e arte de rua.
-- **Linha do tempo:** de 1535 a 2012.
+- **Linha do tempo:** 34 datas, de 1535 a 2012.
 - **Galeria:** todas as fotos, com filtro por tema, opção "só fotos do projeto" e visualizador com crédito.
 - **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
 - **Para escolas:** 5 atividades para professores.
@@ -35,6 +36,7 @@ Todo o conteúdo fica em arquivos JSON na pasta `dados/`, separado do código:
 
 | Arquivo | O que tem |
 | --- | --- |
+| `dados/cidade.json` | Página "A cidade": números, seções, fotos e fontes |
 | `dados/patrimonio.json` | Tipos e lugares (texto, fatos, coordenadas, fotos, fontes) |
 | `dados/cultura.json` | Carnaval, frevo, maracatu, bonecos, artesanato, arte de rua |
 | `dados/roteiros.json` | Roteiros e as suas paradas (pelo `id` do lugar) |

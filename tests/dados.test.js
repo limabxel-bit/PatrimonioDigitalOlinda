@@ -14,11 +14,36 @@ const linha = ler('linha-do-tempo');
 const galeria = ler('galeria');
 const acervo = ler('acervo');
 const escolas = ler('escolas');
+const cidade = ler('cidade');
 
 // Caixa que cobre o município de Olinda com folga.
 const dentroDeOlinda = (i) => i.lat > -8.06 && i.lat < -7.95 && i.lon > -34.90 && i.lon < -34.82;
 
 function todasAsFotos() {
+  return [
+    ...patrimonio.itens.flatMap((i) => i.fotos || []),
+    ...cultura.itens.flatMap((i) => i.fotos || []),
+    ...galeria.extras,
+    ...cidade.fotos,
+  ];
+}
+
+test('cidade: seções com id único, título e conteúdo; links internos', () => {
+  assert.ok(cidade.introducao && cidade.numeros.length >= 4);
+  const ids = cidade.secoes.map((s) => s.id);
+  assert.equal(new Set(ids).size, ids.length, 'id de seção repetido');
+  for (const s of cidade.secoes) {
+    assert.match(s.id, /^[a-z0-9-]+$/);
+    assert.ok(s.titulo, `${s.id}: falta título`);
+    assert.ok(s.texto?.length || s.lista?.length, `${s.id}: seção vazia`);
+    if (s.link) assert.match(s.link.url, /^#\//, `${s.id}: link interno inválido`);
+  }
+  // As fotos da página da cidade também aparecem na galeria, para entrar nos créditos.
+  const naGaleria = new Set(fotosGaleria().map((f) => f.arquivo || f.commons));
+  for (const f of cidade.fotos) assert.ok(naGaleria.has(f.arquivo || f.commons), `foto da cidade fora da galeria: ${f.arquivo || f.commons}`);
+});
+
+function fotosGaleria() {
   return [
     ...patrimonio.itens.flatMap((i) => i.fotos || []),
     ...cultura.itens.flatMap((i) => i.fotos || []),
@@ -102,6 +127,7 @@ test('links externos usam https', () => {
     ...patrimonio.itens.flatMap((i) => i.fontes.map((f) => f.url)),
     ...cultura.itens.flatMap((i) => (i.fontes || []).map((f) => f.url)),
     ...linha.fontes.map((f) => f.url),
+    ...cidade.fontes.map((f) => f.url),
     ...acervo.grupos.flatMap((g) => g.itens.map((i) => i.url)),
   ];
   for (const u of urls) assert.match(u, /^https:\/\//, u);

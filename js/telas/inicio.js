@@ -3,6 +3,7 @@ import { esc, urlFoto } from '../util.js';
 import { cartaoLugar, definirTitulo, faixaCasario } from '../ui.js';
 
 const ATALHOS = [
+  { rota: 'cidade', titulo: 'A cidade', texto: 'Onde fica, o nome, a história, o sítio histórico e dicas de visita.', cor: '#2e9e6b', icone: '🏘️' },
   { rota: 'mapa', titulo: 'Mapa interativo', texto: 'Todos os lugares no mapa, com filtro por tipo.', cor: '#2b6cb0', icone: '🗺️' },
   { rota: 'roteiros', titulo: 'Roteiros a pé', texto: 'Três caminhos prontos pelas ladeiras.', cor: '#2e9e6b', icone: '🚶' },
   { rota: 'cultura', titulo: 'Cultura', texto: 'Carnaval, frevo, maracatu, bonecos e artesanato.', cor: '#e0607e', icone: '🎭' },
@@ -25,6 +26,7 @@ export async function render(main) {
         <p>Igrejas, conventos, casarios coloridos, frevo, maracatu e bonecos gigantes. Um passeio digital pelo patrimônio de Olinda, para visitantes, estudantes e professores.</p>
         <div class="botoes">
           <a class="botao" href="#/patrimonio">Explorar o patrimônio</a>
+          <a class="botao claro" href="#/cidade">Conhecer a cidade</a>
           <a class="botao claro" href="#/mapa">Abrir o mapa</a>
         </div>
       </div>

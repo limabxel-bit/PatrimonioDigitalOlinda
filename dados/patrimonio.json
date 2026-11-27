@@ -28,25 +28,31 @@
       "subtitulo": "Catedral de São Salvador do Mundo",
       "tipo": "igrejas",
       "destaque": true,
-      "resumo": "A igreja mais antiga da cidade, no ponto mais alto do sítio histórico.",
+      "resumo": "A maior igreja do século XVI do Brasil e a mais antiga de Olinda, no ponto mais alto do sítio histórico.",
       "fatos": [
         {
-          "rotulo": "Construção",
-          "valor": "1540, como Matriz de São Salvador"
+          "rotulo": "Primeira capela",
+          "valor": "Taipa, entre 1537 e 1540"
         },
         {
-          "rotulo": "Incêndio",
-          "valor": "Destruída pelos holandeses em 1631 e depois reerguida"
+          "rotulo": "Igreja de alvenaria",
+          "valor": "1584, por iniciativa do bispo Frei Antônio Barreiros"
+        },
+        {
+          "rotulo": "Catedral",
+          "valor": "Desde 1676, com a criação do Bispado de Olinda"
         },
         {
           "rotulo": "Restauro",
-          "valor": "Grande obra de restauração entre 1974 e 1976"
+          "valor": "1974 a 1976, devolvendo as feições originais"
         }
       ],
       "texto": [
-        "A Sé fica no Alto da Sé, o ponto mais elevado do sítio histórico. Foi erguida originalmente em taipa como Matriz de São Salvador e se tornou catedral quando Olinda virou sede do primeiro bispado de Pernambuco, em 1676.",
-        "Como quase toda a cidade, foi incendiada durante a ocupação holandesa, em 1631, e reconstruída depois. Passou por várias reformas ao longo dos séculos; a fachada branca e ocre de hoje, com duas torres, resulta da restauração feita na década de 1970.",
-        "Do adro da igreja se vê o mar, o casario e, ao fundo, os prédios do Recife."
+        "A Sé fica no Alto da Sé, o ponto mais elevado do sítio histórico, onde também ficava o castelo de Duarte Coelho, hoje demolido. É considerada a maior igreja quinhentista do Brasil e a mais antiga de Olinda.",
+        "A primeira construção foi uma capela simples de taipa, levantada entre 1537 e 1540 e dedicada a Cristo Salvador do Mundo. Em 1584 foi substituída por uma igreja maior, de alvenaria, que ganhou abóbada em 1591 e nave ampliada em 1599.",
+        "Durante a ocupação holandesa a igreja foi profanada e chegou a ser usada como estrebaria; no incêndio de 1631 quase nada restou. A reconstrução durou até o século XVIII, e em 1676 a antiga matriz virou catedral.",
+        "Em 1919 uma reforma trocou a fachada e descaracterizou o interior. Entre 1974 e 1976, uma restauração devolveu à igreja, até onde foi possível, as suas feições originais, entre a Renascença e o Barroco.",
+        "Por dentro, três naves são separadas por colunas de pedra. Nas capelas laterais restam azulejos, talha dourada e imagens antigas, e na capela-mor ficam o trono episcopal e os túmulos de três bispos."
       ],
       "lat": -8.0139,
       "lon": -34.84914,
@@ -71,7 +77,8 @@
           "titulo": "Olinda (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Olinda"
         }
-      ]
+      ],
+      "curiosidade": "Do adro da Sé se vê o mar, o casario e, ao fundo, os prédios do Recife. É um dos lugares preferidos para ver o pôr do sol."
     },
     {
       "id": "alto-da-se",
@@ -125,8 +132,8 @@
       "tipo": "monumentos",
       "resumo": "Torre cilíndrica com cúpula, um dos marcos visuais do largo da Sé.",
       "texto": [
-        "A torre cilíndrica com cúpula metálica fica no largo do Alto da Sé, ao lado das barracas de tapioca e de artesanato e a poucos passos do mirante.",
-        "Com a Sé, o Palácio Episcopal e a Caixa d'Água, forma o conjunto de construções que se vê de longe no alto da colina."
+        "A torre cilíndrica com cúpula fica no largo do Alto da Sé, ao lado das barracas de tapioca e de artesanato e a poucos passos do mirante.",
+        "Em 1860, o astrônomo francês Emmanuel Liais descobriu, do Observatório do Alto da Sé, um cometa que ganhou o nome de Cometa Olinda. Foi o primeiro cometa relatado a partir de observações na América Latina e o único descoberto no Brasil."
       ],
       "lat": -8.01339,
       "lon": -34.85087,
@@ -141,8 +148,13 @@
         {
           "titulo": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/#map=19/-8.01339/-34.85087"
+        },
+        {
+          "titulo": "Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Olinda"
         }
-      ]
+      ],
+      "curiosidade": "O Cometa Olinda é o único cometa descoberto a partir do Brasil."
     },
     {
       "id": "mosteiro-de-sao-bento",
@@ -150,11 +162,23 @@
       "subtitulo": "Igreja e mosteiro beneditino",
       "tipo": "igrejas",
       "destaque": true,
-      "resumo": "Mosteiro beneditino com altar-mor em talha dourada; abrigou o primeiro curso de Direito de Olinda.",
+      "resumo": "O primeiro mosteiro beneditino do Brasil, com um dos altares de talha dourada mais famosos do país.",
       "fatos": [
         {
-          "rotulo": "Ordem",
-          "valor": "Beneditinos, em Olinda desde o fim do século XVI"
+          "rotulo": "Primeiro mosteiro",
+          "valor": "1597 a 1599, o primeiro beneditino do Brasil"
+        },
+        {
+          "rotulo": "Igreja atual",
+          "valor": "Construída de cerca de 1660 a 1761"
+        },
+        {
+          "rotulo": "Altar-mor",
+          "valor": "Cedro folheado a ouro, de 1783 a 1786"
+        },
+        {
+          "rotulo": "Basílica",
+          "valor": "Elevada a Basílica Menor em 1998"
         },
         {
           "rotulo": "Curso de Direito",
@@ -162,8 +186,10 @@
         }
       ],
       "texto": [
-        "Os monges beneditinos se instalaram em Olinda no fim do século XVI. O mosteiro foi incendiado pelos holandeses em 1631 e reconstruído nos séculos seguintes. A igreja é conhecida pelo altar-mor em talha dourada.",
-        "Em 15 de maio de 1828, o mosteiro recebeu a inauguração de um dos dois primeiros cursos jurídicos do Brasil, criados por decreto imperial em 1827. O curso funcionou em Olinda até ser transferido para o Recife, onde deu origem à Faculdade de Direito do Recife."
+        "Os monges beneditinos chegaram a Pernambuco em 1586, a convite do donatário Jorge de Albuquerque Coelho. Moraram primeiro na Igreja de São João Batista dos Militares e depois na ermida de Nossa Senhora do Monte, até construírem, entre 1597 e 1599, o primeiro mosteiro beneditino do Brasil.",
+        "No incêndio de 1631 só o arquivo escapou. O mosteiro foi reconstruído e voltou a funcionar em 1656. A igreja atual começou a ser erguida por volta de 1660 e só ficou pronta em 1761, com fachada desenhada pelo mestre-pedreiro Francisco Nunes Soares e uma torre com carrilhão.",
+        "O destaque é o altar-mor, de cedro inteiramente folheado a ouro, feito entre 1783 e 1786: um dos exemplos mais belos de talha dourada do Brasil. A sacristia, com teto pintado sobre a vida de São Bento e um grande lavabo de mármore português, está entre as mais ricas de Olinda.",
+        "Em 15 de maio de 1828, o mosteiro recebeu a inauguração de um dos dois primeiros cursos jurídicos do Brasil, criados por decreto imperial em 1827. O curso depois foi transferido para o Recife e deu origem à Faculdade de Direito do Recife."
       ],
       "lat": -8.01989,
       "lon": -34.85175,
@@ -190,7 +216,8 @@
           "titulo": "Faculdade de Direito do Recife (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Faculdade_de_Direito_do_Recife"
         }
-      ]
+      ],
+      "curiosidade": "Em 2001, o altar-mor foi desmontado e levado a Nova York, onde foi a atração principal da exposição \"Brasil: Corpo e Alma\", no Museu Guggenheim. Depois voltou para Olinda."
     },
     {
       "id": "convento-de-sao-francisco",
@@ -203,6 +230,10 @@
         {
           "rotulo": "Construção inicial",
           "valor": "A partir de 1585"
+        },
+        {
+          "rotulo": "Projeto",
+          "valor": "Frei Francisco dos Santos"
         },
         {
           "rotulo": "Reconstrução",
@@ -219,7 +250,8 @@
       ],
       "texto": [
         "Erguido a partir de 1585 pelos frades franciscanos, o convento é considerado o primeiro do Brasil dedicado à ordem de São Francisco. Depois dos danos sofridos durante a dominação holandesa, foi reconstruído e ganhou as feições barrocas que conhecemos hoje.",
-        "O conjunto reúne a igreja de Nossa Senhora das Neves e três capelas: a do Capítulo, a de Sant'Ana e a de São Roque. No claustro, dezesseis painéis de azulejos portugueses narram, em cenas detalhadas, a vida e a morte de São Francisco de Assis."
+        "O conjunto reúne a igreja de Nossa Senhora das Neves e três capelas: a do Capítulo, a de Sant'Ana e a de São Roque. No claustro, dezesseis painéis de azulejos portugueses narram, em cenas detalhadas, a vida e a morte de São Francisco de Assis.",
+        "Na frente do convento há um cruzeiro esculpido em arenito tirado dos arrecifes. Os tetos da igreja, da sacristia e da capela têm caixotões de madeira com pinturas do século XVIII, e o convento guarda uma biblioteca de obras raras: foi ali que funcionou a primeira biblioteca pública de Pernambuco."
       ],
       "curiosidade": "Os azulejos do claustro e das capelas são de origem portuguesa e estão entre os conjuntos de azulejaria colonial mais completos preservados no país.",
       "lat": -8.01389,
@@ -246,10 +278,12 @@
       "subtitulo": "Convento e Igreja de Nossa Senhora do Carmo",
       "tipo": "igrejas",
       "destaque": true,
-      "resumo": "Igreja carmelita de duas torres, no alto de uma colina gramada perto do mar.",
+      "resumo": "O templo carmelita mais antigo das Américas, no alto de uma colina gramada perto do mar.",
       "texto": [
-        "Os frades carmelitas chegaram a Olinda no fim do século XVI, e a Igreja do Carmo é considerada uma das primeiras igrejas carmelitas do Brasil.",
-        "Fica no alto de uma colina gramada, de frente para a Praça do Carmo, perto da praia. A fachada tem duas torres com cúpulas e frontão recortado; ao lado, um cruzeiro de pedra marca o adro."
+        "É o templo mais antigo da Ordem dos Carmelitas nas Américas. A construção começou por volta de 1580, quando os frades se instalaram em Olinda, na ermida de Santo Antônio e São Gonçalo. O nome completo é Igreja de Nossa Senhora do Carmo do Antigo Convento de Santo Antônio do Carmo.",
+        "A igreja e o convento foram muito danificados no incêndio de 1631. A partir de 1654 os frades voltaram e reconstruíram tudo: em 1704 começaram as obras internas e foi erguido o cruzeiro em frente, e a torre do lado sul ficou pronta em 1726.",
+        "Em 1820 o templo foi fechado e o convento ficou abandonado; no século XIX parte dele desabou. Restaurações no fim do século XIX e, depois, pelo IPHAN, entre 1966 e 1968, devolveram à igreja o seu desenho original, que mistura o maneirismo italiano com elementos barrocos.",
+        "Fica no alto de uma colina gramada, de frente para a Praça do Carmo e perto da praia."
       ],
       "lat": -8.0175,
       "lon": -34.8493,
@@ -272,6 +306,24 @@
           "titulo": "Igreja do Carmo de Olinda (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Igreja_do_Carmo_de_Olinda"
         }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Início",
+          "valor": "Por volta de 1580, na ermida de Santo Antônio e São Gonçalo"
+        },
+        {
+          "rotulo": "Reconstrução",
+          "valor": "A partir de 1654, depois do incêndio holandês"
+        },
+        {
+          "rotulo": "Torre sul",
+          "valor": "Concluída em 1726"
+        },
+        {
+          "rotulo": "Restauro do IPHAN",
+          "valor": "1966 a 1968"
+        }
       ]
     },
     {
@@ -279,10 +331,12 @@
       "nome": "Igreja da Misericórdia",
       "subtitulo": "Igreja de Nossa Senhora da Misericórdia",
       "tipo": "igrejas",
-      "resumo": "Igreja da Santa Casa, no alto da ladeira que leva o seu nome.",
+      "resumo": "Igreja da primeira confraria do Brasil, ao lado do que foi o primeiro hospital do país.",
       "texto": [
-        "Ligada à Santa Casa de Misericórdia, a igreja fica no alto da colina, perto do Alto da Sé, e dá nome à ladeira mais conhecida de Olinda.",
-        "Construída no século XVI, foi atingida pelo incêndio de 1631 e refeita depois. O interior guarda talha dourada e azulejos."
+        "Em 1539 foi criada a Irmandade da Santa Casa de Misericórdia de Olinda, a primeira confraria do Brasil. Já em 1540 havia no local uma igreja com uma enfermaria ao lado: a Santa Casa de Misericórdia de Olinda, considerada o primeiro hospital do país.",
+        "Com o incêndio de 1631, os irmãos deixaram a cidade e só voltaram em 1654. No ano seguinte a igreja foi reconstruída no mesmo lugar, um pouco menor, e recebeu reformas até o fim do século XVIII: a data mais recente, 1771, está sobre o arco do cruzeiro. O hospital fechou em 1860, e em 1896 o conjunto foi entregue aos beneditinos.",
+        "A fachada é simples e elegante, com um brasão real sobre a porta e a torre à esquerda. Por dentro, o teto tem pinturas da vida de Nossa Senhora em molduras entalhadas, e a capela-mor é toda coberta de talha dourada e pinturas.",
+        "A igreja fica na beira de um declive, no alto da ladeira que leva o seu nome, perto do Alto da Sé."
       ],
       "lat": -8.01302,
       "lon": -34.85225,
@@ -300,6 +354,24 @@
           "titulo": "Igreja de Nossa Senhora da Misericórdia (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_da_Miseric%C3%B3rdia_(Olinda)"
         }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Irmandade",
+          "valor": "Criada em 1539, a primeira confraria do Brasil"
+        },
+        {
+          "rotulo": "Santa Casa",
+          "valor": "Hospital anexo desde 1540, considerado o primeiro do país"
+        },
+        {
+          "rotulo": "Reconstrução",
+          "valor": "1655, menor que a original"
+        },
+        {
+          "rotulo": "Tombamento",
+          "valor": "IPHAN, 1938"
+        }
       ]
     },
     {
@@ -307,10 +379,12 @@
       "nome": "Igreja da Graça",
       "subtitulo": "Igreja de Nossa Senhora da Graça",
       "tipo": "igrejas",
-      "resumo": "Igreja do antigo colégio dos jesuítas, hoje parte do Seminário de Olinda.",
+      "resumo": "Uma das primeiras igrejas do Brasil, do antigo colégio dos jesuítas, onde ensinou o Padre Antônio Vieira.",
       "texto": [
-        "A igreja pertenceu ao colégio que os jesuítas mantiveram em Olinda desde o século XVI. Depois da expulsão da Companhia de Jesus, o conjunto passou a abrigar o Seminário de Olinda.",
-        "Fica entre o Alto da Sé e o Convento de São Francisco, numa das encostas voltadas para o mar."
+        "Começou como um oratório de taipa em 1551, por ordem de Duarte Coelho, numa área doada aos jesuítas para a catequese dos indígenas, com um colégio e um jardim. Em 1567 virou uma capela de alvenaria e, entre 1584 e 1592, ganhou nave, fachada e telhado.",
+        "Antes do incêndio de 1631, os padres enterraram os objetos de valor para escondê-los. Depois da guerra, o tesouro foi desenterrado e mandado para Portugal, mas o navio foi atacado por piratas e tudo se perdeu.",
+        "Igreja e colégio foram reerguidos em 1661 e 1662, e no colégio o Padre Antônio Vieira ensinou Retórica. Com a expulsão dos jesuítas, em 1759, o conjunto foi desativado e depois passou a abrigar o Seminário de Olinda.",
+        "A fachada é bem simples, no estilo maneirista. Por dentro, os altares das capelas junto ao arco do cruzeiro estão entre os mais antigos do Brasil, e o forro de madeira do teto ainda é do século XVII."
       ],
       "lat": -8.01267,
       "lon": -34.84809,
@@ -327,6 +401,24 @@
         {
           "titulo": "Igreja de Nossa Senhora da Graça (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_da_Gra%C3%A7a_(Olinda)"
+        }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Origem",
+          "valor": "Oratório de taipa de 1551, doado aos jesuítas"
+        },
+        {
+          "rotulo": "Alvenaria",
+          "valor": "1567, obra do padre Antônio Pires"
+        },
+        {
+          "rotulo": "Reconstrução",
+          "valor": "1661 e 1662, depois do incêndio holandês"
+        },
+        {
+          "rotulo": "Hoje",
+          "valor": "Parte do Seminário de Olinda, no Morro do Seminário"
         }
       ]
     },
@@ -347,8 +439,9 @@
         }
       ],
       "texto": [
-        "Fundada pela irmandade dos homens pardos no início do século XVII, a igreja foi atingida pelos incêndios da ocupação holandesa e reconstruída depois.",
-        "É reconhecida pelas talhas douradas e imagens barrocas, e dá nome a uma das ruas mais conhecidas do sítio histórico."
+        "Fica no Largo do Amparo. Foi erguida em 1613 pela Irmandade de Nossa Senhora do Amparo e reedificada em 1644, depois de ser parcialmente destruída no incêndio dos holandeses.",
+        "As obras continuaram até o fim do século XVIII, quando a igreja ganhou a forma barroca definitiva; na verdade, ela nunca foi totalmente concluída. Os altares se destacam pelas talhas douradas.",
+        "Dá nome a uma das ruas mais conhecidas do sítio histórico, a Rua do Amparo."
       ],
       "lat": -8.01192,
       "lon": -34.85357,
@@ -373,10 +466,10 @@
       "nome": "Igreja do Rosário dos Homens Pretos",
       "subtitulo": "Igreja de Nossa Senhora do Rosário",
       "tipo": "igrejas",
-      "resumo": "Igreja erguida por uma irmandade de homens negros, escravizados e libertos.",
+      "resumo": "A primeira igreja do Brasil pertencente a uma irmandade de negros.",
       "texto": [
-        "A igreja foi construída por uma irmandade de homens negros, escravizados e libertos, devotos de Nossa Senhora do Rosário.",
-        "No Brasil colonial, essas irmandades eram espaços de fé, de ajuda mútua e de organização da população negra. A igreja é um testemunho importante dessa história."
+        "É considerada a primeira igreja do Brasil pertencente a uma irmandade de negros. Há referências à Irmandade dos Homens Pretos de Olinda desde meados do século XVI, e a igreja é bem documentada a partir de 1627.",
+        "No Brasil colonial, as irmandades eram espaços de fé, de ajuda mútua e de organização da população negra, escravizada e liberta. Em volta da igreja eram realizadas as congadas, festas que mantinham vivas tradições de origem africana."
       ],
       "lat": -8.01005,
       "lon": -34.85352,
@@ -394,16 +487,27 @@
           "titulo": "Igreja de Nossa Senhora do Rosário dos Homens Pretos (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Igreja_de_Nossa_Senhora_do_Ros%C3%A1rio_dos_Homens_Pretos_(Olinda)"
         }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Irmandade",
+          "valor": "Referências desde meados do século XVI"
+        },
+        {
+          "rotulo": "Igreja",
+          "valor": "Bem documentada a partir de 1627"
+        }
       ]
     },
     {
       "id": "igreja-sao-joao-batista-dos-militares",
       "nome": "Igreja de São João Batista dos Militares",
       "tipo": "igrejas",
-      "resumo": "Pequena igreja que, segundo a tradição, escapou do incêndio de 1631.",
+      "resumo": "Uma das poucas construções que escaparam do incêndio de 1631; serviu de primeira casa aos beneditinos.",
       "texto": [
-        "Pequena igreja do período colonial, ligada à irmandade dos militares.",
-        "Segundo a tradição, foi a única igreja de Olinda que não foi destruída no incêndio provocado pelos holandeses em 1631."
+        "A igrejinha é da segunda metade do século XVI. Em 1586 serviu de primeira moradia aos monges beneditinos em Pernambuco.",
+        "Foi um dos poucos prédios que sobreviveram ao incêndio de 1631, provavelmente porque ficava fora do centro da vila. Por isso, entre 1656 e 1669, funcionou como igreja matriz enquanto a Sé era reconstruída.",
+        "Em 1695 passou para a Irmandade de São João Batista dos Militares. Sofreu um incêndio em 1773 e foi recuperada; nos anos 1940 e 1950 o IPHAN devolveu a ela a forma maneirista original. Depois de anos de abandono, o telhado desabou em 2009, e a igreja foi restaurada pelo IPHAN com a Prefeitura de Olinda."
       ],
       "lat": -8.01025,
       "lon": -34.85489,
@@ -421,16 +525,32 @@
           "titulo": "Igreja de São João Batista dos Militares (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jo%C3%A3o_Batista_dos_Militares"
         }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Construção",
+          "valor": "Segunda metade do século XVI, estilo maneirista"
+        },
+        {
+          "rotulo": "Matriz provisória",
+          "valor": "1656 a 1669, durante a reconstrução da Sé"
+        },
+        {
+          "rotulo": "Irmandade dos Militares",
+          "valor": "Desde 1695"
+        }
       ]
     },
     {
       "id": "mosteiro-do-monte",
       "nome": "Mosteiro de Nossa Senhora do Monte",
       "tipo": "igrejas",
-      "resumo": "Uma das igrejas mais antigas de Olinda, no alto de uma colina ao norte do sítio histórico.",
+      "resumo": "Ermida citada já no Foral de Olinda, de 1537, hoje mosteiro de monjas beneditinas.",
       "texto": [
-        "A igreja de Nossa Senhora do Monte fica no alto de uma das colinas de Olinda, ao norte do centro histórico, e está entre as mais antigas da cidade.",
-        "O mosteiro é habitado por monjas beneditinas."
+        "A ermida de Nossa Senhora do Monte é uma das igrejas mais antigas do Brasil colonial. O Foral de Olinda, de 12 de março de 1537, já fala dela e das terras do outeiro do Monte.",
+        "Em 1596 a ermida passou aos monges beneditinos, que moraram ali até se mudarem para o Mosteiro de São Bento. Depois, o lugar virou retiro dos noviços.",
+        "O mosteiro atual foi fundado em 15 de agosto de 1963 por sete monjas vindas de Belo Horizonte, e virou abadia em 1974.",
+        "Na entrada há três portais do século XVII. O altar-mor tem 10 metros de altura; ao restaurá-lo, encontraram azulejos portugueses escondidos atrás dele."
       ],
       "lat": -8.00479,
       "lon": -34.85032,
@@ -447,6 +567,20 @@
         {
           "titulo": "Mosteiro Nossa Senhora do Monte (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Mosteiro_Nossa_Senhora_do_Monte"
+        }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Primeiro registro",
+          "valor": "Foral de Olinda, 12 de março de 1537"
+        },
+        {
+          "rotulo": "Beneditinos",
+          "valor": "Em 1596 a ermida passa aos monges"
+        },
+        {
+          "rotulo": "Mosteiro atual",
+          "valor": "Fundado em 15 de agosto de 1963 por sete monjas"
         }
       ]
     },
@@ -521,11 +655,47 @@
       ],
       "texto": [
         "A Casa dos Bonecos Gigantes guarda o acervo fora da folia e expõe as figuras, que retratam desde personalidades históricas até celebridades atuais, para moradores e visitantes durante o ano todo.",
+        "Entre os mais queridos estão o Homem da Meia-Noite (1932), a Mulher do Dia (1967) e o Menino da Tarde (1974).",
         "Leia mais sobre a tradição na página de Cultura."
       ],
       "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
       "localizacao": "A posição no mapa ainda não foi definida.",
       "fotos": [
+        {
+          "commons": "Che, Mandela, Lula, Obama e Michael Jackson - Bonecos de Olinda.jpg",
+          "legenda": "Bonecos de personalidades expostos para visitantes",
+          "autor": "Alberto..",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Homem da Meia Noite (3236834622) (2).jpg",
+          "legenda": "O Homem da Meia-Noite, com o Mosteiro de São Bento ao fundo",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Mulher do Dia (4343555549) (2).jpg",
+          "legenda": "A Mulher do Dia, criada em 1967 para fazer companhia ao Homem da Meia-Noite",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "AvaMen.jpg",
+          "legenda": "O Menino da Tarde (de terno branco) ao lado da boneca A Vaidosa",
+          "autor": "EDMILSON NASCIMENTO",
+          "licenca": "CC BY-SA 4.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "commons": "Bonecos Gigantes de Olinda (3707791752).jpg",
+          "legenda": "Bonecos gigantes de Olinda",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
         {
           "arquivo": "img/fotos/casa-dos-bonecos",
           "legenda": "Fachada da Casa dos Bonecos Gigantes e Mirins de Olinda",
@@ -634,7 +804,8 @@
       "tipo": "monumentos",
       "resumo": "Prédio histórico na Rua de São Bento, sede da Prefeitura.",
       "texto": [
-        "O Palácio dos Governadores fica na Rua de São Bento, a caminho do mosteiro, e hoje é a sede da Prefeitura de Olinda."
+        "O Palácio dos Governadores fica na Rua de São Bento, a caminho do mosteiro, e hoje é a sede da Prefeitura de Olinda.",
+        "Antes de serem transferidos para o Recife, os primeiros cursos de Direito de Olinda funcionaram neste prédio."
       ],
       "lat": -8.01841,
       "lon": -34.85228,
@@ -651,6 +822,10 @@
         {
           "titulo": "Prefeitura de Olinda",
           "url": "https://www.olinda.pe.gov.br"
+        },
+        {
+          "titulo": "Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Olinda"
         }
       ]
     },
