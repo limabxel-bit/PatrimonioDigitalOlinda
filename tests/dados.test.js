@@ -15,6 +15,7 @@ const galeria = ler('galeria');
 const acervo = ler('acervo');
 const escolas = ler('escolas');
 const cidade = ler('cidade');
+const visite = ler('visite');
 
 // Caixa que cobre o município de Olinda com folga.
 const dentroDeOlinda = (i) => i.lat > -8.06 && i.lat < -7.95 && i.lon > -34.90 && i.lon < -34.82;
@@ -128,8 +129,20 @@ test('links externos usam https', () => {
     ...cultura.itens.flatMap((i) => (i.fontes || []).map((f) => f.url)),
     ...linha.fontes.map((f) => f.url),
     ...cidade.fontes.map((f) => f.url),
+    ...visite.fontes.map((f) => f.url),
     ...acervo.grupos.flatMap((g) => g.itens.map((i) => i.url)),
   ];
   for (const u of urls) assert.match(u, /^https:\/\//, u);
   for (const a of escolas.itens) if (a.link) assert.match(a.link, /^#\//);
+});
+
+test('visite: seções com id único, título, conteúdo e links internos', () => {
+  assert.ok(visite.titulo && visite.introducao);
+  const ids = visite.secoes.map((x) => x.id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const x of visite.secoes) {
+    assert.match(x.id, /^[a-z0-9-]+$/);
+    assert.ok(x.titulo && (x.texto?.length || x.lista?.length), `${x.id}: seção vazia`);
+    if (x.link) assert.match(x.link.url, /^#\//);
+  }
 });

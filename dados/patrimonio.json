@@ -655,7 +655,7 @@
       ],
       "texto": [
         "A Casa dos Bonecos Gigantes de Olinda fica no Alto da Sé, na Rua Bispo Coutinho, perto da Sé e do mirante. Ali o acervo fica guardado fora da folia, e as figuras, que retratam personagens da cultura popular, artistas e celebridades, ficam expostas para moradores e visitantes durante o ano todo.",
-        "Entre os mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974). O Homem da Meia-Noite tem uma sede própria, na Estrada do Bom Sucesso, em frente à Igreja do Rosário dos Homens Pretos.",
+        "Entre os mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974). O Homem da Meia-Noite tem uma sede própria, na Estrada do Bom Sucesso, em frente à Igreja do Rosário dos Homens Pretos. No Recife, a Embaixada dos Bonecos Gigantes, na Rua do Bom Jesus, também expõe bonecos de Olinda.",
         "Leia mais sobre a tradição na página de Cultura."
       ],
       "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
@@ -709,6 +709,10 @@
         {
           "titulo": "OpenStreetMap: Casa dos Bonecos Gigantes de Olinda",
           "url": "https://www.openstreetmap.org/way/574705243"
+        },
+        {
+          "titulo": "Wikimedia Commons: Embaixada dos Bonecos Gigantes",
+          "url": "https://commons.wikimedia.org/wiki/Category:Embaixada_dos_Bonecos_Gigantes"
         }
       ],
       "lat": -8.01286,

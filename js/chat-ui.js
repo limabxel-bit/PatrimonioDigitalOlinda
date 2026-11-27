@@ -13,7 +13,7 @@ let botao;
 
 async function obterBase() {
   if (!base) {
-    const dados = await carregarVarios('patrimonio', 'cultura', 'roteiros', 'cidade', 'linha-do-tempo', 'chat');
+    const dados = await carregarVarios('patrimonio', 'cultura', 'roteiros', 'cidade', 'linha-do-tempo', 'visite', 'chat');
     base = construirBase(dados);
   }
   return base;

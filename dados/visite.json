@@ -1,0 +1,123 @@
+{
+  "titulo": "Planeje a sua visita",
+  "introducao": "Informações práticas para conhecer o Sítio Histórico de Olinda: quanto tempo reservar, como chegar, o que levar e como aproveitar o carnaval. Para horários, preços e serviços, que mudam com frequência, procure a Prefeitura de Olinda.",
+  "secoes": [
+    {
+      "id": "quanto-tempo",
+      "titulo": "Quanto tempo reservar",
+      "cor": "#2b6cb0",
+      "texto": [
+        "Para ver o principal do sítio histórico, reserve de meio dia a um dia inteiro. Cada roteiro a pé do site leva de 1h30 a 2h30.",
+        "Se puder, vá em dois períodos: de manhã para as igrejas e os museus, e no fim da tarde para o pôr do sol e a tapioca no Alto da Sé."
+      ],
+      "link": { "texto": "Escolha um roteiro a pé", "url": "#/roteiros" }
+    },
+    {
+      "id": "como-chegar",
+      "titulo": "Como chegar",
+      "cor": "#2e9e6b",
+      "texto": [
+        "O sítio histórico fica a cerca de 6 km do centro do Recife. O aeroporto da região fica no Recife.",
+        "Olinda faz parte do Grande Recife Consórcio de Transporte Metropolitano: as linhas de ônibus são integradas às do Recife, e a cidade tem terminais integrados, onde dá para trocar de linha sem pagar outra passagem. Para linhas e horários atualizados, consulte o Grande Recife ou a Prefeitura."
+      ],
+      "link": { "texto": "Abrir o mapa", "url": "#/mapa" }
+    },
+    {
+      "id": "o-que-levar",
+      "titulo": "Quando ir e o que levar",
+      "cor": "#d99a00",
+      "texto": [
+        "Faz calor o ano inteiro, e chove mais entre o outono e o inverno. Para fugir do sol forte, passeie de manhã cedo ou no fim da tarde.",
+        "Use calçado confortável, porque as ladeiras são íngremes e calçadas de pedra. Leve água, protetor solar e chapéu."
+      ],
+      "lista": [
+        "Confira os horários das igrejas e dos museus antes de ir, porque eles variam bastante.",
+        "Lembre que o sítio histórico é um bairro onde as pessoas moram: respeite os moradores e o patrimônio.",
+        "Para saber se a água das praias está boa para banho, consulte os avisos oficiais no dia."
+      ]
+    },
+    {
+      "id": "acessibilidade",
+      "titulo": "Acessibilidade",
+      "cor": "#8a6bbf",
+      "texto": [
+        "O sítio histórico fica sobre colinas: as ladeiras são íngremes e calçadas de pedra irregular, o que pode dificultar a vida de quem usa cadeira de rodas ou tem mobilidade reduzida. Muitas igrejas têm degraus na entrada.",
+        "Antes de ir, procure a Prefeitura de Olinda para saber sobre acessibilidade e transporte até os pontos mais altos, como o Alto da Sé."
+      ]
+    },
+    {
+      "id": "familia",
+      "titulo": "Com crianças e idosos",
+      "cor": "#e0607e",
+      "texto": [
+        "Olinda é um ótimo passeio em família, mas vá com calma: as ladeiras cansam e o sol é forte. Prefira a manhã ou o fim da tarde, leve água, protetor solar e chapéu, e faça pausas nas igrejas e nos mirantes.",
+        "Carrinho de bebê sofre no calçamento de pedra. No carnaval, as ladeiras ficam muito cheias; com crianças pequenas ou idosos, prefira horários e lugares mais tranquilos."
+      ],
+      "link": { "texto": "Atividades para escolas", "url": "#/escolas" }
+    },
+    {
+      "id": "guias",
+      "titulo": "Guias de turismo",
+      "cor": "#c8553d",
+      "texto": [
+        "Os roteiros do site podem ser feitos por conta própria, com o mapa no celular. Para contratar um guia de turismo credenciado, procure o atendimento ao turista da Prefeitura de Olinda."
+      ],
+      "link": { "texto": "Ver os roteiros", "url": "#/roteiros" }
+    },
+    {
+      "id": "carnaval",
+      "titulo": "Carnaval na prática",
+      "cor": "#e0607e",
+      "lista": [
+        "É de rua e gratuito: não precisa de ingresso nem abadá para acompanhar os blocos.",
+        "Algumas agremiações vendem camisas antes do carnaval, que ajudam a pagar os custos do desfile, mas ninguém precisa delas para brincar.",
+        "O Homem da Meia-Noite abre a festa à meia-noite do sábado de Zé Pereira; o Encontro dos Bonecos Gigantes é na terça-feira de carnaval.",
+        "Os pontos mais cheios são os Quatro Cantos, a Rua do Amparo, a Ladeira da Misericórdia, o Alto da Sé e a frente da Prefeitura.",
+        "Com tanta gente, combine um ponto de encontro com o seu grupo e leve só o necessário."
+      ],
+      "link": { "texto": "Tudo sobre o carnaval", "url": "#/cultura/carnaval" }
+    },
+    {
+      "id": "comer",
+      "titulo": "Onde comer",
+      "cor": "#d99a00",
+      "texto": [
+        "No Alto da Sé, as tapioqueiras preparam na hora tapiocas doces e salgadas. Prove também o bolo de rolo e a cartola, doces típicos de Pernambuco.",
+        "O site não indica restaurantes específicos, mas no sítio histórico há várias opções."
+      ],
+      "link": { "texto": "Sabores e fazeres", "url": "#/cidade/sabores" }
+    },
+    {
+      "id": "noite",
+      "titulo": "Vida cultural e noite",
+      "cor": "#2b6cb0",
+      "texto": [
+        "O sítio histórico tem vida cultural o ano todo: rodas de samba, maracatus, afoxés, música ao vivo e feirinhas de artesanato, além de bares e restaurantes culturais. No carnaval e nas prévias, a festa toma as ladeiras dia e noite.",
+        "A programação muda bastante. Para saber o que vai acontecer nos dias da sua visita, consulte a agenda da Prefeitura de Olinda."
+      ],
+      "link": { "texto": "Calendário da cidade", "url": "#/cidade/calendario" }
+    },
+    {
+      "id": "servicos",
+      "titulo": "Horários, preços e serviços",
+      "cor": "#2e9e6b",
+      "texto": [
+        "Horários de igrejas e museus, preços de entrada, hospedagem, restaurantes, segurança, estacionamento e serviços como bancos, farmácias e hospitais mudam com frequência e não estão neste site.",
+        "Para essas informações, procure o atendimento ao turista da Prefeitura de Olinda ou pergunte no próprio local."
+      ]
+    },
+    {
+      "id": "este-site",
+      "titulo": "Sobre este site",
+      "cor": "#8a6bbf",
+      "texto": [
+        "O Patrimônio Digital de Olinda trata do Sítio Histórico de Olinda: lugares, cultura, história e roteiros. Ele não traz informações sobre outras cidades ou passeios fora de Olinda.",
+        "O Recife fica a 6 km, e dá para combinar as duas cidades no mesmo dia."
+      ]
+    }
+  ],
+  "fontes": [
+    { "titulo": "Prefeitura de Olinda", "url": "https://www.olinda.pe.gov.br" },
+    { "titulo": "Olinda (Wikipédia)", "url": "https://pt.wikipedia.org/wiki/Olinda" }
+  ]
+}

@@ -39,7 +39,8 @@ export function raiz(palavra) {
 }
 
 function termos(texto) {
-  return limpar(texto).split(' ').filter((t) => t && !PALAVRAS_VAZIAS.has(t)).map(raiz);
+  // Números curtos ("2", "15") não identificam assunto; anos ("1535") sim.
+  return limpar(texto).split(' ').filter((t) => t && !PALAVRAS_VAZIAS.has(t) && !/^\d{1,2}$/.test(t)).map(raiz);
 }
 
 /** Procura uma expressão (já limpa) como palavras inteiras dentro de um texto limpo. Devolve a posição ou -1. */
@@ -58,6 +59,7 @@ function frases(texto) {
  */
 export function construirBase(dados) {
   const { patrimonio, cultura, roteiros, cidade, linhaDoTempo, chat } = dados;
+  const visite = dados.visite || { secoes: [] };
   const nomeTipo = Object.fromEntries((patrimonio.tipos || []).map((t) => [t.id, t.nome]));
   const entidades = [];
 
@@ -107,6 +109,9 @@ export function construirBase(dados) {
     for (const f of s.fatos || []) addDoc(`${f.rotulo}: ${f.valor}.`, s.titulo, `#/cidade/${s.id}`);
   }
   for (const ev of linhaDoTempo.itens) addDoc(`${ev.ano}: ${ev.titulo}. ${ev.texto}`, 'Linha do tempo', '#/linha-do-tempo');
+  for (const s of visite.secoes) {
+    for (const t of [...(s.texto || []), ...(s.lista || [])]) addDoc(t, s.titulo, `#/visite/${s.id}`);
+  }
 
   const df = new Map();
   for (const d of docs) for (const t of d.termos) df.set(t, (df.get(t) || 0) + 1);
@@ -129,7 +134,15 @@ export function construirBase(dados) {
   const entidadePorLink = new Map(entidades.map((e) => [e.link, e]));
   const fora = Object.entries(chat.foraDoSite.temas).map(([tema, palavras]) => ({ tema, palavras: palavras.map(limpar) }));
 
-  return { chat, entidades, docs, idf, intencoes, fora, resolverFoto, entidadePorLink };
+  // Palavras que mostram que a pergunta é sobre o assunto do site (Olinda, patrimônio, cultura, visita).
+  const dominio = new Set([
+    ...(chat.temasDoSite || []),
+    ...chat.intencoes.flatMap((i) => i.grupos[0] || []),
+    ...entidades.flatMap((e) => e.apelidos),
+  ].flatMap((x) => termos(x)));
+  const foraDoAssunto = (chat.foraDoAssunto?.palavras || []).map(limpar);
+
+  return { chat, entidades, docs, idf, intencoes, fora, resolverFoto, entidadePorLink, dominio, foraDoAssunto };
 }
 
 function acharEntidade(base, q) {
@@ -299,6 +312,12 @@ export function responder(base, pergunta, contexto = {}) {
   const achado = acharEntidade(base, q);
   const intencao = acharIntencao(base, q);
   const fora = acharForaDoSite(base, q);
+
+  // Assunto que não tem nada a ver com o site (futebol, piadas, política...): recusa educadamente.
+  const assuntoAlheio = base.foraDoAssunto.some((p) => posicao(q, p) >= 0);
+  if (assuntoAlheio && !achado && !(intencao && intencao.grupos >= 2)) {
+    return { resposta: base.chat.foraDoAssunto, contexto };
+  }
   const novo = (e) => ({ ultimaEntidade: e ? e.id : contexto.ultimaEntidade });
 
   // Informação prática que o site não tem (horários, preços...).
@@ -332,5 +351,7 @@ export function responder(base, pergunta, contexto = {}) {
   const livre = buscaLivre(base, q);
   if (livre) return { resposta: livre, contexto };
 
-  return { resposta: base.chat.naoSei, contexto };
+  // Nada encontrado: se a pergunta nem fala de Olinda, patrimônio ou visita, é fora do assunto.
+  const sobreOSite = termos(q).some((t) => base.dominio.has(t));
+  return { resposta: sobreOSite ? base.chat.naoSei : base.chat.foraDoAssunto, contexto };
 }

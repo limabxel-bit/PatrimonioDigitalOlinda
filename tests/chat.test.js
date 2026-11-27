@@ -11,6 +11,7 @@ const base = construirBase({
   roteiros: ler('roteiros'),
   cidade: ler('cidade'),
   linhaDoTempo: ler('linha-do-tempo'),
+  visite: ler('visite'),
   chat: ler('chat'),
 });
 
@@ -39,7 +40,7 @@ const casos = [
   ['Onde comer tapioca?', /Alto da Sé/, '#/cidade/sabores'],
   ['Por que o nome Olinda?', /linda/, '#/cidade/nome'],
   ['Quando Olinda foi fundada?', /1535/, null],
-  ['Como chegar do Recife?', /6 km/, '#/cidade/visitar'],
+  ['Como chegar do Recife?', /6 km/, '#/visite/como-chegar'],
   ['Me fale do Mosteiro de São Bento', /beneditino/, '#/patrimonio/mosteiro-de-sao-bento'],
   ['Me fale da Sé', /século XVI/, '#/patrimonio/se-de-olinda'],
   ['O que é frevo?', /UNESCO|ferver|Recife/, '#/cultura/frevo'],
@@ -75,7 +76,7 @@ const casos = [
   ['qual a ladeira mais famosa', /Misericórdia/, '#/patrimonio/ladeira-da-misericordia'],
   ['por que as casas são coloridas', /cores/, null],
   ['o que é o sítio histórico', /Cidade Alta/, null],
-  ['porto de galinhas', /guia de Olinda/, null],
+  ['porto de galinhas', /trata só do Sítio Histórico/, '#/visite/este-site'],
   ['quem foi duarte coelho', /fundador de Olinda/, '#/cidade/personagens'],
   ['quem foi maurício de nassau', /Nassau/, '#/cidade/personagens'],
   ['o que significa sé', /bispo/, null],
@@ -130,7 +131,7 @@ test('lembra do último lugar em perguntas curtas', () => {
 });
 
 test('pergunta sem sentido ou vazia não quebra', () => {
-  assert.match(texto(pergunta('asdfgh qwerty').resposta), /não encontrei/);
+  assert.match(texto(pergunta('asdfgh qwerty').resposta), /não encontrei|só posso ajudar/);
   assert.match(texto(pergunta('   ').resposta), /Escreva/);
   assert.match(texto(pergunta('<script>alert(1)</script>').resposta), /\S/);
 });
@@ -140,7 +141,8 @@ test('todos os links da Linda apontam para páginas que existem', () => {
   const cultura = new Set(ler('cultura').itens.map((i) => i.id));
   const roteiros = new Set(ler('roteiros').itens.map((i) => i.id));
   const cidade = new Set(ler('cidade').secoes.map((s) => s.id));
-  const paginas = new Set(['', 'cidade', 'patrimonio', 'mapa', 'roteiros', 'cultura', 'linha-do-tempo', 'galeria', 'acervo', 'escolas', 'sobre']);
+  const visite = new Set(ler('visite').secoes.map((s) => s.id));
+  const paginas = new Set(['', 'cidade', 'visite', 'patrimonio', 'mapa', 'roteiros', 'cultura', 'linha-do-tempo', 'galeria', 'acervo', 'escolas', 'sobre']);
   const chat = ler('chat');
   const todos = [
     ...chat.intencoes.flatMap((i) => i.resposta.links || []),
@@ -155,8 +157,39 @@ test('todos os links da Linda apontam para páginas que existem', () => {
     if (id && secao === 'cultura') assert.ok(cultura.has(id), url);
     if (id && secao === 'roteiros') assert.ok(roteiros.has(id), url);
     if (id && secao === 'cidade') assert.ok(cidade.has(id), url);
+    if (id && secao === 'visite') assert.ok(visite.has(id), url);
   }
   for (const id of Object.keys(chat.apelidos)) {
     assert.ok(patrimonio.has(id) || cultura.has(id) || roteiros.has(id), `apelido para id inexistente: ${id}`);
+  }
+});
+
+test('recusa perguntas fora do assunto do site', () => {
+  const fora = ['quem ganhou o jogo do flamengo', 'me conta uma piada', 'qual a capital da frança', 'quanto é 2 mais 2',
+    'qual o seu signo', 'quem vai ganhar a eleição', 'me ajuda com meu código', 'qual o melhor time do brasil', 'receita de bolo de chocolate'];
+  for (const p of fora) assert.match(texto(pergunta(p).resposta), /só posso ajudar com o conteúdo/, p);
+});
+
+test('pergunta sobre Olinda que o site não cobre não é tratada como fora do assunto', () => {
+  for (const p of ['caldinho', 'o que é o espaço ciência']) {
+    const t = texto(pergunta(p).resposta);
+    assert.doesNotMatch(t, /só posso ajudar/, p);
+    assert.match(t, /não encontrei/, p);
+  }
+  // Um assunto alheio junto com um assunto do site responde sobre o site.
+  assert.equal(pergunta('piada sobre o carnaval').resposta.titulo, 'Carnaval de Olinda');
+});
+
+test('nenhuma pergunta de turista é recusada', () => {
+  const turistas = ['O que visitar em um dia?', 'Quando é o carnaval?', 'tem acessibilidade para cadeirante', 'olinda tem metrô',
+    'qual o horário do mosteiro de são bento', 'porto de galinhas', 'tem estacionamento perto da sé', 'quanto tempo preciso para conhecer olinda'];
+  for (const p of turistas) assert.doesNotMatch(texto(pergunta(p).resposta), /só posso ajudar/, p);
+});
+
+test('as informações práticas da Linda estão na página Visite', () => {
+  const v = ler('visite');
+  const tudo = v.secoes.flatMap((s) => [...(s.texto || []), ...(s.lista || [])]).join(' ');
+  for (const trecho of ['meio dia a um dia inteiro', 'Grande Recife', 'aeroporto', 'cadeira de rodas', 'Carrinho de bebê', 'guia de turismo credenciado', 'ingresso nem abadá', 'camisas', 'bares e restaurantes culturais']) {
+    assert.ok(tudo.includes(trecho), `falta na página Visite: ${trecho}`);
   }
 });

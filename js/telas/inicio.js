@@ -4,6 +4,7 @@ import { cartaoLugar, definirTitulo, faixaCasario } from '../ui.js';
 
 const ATALHOS = [
   { rota: 'cidade', titulo: 'A cidade', texto: 'Onde fica, o nome, a história, o sítio histórico e dicas de visita.', cor: '#2e9e6b', icone: '🏘️' },
+  { rota: 'visite', titulo: 'Planeje a visita', texto: 'Quanto tempo, como chegar, acessibilidade e carnaval.', cor: '#c8553d', icone: '🧭' },
   { rota: 'mapa', titulo: 'Mapa interativo', texto: 'Todos os lugares no mapa, com filtro por tipo.', cor: '#2b6cb0', icone: '🗺️' },
   { rota: 'roteiros', titulo: 'Roteiros a pé', texto: 'Três caminhos prontos pelas ladeiras.', cor: '#2e9e6b', icone: '🚶' },
   { rota: 'cultura', titulo: 'Cultura', texto: 'Carnaval, frevo, maracatu, bonecos e artesanato.', cor: '#e0607e', icone: '🎭' },

@@ -9,6 +9,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 ## O que tem
 
 - **Início:** capa com foto da Sé, números, destaques e atalhos.
+- **Visite:** planejar a visita: quanto tempo reservar, como chegar, o que levar, acessibilidade, crianças e idosos, guias, carnaval na prática, onde comer, vida cultural e serviços.
 - **A cidade:** Olinda em números, onde fica, origem do nome, história, o sítio histórico, arquitetura, Semana Santa e os Passos, calendário, sabores, Olinda hoje e dicas de visita.
 - **Patrimônio:** 27 lugares (igrejas e conventos, monumentos e espaços, casarios, ladeiras e ruas), com busca sem acento e filtro por tipo. Cada lugar tem página com fotos, fatos, texto, curiosidade, mapa e fontes.
 - **Mapa interativo:** todos os lugares no OpenStreetMap, com filtro por tipo e lista lateral.
@@ -19,7 +20,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 - **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
 - **Para escolas:** 5 atividades para professores.
 - **Sobre:** o projeto, de onde vem o conteúdo e os créditos de todas as fotos.
-- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas), com fotos que abrem em tamanho grande com o crédito. Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura.
+- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas), com fotos que abrem em tamanho grande com o crédito. Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura. Ela só fala do conteúdo do site: perguntas fora do assunto (futebol, piadas, política, contas...) recebem uma recusa educada.
 
 ## Usar no computador
 
@@ -45,7 +46,8 @@ Todo o conteúdo fica em arquivos JSON na pasta `dados/`, separado do código:
 | `dados/acervo.json` | Links de documentos e acervos |
 | `dados/escolas.json` | Atividades para escolas |
 | `dados/galeria.json` | Fotos extras da galeria (paisagens etc.) |
-| `dados/chat.json` | Linda: boas-vindas, perguntas frequentes, respostas e apelidos dos lugares |
+| `dados/visite.json` | Página "Visite": informações práticas para turistas |
+| `dados/chat.json` | Linda: boas-vindas, perguntas frequentes, respostas, apelidos dos lugares e a lista de assuntos fora do site |
 
 ### Fotos
 

@@ -134,6 +134,10 @@
     ],
     "links": [
       {
+        "texto": "Horários, preços e serviços",
+        "url": "#/visite/servicos"
+      },
+      {
         "texto": "Prefeitura de Olinda",
         "url": "https://www.olinda.pe.gov.br"
       }
@@ -831,12 +835,12 @@
         ],
         "links": [
           {
-            "texto": "Sabores e fazeres",
-            "url": "#/cidade/sabores"
+            "texto": "Onde comer",
+            "url": "#/visite/comer"
           },
           {
-            "texto": "Alto da Sé",
-            "url": "#/patrimonio/alto-da-se"
+            "texto": "Sabores e fazeres",
+            "url": "#/cidade/sabores"
           }
         ],
         "sugestoes": [
@@ -909,13 +913,13 @@
       ],
       "resposta": {
         "paragrafos": [
-          "O sítio histórico de Olinda fica a cerca de 6 km do centro do Recife e tem linhas de ônibus integradas ao sistema metropolitano (Grande Recife). O aeroporto da região fica no Recife.",
-          "Para horários e linhas atualizadas, consulte o Grande Recife Consórcio de Transporte ou a Prefeitura."
+          "O sítio histórico fica a cerca de 6 km do centro do Recife. O aeroporto da região fica no Recife.",
+          "As linhas de ônibus de Olinda são integradas às do Recife pelo Grande Recife Consórcio de Transporte Metropolitano, com terminais integrados. Para linhas e horários atualizados, consulte o Grande Recife ou a Prefeitura."
         ],
         "links": [
           {
-            "texto": "Dicas para visitar",
-            "url": "#/cidade/visitar"
+            "texto": "Como chegar",
+            "url": "#/visite/como-chegar"
           },
           {
             "texto": "Abrir o mapa",
@@ -953,6 +957,10 @@
           "Para fugir do sol forte nas ladeiras, prefira passear de manhã cedo ou no fim da tarde, com água e protetor solar. Se quiser ver a cidade em festa, vá no carnaval (fevereiro ou março)."
         ],
         "links": [
+          {
+            "texto": "Quando ir e o que levar",
+            "url": "#/visite/o-que-levar"
+          },
           {
             "texto": "Onde fica e clima",
             "url": "#/cidade/onde-fica"
@@ -994,6 +1002,10 @@
           "Lembre que o sítio histórico é um bairro onde as pessoas moram: respeite os moradores e o patrimônio."
         ],
         "links": [
+          {
+            "texto": "Planeje a visita",
+            "url": "#/visite"
+          },
           {
             "texto": "Dicas para visitar",
             "url": "#/cidade/visitar"
@@ -1244,6 +1256,10 @@
           "Algumas agremiações vendem camisas, que ajudam a pagar os custos do desfile, mas ninguém precisa delas para brincar."
         ],
         "links": [
+          {
+            "texto": "Carnaval na prática",
+            "url": "#/visite/carnaval"
+          },
           {
             "texto": "Carnaval de Olinda",
             "url": "#/cultura/carnaval"
@@ -1519,6 +1535,10 @@
         ],
         "links": [
           {
+            "texto": "Quanto tempo reservar",
+            "url": "#/visite/quanto-tempo"
+          },
+          {
             "texto": "Ver os roteiros",
             "url": "#/roteiros"
           }
@@ -1603,12 +1623,12 @@
         ],
         "links": [
           {
-            "texto": "Calendário da cidade",
-            "url": "#/cidade/calendario"
+            "texto": "Vida cultural e noite",
+            "url": "#/visite/noite"
           },
           {
-            "texto": "Prefeitura de Olinda",
-            "url": "https://www.olinda.pe.gov.br"
+            "texto": "Calendário da cidade",
+            "url": "#/cidade/calendario"
           }
         ],
         "sugestoes": [
@@ -1644,8 +1664,8 @@
         ],
         "links": [
           {
-            "texto": "Prefeitura de Olinda",
-            "url": "https://www.olinda.pe.gov.br"
+            "texto": "Acessibilidade",
+            "url": "#/visite/acessibilidade"
           }
         ],
         "sugestoes": [
@@ -1678,12 +1698,8 @@
         ],
         "links": [
           {
-            "texto": "Dicas para visitar",
-            "url": "#/cidade/visitar"
-          },
-          {
-            "texto": "Para escolas",
-            "url": "#/escolas"
+            "texto": "Com crianças e idosos",
+            "url": "#/visite/familia"
           }
         ],
         "sugestoes": [
@@ -1716,12 +1732,12 @@
         ],
         "links": [
           {
-            "texto": "Ver os roteiros",
-            "url": "#/roteiros"
+            "texto": "Guias de turismo",
+            "url": "#/visite/guias"
           },
           {
-            "texto": "Prefeitura de Olinda",
-            "url": "https://www.olinda.pe.gov.br"
+            "texto": "Ver os roteiros",
+            "url": "#/roteiros"
           }
         ]
       }
@@ -1829,13 +1845,13 @@
       ],
       "resposta": {
         "paragrafos": [
-          "Eu sou a guia de Olinda e só conheço o que está neste site. Sobre outras cidades e passeios fora de Olinda, procure os serviços de turismo do Recife e de Pernambuco.",
+          "Este site trata só do Sítio Histórico de Olinda, então não tenho informações sobre outras cidades ou passeios fora de Olinda.",
           "O que posso dizer é que o Recife fica a 6 km e dá para combinar as duas cidades no mesmo dia."
         ],
         "links": [
           {
-            "texto": "Como chegar",
-            "url": "#/cidade/visitar"
+            "texto": "Sobre este site",
+            "url": "#/visite/este-site"
           }
         ],
         "sugestoes": [
@@ -2133,5 +2149,189 @@
       "clube do homem da meia noite",
       "sede do clube"
     ]
-  }
+  },
+  "foraDoAssunto": {
+    "paragrafos": [
+      "Eu só posso ajudar com o conteúdo do Patrimônio Digital de Olinda: os lugares, a cultura, a história, os roteiros e as dicas de visita do Sítio Histórico. 🙂",
+      "Que tal perguntar sobre uma igreja, o carnaval ou os bonecos gigantes?"
+    ],
+    "sugestoes": [
+      "O que visitar em um dia?",
+      "Quando é o carnaval?",
+      "Quem é o Homem da Meia-Noite?"
+    ],
+    "palavras": [
+      "futebol",
+      "jogo",
+      "jogos",
+      "campeonato",
+      "gol",
+      "placar",
+      "flamengo",
+      "corinthians",
+      "palmeiras",
+      "piada",
+      "piadas",
+      "politica",
+      "politico",
+      "presidente",
+      "eleicao",
+      "eleicoes",
+      "voto",
+      "novela",
+      "bbb",
+      "big brother",
+      "bitcoin",
+      "dolar",
+      "cotacao",
+      "bolsa de valores",
+      "horoscopo",
+      "signo",
+      "loteria",
+      "mega sena",
+      "matematica",
+      "calcule",
+      "calcula",
+      "conta de",
+      "raiz quadrada",
+      "traduza",
+      "traducao",
+      "traduzir",
+      "ingles",
+      "codigo",
+      "programar",
+      "programacao",
+      "chatgpt",
+      "namorada",
+      "namorado",
+      "namorar",
+      "casa comigo",
+      "noticia",
+      "noticias",
+      "receita de bolo",
+      "dieta",
+      "remedio",
+      "doenca",
+      "sintoma",
+      "time",
+      "times",
+      "brasileirao",
+      "copa do mundo",
+      "selecao brasileira",
+      "clube de futebol",
+      "jogador",
+      "corrida de carro",
+      "filme novo",
+      "serie",
+      "netflix",
+      "celular",
+      "computador",
+      "video game",
+      "videogame",
+      "minecraft",
+      "dever de casa",
+      "prova de matematica"
+    ]
+  },
+  "temasDoSite": [
+    "olinda",
+    "recife",
+    "pernambuco",
+    "pernambucano",
+    "igreja",
+    "igrejas",
+    "convento",
+    "mosteiro",
+    "capela",
+    "catedral",
+    "museu",
+    "museus",
+    "rua",
+    "ruas",
+    "ladeira",
+    "ladeiras",
+    "casa",
+    "casas",
+    "casario",
+    "sobrado",
+    "carnaval",
+    "frevo",
+    "maracatu",
+    "boneco",
+    "bonecos",
+    "bloco",
+    "blocos",
+    "troca",
+    "artesanato",
+    "tapioca",
+    "comida",
+    "historia",
+    "cultura",
+    "patrimonio",
+    "unesco",
+    "iphan",
+    "visita",
+    "visitar",
+    "turismo",
+    "turista",
+    "turistas",
+    "roteiro",
+    "roteiros",
+    "mapa",
+    "praia",
+    "praias",
+    "mirante",
+    "foto",
+    "fotos",
+    "cidade",
+    "bairro",
+    "festa",
+    "festas",
+    "danca",
+    "musica",
+    "ritmo",
+    "arte",
+    "sitio",
+    "monumento",
+    "monumentos",
+    "holandeses",
+    "colonial",
+    "barroco",
+    "azulejo",
+    "talha",
+    "sé",
+    "se de olinda",
+    "alto",
+    "linda",
+    "site",
+    "projeto",
+    "escola",
+    "escolas",
+    "tombamento",
+    "fundacao",
+    "fundada",
+    "nome",
+    "passeio",
+    "ponto turistico",
+    "hotel",
+    "restaurante",
+    "onibus",
+    "aeroporto",
+    "caldinho",
+    "prato",
+    "pratos",
+    "bebida",
+    "bebidas",
+    "doce",
+    "doces",
+    "cerveja",
+    "almoco",
+    "jantar",
+    "espaco",
+    "ciencia",
+    "evento",
+    "eventos",
+    "show",
+    "shows"
+  ]
 }
