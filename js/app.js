@@ -1,6 +1,7 @@
 // Ponto de entrada: monta o cabeçalho e o rodapé e troca de tela conforme o endereço (#/...).
 import { lerRota, esc } from './util.js';
 import { faixaCasario, fecharVisualizador } from './ui.js';
+import { montarChat } from './chat-ui.js';
 import * as inicio from './telas/inicio.js';
 import * as cidade from './telas/cidade.js';
 import * as patrimonio from './telas/patrimonio.js';
@@ -113,5 +114,6 @@ async function navegar() {
 }
 
 montarEstrutura();
+montarChat();
 window.addEventListener('hashchange', navegar);
 navegar();

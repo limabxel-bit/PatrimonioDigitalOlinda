@@ -1,0 +1,1195 @@
+{
+  "nome": "Linda",
+  "boasVindas": [
+    "Olá! Eu sou a Linda, a guia do Patrimônio Digital de Olinda. 👋",
+    "Pode me perguntar sobre igrejas, ladeiras, carnaval, bonecos gigantes, roteiros, a história da cidade e dicas de visita."
+  ],
+  "sugestoesIniciais": [
+    "O que visitar em um dia?",
+    "Quando é o carnaval?",
+    "Quem é o Homem da Meia-Noite?",
+    "Onde comer tapioca?",
+    "Por que o nome Olinda?",
+    "Como chegar do Recife?"
+  ],
+  "naoSei": {
+    "paragrafos": [
+      "Desculpe, não encontrei isso no conteúdo do site. 😕",
+      "Tente perguntar de outro jeito, por exemplo com o nome de uma igreja, rua ou festa. Para informações práticas, procure o atendimento ao turista da Prefeitura de Olinda."
+    ],
+    "links": [
+      {
+        "texto": "Prefeitura de Olinda",
+        "url": "https://www.olinda.pe.gov.br"
+      },
+      {
+        "texto": "Ver todos os lugares",
+        "url": "#/patrimonio"
+      }
+    ],
+    "sugestoes": [
+      "O que visitar em um dia?",
+      "Quais são as igrejas?",
+      "Me conte a história de Olinda"
+    ]
+  },
+  "foraDoSite": {
+    "temas": {
+      "horário": [
+        "horario",
+        "horarios",
+        "abre",
+        "abrem",
+        "fecha",
+        "fecham",
+        "aberto",
+        "aberta",
+        "funcionamento",
+        "missa",
+        "missas",
+        "visitacao"
+      ],
+      "preço": [
+        "preco",
+        "precos",
+        "custa",
+        "custo",
+        "ingresso",
+        "ingressos",
+        "pagar",
+        "pago",
+        "paga",
+        "entrada"
+      ],
+      "hospedagem": [
+        "hotel",
+        "hoteis",
+        "pousada",
+        "pousadas",
+        "hospedagem",
+        "hospedar",
+        "dormir",
+        "airbnb"
+      ],
+      "restaurante": [
+        "restaurante",
+        "restaurantes",
+        "almocar",
+        "almoco",
+        "jantar",
+        "bar",
+        "bares",
+        "cardapio"
+      ],
+      "segurança": [
+        "seguranca",
+        "seguro",
+        "segura",
+        "perigoso",
+        "perigosa",
+        "assalto",
+        "roubo",
+        "policia"
+      ],
+      "transporte particular": [
+        "taxi",
+        "uber",
+        "estacionamento",
+        "estacionar",
+        "carro",
+        "aluguel"
+      ],
+      "contato": [
+        "telefone",
+        "whatsapp",
+        "contato",
+        "email",
+        "endereco"
+      ],
+      "banheiro": [
+        "banheiro",
+        "banheiros",
+        "sanitario"
+      ]
+    },
+    "paragrafos": [
+      "Essa informação ({tema}) eu ainda não tenho no site, e ela pode mudar com frequência.",
+      "O melhor é procurar o atendimento ao turista da Prefeitura de Olinda ou perguntar no próprio local."
+    ],
+    "links": [
+      {
+        "texto": "Prefeitura de Olinda",
+        "url": "https://www.olinda.pe.gov.br"
+      }
+    ]
+  },
+  "intencoes": [
+    {
+      "id": "saudacao",
+      "grupos": [
+        [
+          "oi",
+          "ola",
+          "oie",
+          "eai",
+          "opa",
+          "bom dia",
+          "boa tarde",
+          "boa noite",
+          "salve",
+          "hello",
+          "hi"
+        ]
+      ],
+      "curta": true,
+      "resposta": {
+        "paragrafos": [
+          "Olá! Que bom ter você por aqui. 😊 Em que posso ajudar na sua visita a Olinda?"
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Quando é o carnaval?",
+          "Me conte a história de Olinda"
+        ]
+      }
+    },
+    {
+      "id": "agradecimento",
+      "grupos": [
+        [
+          "obrigado",
+          "obrigada",
+          "valeu",
+          "brigado",
+          "brigada",
+          "agradeco",
+          "thanks"
+        ]
+      ],
+      "curta": true,
+      "resposta": {
+        "paragrafos": [
+          "Por nada! Aproveite Olinda. Se tiver mais alguma dúvida, é só perguntar. 💛"
+        ]
+      }
+    },
+    {
+      "id": "despedida",
+      "grupos": [
+        [
+          "tchau",
+          "ate logo",
+          "ate mais",
+          "adeus",
+          "falou",
+          "bye"
+        ]
+      ],
+      "curta": true,
+      "resposta": {
+        "paragrafos": [
+          "Até mais! Boa visita às ladeiras de Olinda. 👋"
+        ]
+      }
+    },
+    {
+      "id": "quem-e-voce",
+      "grupos": [
+        [
+          "quem e voce",
+          "quem e vc",
+          "voce e quem",
+          "seu nome",
+          "qual seu nome",
+          "voce e um robo",
+          "voce e uma ia",
+          "linda"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Eu sou a Linda, a guia virtual do Patrimônio Digital de Olinda. Meu nome vem da lenda do \"Ó, linda!\".",
+          "Eu respondo com base no conteúdo deste site. Não sou uma inteligência artificial, então às vezes é melhor perguntar com palavras simples, como o nome de um lugar."
+        ],
+        "sugestoes": [
+          "O que você sabe?",
+          "Por que o nome Olinda?"
+        ]
+      }
+    },
+    {
+      "id": "ajuda",
+      "grupos": [
+        [
+          "ajuda",
+          "ajudar",
+          "o que voce sabe",
+          "o que voce faz",
+          "como funciona",
+          "o que posso perguntar",
+          "menu",
+          "help"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Posso responder sobre:"
+        ],
+        "lista": [
+          "Igrejas, monumentos, casarios e ladeiras (ex.: \"Me fale do Mosteiro de São Bento\")",
+          "Carnaval, frevo, maracatu, bonecos gigantes e artesanato",
+          "Roteiros a pé e o mapa",
+          "A história, o nome e os números da cidade",
+          "Dicas de visita e como chegar"
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Quais são as igrejas?",
+          "Quem é a Mulher do Dia?"
+        ]
+      }
+    },
+    {
+      "id": "o-que-visitar",
+      "grupos": [
+        [
+          "visitar",
+          "conhecer",
+          "fazer",
+          "passear",
+          "passeio",
+          "imperdivel",
+          "imperdiveis",
+          "principais",
+          "pontos turisticos",
+          "ponto turistico",
+          "atracoes",
+          "atracao",
+          "roteiro",
+          "roteiros",
+          "um dia",
+          "dia inteiro",
+          "manha",
+          "tarde",
+          "o que ver",
+          "onde ir"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Uma boa forma de conhecer Olinda é a pé, seguindo um dos roteiros do site:"
+        ],
+        "lista": [
+          "Igrejas e mirantes do alto: do Carmo ao Alto da Sé, cerca de 2 horas",
+          "Casarios e ladeiras: da Misericórdia pela Rua do Amparo, cerca de 1h30",
+          "Cultura, mercados e museus: do Mercado da Ribeira ao Mosteiro de São Bento, cerca de 2h30"
+        ],
+        "links": [
+          {
+            "texto": "Ver os roteiros",
+            "url": "#/roteiros"
+          },
+          {
+            "texto": "Abrir o mapa",
+            "url": "#/mapa"
+          }
+        ],
+        "sugestoes": [
+          "Onde ver o pôr do sol?",
+          "Onde comprar artesanato?",
+          "Quais são as igrejas?"
+        ]
+      }
+    },
+    {
+      "id": "carnaval-quando",
+      "grupos": [
+        [
+          "carnaval",
+          "folia",
+          "bloco",
+          "blocos"
+        ],
+        [
+          "quando",
+          "data",
+          "datas",
+          "dia",
+          "dias",
+          "mes",
+          "epoca",
+          "periodo",
+          "comeca",
+          "acontece"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O carnaval de Olinda acontece em fevereiro ou março, conforme o calendário de cada ano. A festa oficial vai do sábado de Zé Pereira à Quarta-feira de Cinzas, mas as prévias animam as ladeiras durante semanas antes.",
+          "É um carnaval de rua e gratuito, com blocos, troças, orquestras de frevo, maracatus e bonecos gigantes. O Encontro dos Bonecos Gigantes acontece na terça-feira de carnaval."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          },
+          {
+            "texto": "Calendário da cidade",
+            "url": "#/cidade/calendario"
+          }
+        ],
+        "sugestoes": [
+          "Quem é o Homem da Meia-Noite?",
+          "O que é frevo?",
+          "Onde o carnaval é mais cheio?"
+        ]
+      }
+    },
+    {
+      "id": "carnaval-onde",
+      "grupos": [
+        [
+          "carnaval",
+          "folia",
+          "bloco",
+          "blocos",
+          "foliao",
+          "folioes"
+        ],
+        [
+          "onde",
+          "cheio",
+          "lugar",
+          "lugares",
+          "ponto",
+          "pontos",
+          "rua",
+          "ruas"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "No carnaval, os pontos mais cheios são os Quatro Cantos, a Rua do Amparo, a Ladeira da Misericórdia e o Alto da Sé. Os blocos sobem e descem as ladeiras do sítio histórico."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          },
+          {
+            "texto": "Quatro Cantos",
+            "url": "#/patrimonio/quatro-cantos"
+          }
+        ],
+        "sugestoes": [
+          "Quando é o carnaval?",
+          "O que são os bonecos gigantes?"
+        ]
+      }
+    },
+    {
+      "id": "nome",
+      "grupos": [
+        [
+          "nome",
+          "chama",
+          "significa",
+          "significado",
+          "origem do nome",
+          "o linda",
+          "por que se chama",
+          "por que o nome",
+          "porque o nome"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Diz a lenda que Duarte Coelho, o primeiro donatário da Capitania de Pernambuco, ou um dos seus colonos, exclamou ao ver a paisagem: \"Ó, linda situação para se construir uma vila!\".",
+          "Historiadores como Varnhagen duvidam dessa história e acham mais provável que o nome venha de lugares de Portugal, como Linda-a-Velha, ou de Olinda, uma personagem do romance de cavalaria Amadis de Gaula."
+        ],
+        "links": [
+          {
+            "texto": "De onde vem o nome",
+            "url": "#/cidade/nome"
+          }
+        ],
+        "sugestoes": [
+          "Quando Olinda foi fundada?",
+          "Me conte a história de Olinda"
+        ]
+      }
+    },
+    {
+      "id": "fundacao",
+      "grupos": [
+        [
+          "fundada",
+          "fundacao",
+          "fundou",
+          "fundador",
+          "idade",
+          "quantos anos",
+          "aniversario",
+          "surgiu",
+          "comecou",
+          "criada",
+          "nasceu"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda foi fundada em 1535 por Duarte Coelho, o primeiro donatário da Capitania de Pernambuco. Em 12 de março de 1537 o povoado virou vila, e essa data é comemorada como o aniversário da cidade."
+        ],
+        "links": [
+          {
+            "texto": "Linha do tempo",
+            "url": "#/linha-do-tempo"
+          },
+          {
+            "texto": "A história da cidade",
+            "url": "#/cidade/historia"
+          }
+        ],
+        "sugestoes": [
+          "Por que o nome Olinda?",
+          "O que aconteceu em 1631?"
+        ]
+      }
+    },
+    {
+      "id": "historia",
+      "grupos": [
+        [
+          "historia",
+          "historico",
+          "passado",
+          "resumo",
+          "colonial",
+          "holandeses",
+          "holandes",
+          "holanda",
+          "incendio",
+          "1631"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda foi fundada em 1535 e enriqueceu com a cana-de-açúcar: chegou a ser chamada de \"Lisboa pequena\". Em 1630 os holandeses tomaram a vila e, em 1631, a incendiaram.",
+          "Depois da expulsão dos holandeses, em 1654, a cidade foi reconstruída. Em 1676 virou sede do primeiro bispado de Pernambuco, e em 1827 deixou de ser a capital, que passou para o Recife. Por ter ficado quase parada no tempo no século XIX, o casario antigo foi preservado."
+        ],
+        "links": [
+          {
+            "texto": "A história da cidade",
+            "url": "#/cidade/historia"
+          },
+          {
+            "texto": "Linha do tempo",
+            "url": "#/linha-do-tempo"
+          }
+        ],
+        "sugestoes": [
+          "Por que Olinda é patrimônio da UNESCO?",
+          "Qual é a igreja mais antiga?"
+        ]
+      }
+    },
+    {
+      "id": "unesco",
+      "grupos": [
+        [
+          "unesco",
+          "patrimonio mundial",
+          "patrimonio da humanidade",
+          "tombada",
+          "tombado",
+          "tombamento",
+          "iphan",
+          "monumento nacional",
+          "protegido"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Em 1982, o Centro Histórico de Olinda entrou na Lista do Patrimônio Mundial da UNESCO, dois anos depois de Ouro Preto. A área protegida tem 190,9 hectares.",
+          "Antes disso, em 1980, uma lei federal declarou Olinda Monumento Nacional. Quase um terço do município é tombado."
+        ],
+        "links": [
+          {
+            "texto": "O Sítio Histórico",
+            "url": "#/cidade/sitio-historico"
+          }
+        ],
+        "sugestoes": [
+          "Me conte a história de Olinda",
+          "Quais são as igrejas?"
+        ]
+      }
+    },
+    {
+      "id": "igrejas",
+      "grupos": [
+        [
+          "igrejas",
+          "igreja",
+          "templos",
+          "conventos",
+          "mosteiros",
+          "capelas"
+        ],
+        [
+          "quais",
+          "lista",
+          "quantas",
+          "todas",
+          "principais",
+          "mais bonita",
+          "mais antiga",
+          "antiga",
+          "antigas"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda tem dezenas de igrejas e conventos. A mais antiga da cidade é a Sé, fundada em 1540. Algumas das mais importantes no site:"
+        ],
+        "lista": [
+          "Sé de Olinda, a maior igreja do século XVI do Brasil",
+          "Mosteiro de São Bento, com o famoso altar-mor de talha dourada",
+          "Convento de São Francisco, o primeiro franciscano do Brasil",
+          "Igreja do Carmo, o templo carmelita mais antigo das Américas",
+          "Igreja da Misericórdia, Igreja da Graça, Igreja do Amparo e Igreja do Rosário dos Homens Pretos"
+        ],
+        "links": [
+          {
+            "texto": "Ver todas as igrejas",
+            "url": "#/patrimonio?tipo=igrejas"
+          }
+        ],
+        "sugestoes": [
+          "Me fale do Mosteiro de São Bento",
+          "Me fale da Sé",
+          "Onde ver o pôr do sol?"
+        ]
+      }
+    },
+    {
+      "id": "museus",
+      "grupos": [
+        [
+          "museu",
+          "museus",
+          "exposicao",
+          "exposicoes",
+          "arte"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Alguns museus do sítio histórico:"
+        ],
+        "lista": [
+          "Museu de Arte Sacra de Pernambuco, no antigo Palácio Episcopal, ao lado da Sé",
+          "Museu de Arte Contemporânea de Pernambuco, no antigo Aljube",
+          "Museu do Mamulengo, dedicado ao teatro de bonecos popular"
+        ],
+        "links": [
+          {
+            "texto": "Monumentos e espaços",
+            "url": "#/patrimonio?tipo=monumentos"
+          }
+        ],
+        "sugestoes": [
+          "O que é mamulengo?",
+          "Onde comprar artesanato?"
+        ]
+      }
+    },
+    {
+      "id": "por-do-sol",
+      "grupos": [
+        [
+          "por do sol",
+          "entardecer",
+          "mirante",
+          "mirantes",
+          "vista",
+          "paisagem",
+          "foto bonita",
+          "fotos bonitas",
+          "panorama"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O lugar mais famoso para ver a paisagem é o Alto da Sé: dali se vê o mar, o casario colorido e, ao fundo, os prédios do Recife. Do adro da Sé também dá para ver o pôr do sol.",
+          "No largo há tapioqueiras e feira de artesanato, então vale reservar um tempo."
+        ],
+        "links": [
+          {
+            "texto": "Alto da Sé",
+            "url": "#/patrimonio/alto-da-se"
+          }
+        ],
+        "sugestoes": [
+          "Onde comer tapioca?",
+          "Me fale da Sé"
+        ]
+      }
+    },
+    {
+      "id": "comida",
+      "grupos": [
+        [
+          "tapioca",
+          "tapioqueira",
+          "tapioqueiras",
+          "comer",
+          "comida",
+          "comidas",
+          "culinaria",
+          "gastronomia",
+          "lanche",
+          "prato tipico",
+          "comida tipica"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "A tapioca é um dos símbolos de Olinda. No Alto da Sé, as tapioqueiras preparam na hora tapiocas doces e salgadas, com coco, queijo coalho, carne de sol e muito mais.",
+          "Restaurantes específicos eu não indico, mas na Rua do Amparo e no sítio histórico há várias opções."
+        ],
+        "links": [
+          {
+            "texto": "Sabores e fazeres",
+            "url": "#/cidade/sabores"
+          },
+          {
+            "texto": "Alto da Sé",
+            "url": "#/patrimonio/alto-da-se"
+          }
+        ],
+        "sugestoes": [
+          "Onde ver o pôr do sol?",
+          "Onde comprar artesanato?"
+        ]
+      }
+    },
+    {
+      "id": "artesanato",
+      "grupos": [
+        [
+          "artesanato",
+          "artesao",
+          "artesaos",
+          "lembranca",
+          "lembrancas",
+          "souvenir",
+          "comprar",
+          "compras",
+          "presente",
+          "feira",
+          "feirinha"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Para comprar artesanato, os lugares mais conhecidos são o Alto da Sé, o Mercado de Artesanato do Alto da Sé e o Mercado da Ribeira. Na Rua do Amparo há ateliês de pintores, escultores e gravadores.",
+          "Você encontra miniaturas do casario pintadas em madeira, santos de madeira e barro, bonecos de papel machê, quadrinhos com as fachadas e sombrinhas de frevo."
+        ],
+        "links": [
+          {
+            "texto": "Artesanato",
+            "url": "#/cultura/artesanato"
+          },
+          {
+            "texto": "Mercado da Ribeira",
+            "url": "#/patrimonio/mercado-da-ribeira"
+          }
+        ],
+        "sugestoes": [
+          "Onde comer tapioca?",
+          "O que visitar em um dia?"
+        ]
+      }
+    },
+    {
+      "id": "como-chegar",
+      "grupos": [
+        [
+          "chegar",
+          "chego",
+          "ir para",
+          "ir pra",
+          "ir de",
+          "vou",
+          "transporte",
+          "onibus",
+          "metro",
+          "aeroporto",
+          "distancia",
+          "longe",
+          "perto"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O sítio histórico de Olinda fica a cerca de 6 km do centro do Recife e tem linhas de ônibus integradas ao sistema metropolitano (Grande Recife).",
+          "Para horários e linhas atualizadas, consulte o Grande Recife Consórcio de Transporte ou a Prefeitura."
+        ],
+        "links": [
+          {
+            "texto": "Dicas para visitar",
+            "url": "#/cidade/visitar"
+          },
+          {
+            "texto": "Abrir o mapa",
+            "url": "#/mapa"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Qual a melhor época para ir?"
+        ]
+      }
+    },
+    {
+      "id": "clima",
+      "grupos": [
+        [
+          "clima",
+          "tempo",
+          "chuva",
+          "chove",
+          "calor",
+          "temperatura",
+          "melhor epoca",
+          "melhor mes",
+          "quando ir",
+          "estacao",
+          "sol"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O clima é tropical úmido: faz calor o ano inteiro, com médias sempre acima de 18 °C, e chove bastante, principalmente entre o outono e o inverno.",
+          "Para fugir do sol forte nas ladeiras, prefira passear de manhã cedo ou no fim da tarde, com água e protetor solar. Se quiser ver a cidade em festa, vá no carnaval (fevereiro ou março)."
+        ],
+        "links": [
+          {
+            "texto": "Onde fica e clima",
+            "url": "#/cidade/onde-fica"
+          }
+        ],
+        "sugestoes": [
+          "Quando é o carnaval?",
+          "Dicas para visitar"
+        ]
+      }
+    },
+    {
+      "id": "dicas",
+      "grupos": [
+        [
+          "dica",
+          "dicas",
+          "conselho",
+          "conselhos",
+          "recomenda",
+          "recomendacao",
+          "levar",
+          "roupa",
+          "sapato",
+          "calcado",
+          "cuidado",
+          "cuidados"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Algumas dicas para a visita:"
+        ],
+        "lista": [
+          "Use calçado confortável: as ladeiras são íngremes e calçadas de pedra.",
+          "Vá de manhã cedo ou no fim da tarde, com água e protetor solar.",
+          "Confira os horários das igrejas e dos museus antes de ir.",
+          "Prove a tapioca do Alto da Sé e veja o pôr do sol de um mirante.",
+          "Lembre que o sítio histórico é um bairro onde as pessoas moram: respeite os moradores e o patrimônio."
+        ],
+        "links": [
+          {
+            "texto": "Dicas para visitar",
+            "url": "#/cidade/visitar"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Como chegar do Recife?"
+        ]
+      }
+    },
+    {
+      "id": "praia",
+      "grupos": [
+        [
+          "praia",
+          "praias",
+          "mar",
+          "banho de mar",
+          "beira mar",
+          "litoral"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda fica à beira-mar. Perto do sítio histórico, na Praia do Carmo, fica o Fortim de São Francisco, apelidado de Fortim do Queijo. Mais ao norte há bairros à beira-mar, como Bairro Novo, Casa Caiada e Rio Doce.",
+          "Para saber se a água está boa para banho, consulte os avisos oficiais no dia."
+        ],
+        "links": [
+          {
+            "texto": "Fortim de São Francisco",
+            "url": "#/patrimonio/fortim-de-sao-francisco"
+          },
+          {
+            "texto": "Olinda hoje",
+            "url": "#/cidade/hoje"
+          }
+        ],
+        "sugestoes": [
+          "Onde ver o pôr do sol?",
+          "O que visitar em um dia?"
+        ]
+      }
+    },
+    {
+      "id": "numeros",
+      "grupos": [
+        [
+          "populacao",
+          "habitantes",
+          "moradores",
+          "tamanho",
+          "area",
+          "grande",
+          "pequena",
+          "quantas pessoas",
+          "densidade",
+          "km"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda tem 349.976 habitantes (IBGE, Censo 2022) em uma área de 41,3 km². É a cidade mais densamente povoada do Nordeste, com mais de 8 mil pessoas por km². Fica a 6 km do Recife."
+        ],
+        "links": [
+          {
+            "texto": "A cidade em números",
+            "url": "#/cidade"
+          }
+        ],
+        "sugestoes": [
+          "Quando Olinda foi fundada?",
+          "Como chegar do Recife?"
+        ]
+      }
+    },
+    {
+      "id": "semana-santa",
+      "grupos": [
+        [
+          "semana santa",
+          "pascoa",
+          "procissao",
+          "passos",
+          "passo"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Na Semana Santa, a Procissão dos Passos percorre o sítio histórico representando o caminho de Jesus até o Calvário. Os fiéis param em pequenas capelas, os Passos, construídas entre 1773 e 1809, que só abrem durante a procissão."
+        ],
+        "lista": [
+          "Passo da Sé",
+          "Passo do Amparo",
+          "Passo dos Quatro Cantos",
+          "Passo da Ribeira",
+          "Passo do Senhor Apresentado ao Povo"
+        ],
+        "links": [
+          {
+            "texto": "Semana Santa e os Passos",
+            "url": "#/cidade/semana-santa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fotos",
+      "grupos": [
+        [
+          "fotos",
+          "foto",
+          "imagens",
+          "imagem",
+          "galeria"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Na galeria há fotos do acervo do projeto e de acervos abertos, com filtro por tema."
+        ],
+        "links": [
+          {
+            "texto": "Abrir a galeria",
+            "url": "#/galeria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mapa",
+      "grupos": [
+        [
+          "mapa",
+          "mapas",
+          "localizacao",
+          "gps",
+          "como me localizo"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "No mapa interativo estão todos os lugares do site, com filtro por tipo. Toque num marcador para ver o lugar."
+        ],
+        "links": [
+          {
+            "texto": "Abrir o mapa",
+            "url": "#/mapa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "escolas",
+      "grupos": [
+        [
+          "escola",
+          "escolas",
+          "professor",
+          "professora",
+          "professores",
+          "aluno",
+          "alunos",
+          "aula",
+          "atividade",
+          "atividades",
+          "estudante",
+          "estudantes"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Para escolas, o site tem atividades prontas, como caça ao patrimônio no mapa, linha do tempo viva e desenho de fachadas."
+        ],
+        "links": [
+          {
+            "texto": "Para escolas",
+            "url": "#/escolas"
+          }
+        ]
+      }
+    },
+    {
+      "id": "projeto",
+      "grupos": [
+        [
+          "projeto",
+          "quem fez",
+          "site",
+          "extensao",
+          "equipe",
+          "criou",
+          "criadores"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Patrimônio Digital de Olinda é um projeto de extensão que mostra à população como é o Sítio Histórico de Olinda, com textos, fotos, mapa e roteiros."
+        ],
+        "links": [
+          {
+            "texto": "Sobre o projeto",
+            "url": "#/sobre"
+          }
+        ]
+      }
+    }
+  ],
+  "apelidos": {
+    "se-de-olinda": [
+      "igreja da se",
+      "catedral",
+      "se de olinda",
+      "catedral da se",
+      "sao salvador",
+      "da se",
+      "a se",
+      "na se",
+      "sobre a se"
+    ],
+    "alto-da-se": [
+      "alto da se",
+      "largo da se"
+    ],
+    "observatorio-alto-da-se": [
+      "observatorio",
+      "cometa",
+      "cometa olinda"
+    ],
+    "mosteiro-de-sao-bento": [
+      "sao bento",
+      "mosteiro de sao bento",
+      "basilica"
+    ],
+    "convento-de-sao-francisco": [
+      "sao francisco",
+      "convento de sao francisco",
+      "franciscano",
+      "nossa senhora das neves"
+    ],
+    "igreja-do-carmo": [
+      "carmo",
+      "igreja do carmo",
+      "carmelita",
+      "carmelitas"
+    ],
+    "igreja-da-misericordia": [
+      "misericordia",
+      "igreja da misericordia",
+      "santa casa"
+    ],
+    "igreja-da-graca": [
+      "graca",
+      "igreja da graca",
+      "seminario",
+      "jesuitas",
+      "jesuita"
+    ],
+    "igreja-do-amparo": [
+      "igreja do amparo"
+    ],
+    "igreja-do-rosario-dos-pretos": [
+      "rosario",
+      "homens pretos",
+      "igreja do rosario"
+    ],
+    "igreja-sao-joao-batista-dos-militares": [
+      "sao joao",
+      "sao joao batista",
+      "militares"
+    ],
+    "mosteiro-do-monte": [
+      "monte",
+      "nossa senhora do monte",
+      "mosteiro do monte"
+    ],
+    "mercado-da-ribeira": [
+      "ribeira",
+      "mercado da ribeira"
+    ],
+    "casa-dos-bonecos-gigantes": [
+      "casa dos bonecos",
+      "embaixada dos bonecos"
+    ],
+    "museu-de-arte-sacra": [
+      "arte sacra",
+      "palacio episcopal",
+      "maspe"
+    ],
+    "mac-pernambuco": [
+      "arte contemporanea",
+      "aljube",
+      "mac"
+    ],
+    "museu-do-mamulengo": [
+      "mamulengo",
+      "tirida"
+    ],
+    "palacio-dos-governadores": [
+      "palacio dos governadores",
+      "governadores"
+    ],
+    "mercado-eufrasio-barbosa": [
+      "eufrasio",
+      "varadouro"
+    ],
+    "fortim-de-sao-francisco": [
+      "fortim",
+      "forte",
+      "queijo",
+      "fortim do queijo"
+    ],
+    "farol-de-olinda": [
+      "farol"
+    ],
+    "casario-rua-prudente-de-morais": [
+      "prudente de morais",
+      "prudente",
+      "casario",
+      "casarios",
+      "casas coloridas"
+    ],
+    "sobrado-mourisco": [
+      "mourisco",
+      "muxarabi",
+      "muxarabis"
+    ],
+    "rua-do-amparo": [
+      "rua do amparo",
+      "amparo"
+    ],
+    "ladeira-da-misericordia": [
+      "ladeira da misericordia"
+    ],
+    "quatro-cantos": [
+      "quatro cantos",
+      "4 cantos"
+    ],
+    "bonecos-gigantes": [
+      "bonecos",
+      "boneco",
+      "bonecos gigantes",
+      "homem da meia noite",
+      "meia noite",
+      "mulher do dia",
+      "menino da tarde",
+      "encontro dos bonecos"
+    ],
+    "frevo": [
+      "frevo",
+      "passista",
+      "passistas",
+      "sombrinha",
+      "sombrinhas"
+    ],
+    "maracatu": [
+      "maracatu",
+      "maracatus",
+      "caboclo de lanca",
+      "baque virado",
+      "baque solto"
+    ],
+    "carnaval": [
+      "carnaval",
+      "folia",
+      "ze pereira"
+    ],
+    "artesanato": [],
+    "arte-de-rua": [
+      "grafite",
+      "grafites",
+      "mural",
+      "murais",
+      "arte de rua"
+    ]
+  }
+}

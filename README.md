@@ -19,6 +19,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 - **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
 - **Para escolas:** 5 atividades para professores.
 - **Sobre:** o projeto, de onde vem o conteúdo e os créditos de todas as fotos.
+- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas). Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura.
 
 ## Usar no computador
 
@@ -44,6 +45,7 @@ Todo o conteúdo fica em arquivos JSON na pasta `dados/`, separado do código:
 | `dados/acervo.json` | Links de documentos e acervos |
 | `dados/escolas.json` | Atividades para escolas |
 | `dados/galeria.json` | Fotos extras da galeria (paisagens etc.) |
+| `dados/chat.json` | Linda: boas-vindas, perguntas frequentes, respostas e apelidos dos lugares |
 
 ### Fotos
 
@@ -51,6 +53,10 @@ Cada foto é de um destes dois jeitos:
 
 - **Foto do projeto:** `{ "arquivo": "img/fotos/nome", "legenda": "...", "autor": "Acervo do projeto" }`. Coloque duas versões na pasta `img/fotos/`: `nome.jpg` (até 1600 px) e `nome-p.jpg` (até 640 px).
 - **Foto do Wikimedia Commons:** `{ "commons": "Nome do arquivo.jpg", "legenda": "..." }`. Depois rode `npm run creditos` para preencher autor e licença automaticamente.
+
+### A Linda (chat)
+
+A Linda responde primeiro com as perguntas frequentes de `dados/chat.json` (cada uma tem grupos de palavras que precisam aparecer na pergunta), depois pelo nome dos lugares (e pelos apelidos, como "São Bento" ou "Fortim do Queijo") e, por último, procurando frases do próprio site. Para ensinar uma resposta nova, acrescente uma intenção em `dados/chat.json` e rode `npm test`.
 
 Um lugar com o campo `"confirmar"` mostra um aviso amarelo na página. Apague o campo depois de conferir.
 

@@ -1,0 +1,111 @@
+// Perguntas típicas de turistas e o que a Linda precisa responder.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { construirBase, responder, limpar, raiz } from '../js/chat.js';
+
+const ler = (nome) => JSON.parse(readFileSync(new URL(`../dados/${nome}.json`, import.meta.url), 'utf8'));
+const base = construirBase({
+  patrimonio: ler('patrimonio'),
+  cultura: ler('cultura'),
+  roteiros: ler('roteiros'),
+  cidade: ler('cidade'),
+  linhaDoTempo: ler('linha-do-tempo'),
+  chat: ler('chat'),
+});
+
+const texto = (r) => [r.titulo, ...(r.paragrafos || []), ...(r.lista || [])].join(' ');
+const links = (r) => (r.links || []).map((l) => l.url);
+const pergunta = (p, ctx) => responder(base, p, ctx);
+
+test('limpar e raiz', () => {
+  assert.equal(limpar('  Quando é o CARNAVAL?!  '), 'quando e o carnaval');
+  assert.equal(raiz('igrejas'), 'igreja');
+  assert.equal(raiz('procissoes'), 'procissao');
+  assert.equal(raiz('sol'), 'sol');
+});
+
+const casos = [
+  ['oi', /Olá/, null],
+  ['Bom dia!', /Olá/, null],
+  ['O que visitar em um dia?', /roteiros/i, '#/roteiros'],
+  ['Quais os pontos turísticos?', /roteiros/i, '#/roteiros'],
+  ['Quando é o carnaval?', /fevereiro ou março/, '#/cultura/carnaval'],
+  ['Onde o carnaval é mais cheio?', /Quatro Cantos/, '#/cultura/carnaval'],
+  ['Quem é o Homem da Meia-Noite?', /1932/, '#/cultura/bonecos-gigantes'],
+  ['e o menino da tarde?', /1974/, '#/cultura/bonecos-gigantes'],
+  ['Onde comer tapioca?', /Alto da Sé/, '#/cidade/sabores'],
+  ['Por que o nome Olinda?', /linda/, '#/cidade/nome'],
+  ['Quando Olinda foi fundada?', /1535/, null],
+  ['Como chegar do Recife?', /6 km/, '#/cidade/visitar'],
+  ['Me fale do Mosteiro de São Bento', /beneditino/, '#/patrimonio/mosteiro-de-sao-bento'],
+  ['Me fale da Sé', /século XVI/, '#/patrimonio/se-de-olinda'],
+  ['O que é frevo?', /UNESCO|ferver|Recife/, '#/cultura/frevo'],
+  ['Qual a igreja mais antiga?', /Sé/, '#/patrimonio?tipo=igrejas'],
+  ['Por que Olinda é patrimônio da UNESCO?', /1982/, '#/cidade/sitio-historico'],
+  ['onde comprar lembrancinhas', /Mercado da Ribeira/, '#/cultura/artesanato'],
+  ['tem praia?', /Fortim/, null],
+  ['cometa', /1860/, '#/patrimonio/observatorio-alto-da-se'],
+  ['o que foi a guerra dos mascates', /Mascates/, null],
+  ['quem foi o padre antônio vieira', /Vieira/, '#/patrimonio/igreja-da-graca'],
+  ['quantos habitantes tem olinda', /349\.976/, null],
+  ['obrigado', /Por nada/, null],
+];
+
+for (const [p, esperado, link] of casos) {
+  test(`responde: "${p}"`, () => {
+    const { resposta } = pergunta(p);
+    assert.match(texto(resposta), esperado);
+    if (link) assert.ok(links(resposta).includes(link), `faltou o link ${link}; veio ${links(resposta).join(', ')}`);
+  });
+}
+
+test('informação prática que o site não tem indica a Prefeitura', () => {
+  for (const p of ['qual o horário da missa na igreja do carmo', 'quanto custa a entrada do museu', 'é seguro andar à noite?', 'me indica um hotel']) {
+    const { resposta } = pergunta(p);
+    assert.match(texto(resposta), /ainda não tenho/, p);
+    assert.ok(links(resposta).includes('https://www.olinda.pe.gov.br'), p);
+  }
+  // Quando cita um lugar, também fala dele.
+  assert.ok(links(pergunta('qual o horário da missa na igreja do carmo').resposta).includes('#/patrimonio/igreja-do-carmo'));
+});
+
+test('lembra do último lugar em perguntas curtas', () => {
+  const primeira = pergunta('Me fale do Mosteiro de São Bento');
+  assert.equal(primeira.contexto.ultimaEntidade, 'mosteiro-de-sao-bento');
+  const segunda = pergunta('onde fica?', primeira.contexto);
+  assert.equal(segunda.resposta.titulo, 'Mosteiro de São Bento');
+  assert.ok(links(segunda.resposta).includes('#/mapa?foco=mosteiro-de-sao-bento'));
+});
+
+test('pergunta sem sentido ou vazia não quebra', () => {
+  assert.match(texto(pergunta('asdfgh qwerty').resposta), /não encontrei/);
+  assert.match(texto(pergunta('   ').resposta), /Escreva/);
+  assert.match(texto(pergunta('<script>alert(1)</script>').resposta), /\S/);
+});
+
+test('todos os links da Linda apontam para páginas que existem', () => {
+  const patrimonio = new Set(ler('patrimonio').itens.map((i) => i.id));
+  const cultura = new Set(ler('cultura').itens.map((i) => i.id));
+  const roteiros = new Set(ler('roteiros').itens.map((i) => i.id));
+  const cidade = new Set(ler('cidade').secoes.map((s) => s.id));
+  const paginas = new Set(['', 'cidade', 'patrimonio', 'mapa', 'roteiros', 'cultura', 'linha-do-tempo', 'galeria', 'acervo', 'escolas', 'sobre']);
+  const chat = ler('chat');
+  const todos = [
+    ...chat.intencoes.flatMap((i) => i.resposta.links || []),
+    ...chat.naoSei.links, ...chat.foraDoSite.links,
+  ].map((l) => l.url);
+  for (const url of todos) {
+    if (!url.startsWith('#')) { assert.match(url, /^https:\/\//); continue; }
+    const [caminho] = url.slice(2).split('?');
+    const [secao, id] = caminho.split('/');
+    assert.ok(paginas.has(secao), `seção inexistente: ${url}`);
+    if (id && secao === 'patrimonio') assert.ok(patrimonio.has(id), url);
+    if (id && secao === 'cultura') assert.ok(cultura.has(id), url);
+    if (id && secao === 'roteiros') assert.ok(roteiros.has(id), url);
+    if (id && secao === 'cidade') assert.ok(cidade.has(id), url);
+  }
+  for (const id of Object.keys(chat.apelidos)) {
+    assert.ok(patrimonio.has(id) || cultura.has(id) || roteiros.has(id), `apelido para id inexistente: ${id}`);
+  }
+});

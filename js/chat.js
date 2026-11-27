@@ -1,0 +1,299 @@
+// Motor de respostas da Linda (sem IA): entende a pergunta procurando nomes de lugares,
+// perguntas frequentes (dados/chat.json) e, se nada disso servir, frases do próprio site.
+// Funções puras, sem DOM, para poder testar com `node --test`.
+import { normalizar } from './util.js';
+
+const PALAVRAS_VAZIAS = new Set((
+  'a o e as os de da do das dos em no na nos nas num numa um uma uns umas para pra pro por pelo pela ' +
+  'com sem que qual quais quem como onde quando quanto quanta quantos quantas e eh foi era ser sao esta ' +
+  'estao sua seu suas seus me te se nao sim mais muito muita muitos ao aos ou isso esse essa este esta ' +
+  'aqui ali la tem ter ha voce vc voces eu tu ele ela eles elas meu minha olinda cidade sobre fala fale ' +
+  'falar diga dizer conta conte contar saber sabe quero queria gostaria pode poderia vai ir algum alguma ' +
+  'tambem ja so bem ate porque por que oque coisa coisas tipo'
+).split(' '));
+
+const PERGUNTA_ONDE = ['onde', 'fica', 'localizacao', 'localiza', 'endereco', 'chegar', 'mapa'];
+const PERGUNTA_QUANDO = ['quando', 'ano', 'data', 'construida', 'construido', 'construcao', 'fundada', 'fundado',
+  'erguida', 'erguido', 'antiga', 'antigo', 'idade', 'seculo', 'historia', 'criada', 'criado'];
+const PALAVRAS_PERGUNTA = new Set(['onde', 'quando', 'quem', 'como', 'qual', 'quais', 'porque', 'por', 'o', 'que', 'fica']);
+
+/** Texto normalizado, só com letras, números e espaços simples. */
+export function limpar(texto) {
+  return normalizar(texto).replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+/** Raiz simples para comparar singular e plural ("igrejas" -> "igreja", "museus" -> "museu"). */
+export function raiz(palavra) {
+  if (palavra.length <= 3) return palavra;
+  return palavra.replace(/(oes|aes)$/, 'ao').replace(/s$/, '');
+}
+
+function termos(texto) {
+  return limpar(texto).split(' ').filter((t) => t && !PALAVRAS_VAZIAS.has(t)).map(raiz);
+}
+
+/** Procura uma expressão (já limpa) como palavras inteiras dentro de um texto limpo. Devolve a posição ou -1. */
+function posicao(textoLimpo, expressao) {
+  const i = (' ' + textoLimpo + ' ').indexOf(' ' + expressao + ' ');
+  return i;
+}
+
+function frases(texto) {
+  return String(texto || '').split(/(?<=[.!?])\s+/).map((f) => f.trim()).filter(Boolean);
+}
+
+/**
+ * Monta a base de conhecimento a partir dos arquivos de dados.
+ * dados: { patrimonio, cultura, roteiros, cidade, linhaDoTempo, chat }
+ */
+export function construirBase(dados) {
+  const { patrimonio, cultura, roteiros, cidade, linhaDoTempo, chat } = dados;
+  const nomeTipo = Object.fromEntries((patrimonio.tipos || []).map((t) => [t.id, t.nome]));
+  const entidades = [];
+
+  const addEntidade = (e) => {
+    const extra = chat.apelidos?.[e.id];
+    const automaticos = extra && extra.length === 0 ? [] : [e.nome, e.subtitulo].filter(Boolean);
+    const apelidos = [...new Set([...automaticos, ...(extra || [])].map(limpar).filter((a) => a.length >= 3))];
+    entidades.push({ ...e, apelidos });
+  };
+
+  for (const i of patrimonio.itens) {
+    addEntidade({
+      id: i.id, tipo: 'patrimonio', nome: i.nome, subtitulo: i.subtitulo, resumo: i.resumo,
+      textos: i.texto || [], fatos: i.fatos || [], curiosidade: i.curiosidade,
+      link: `#/patrimonio/${i.id}`, temMapa: Number.isFinite(i.lat), categoria: nomeTipo[i.tipo],
+    });
+  }
+  for (const i of cultura.itens) {
+    addEntidade({
+      id: i.id, tipo: 'cultura', nome: i.nome, resumo: i.resumo, textos: i.texto || [],
+      fatos: i.fatos || [], curiosidade: i.curiosidade, link: `#/cultura/${i.id}`,
+    });
+  }
+  for (const r of roteiros.itens) {
+    addEntidade({
+      id: r.id, tipo: 'roteiro', nome: `Roteiro ${r.nome}`, resumo: r.resumo,
+      textos: [`Duração: ${r.duracao}. ${r.nivel}.`], fatos: [], link: `#/roteiros/${r.id}`,
+    });
+  }
+
+  // Frases de todo o site, para a busca livre.
+  const docs = [];
+  const addDoc = (texto, titulo, link) => {
+    for (const f of frases(texto)) docs.push({ texto: f, titulo, link, termos: new Set(termos(f + ' ' + titulo)) });
+  };
+  for (const e of entidades) {
+    for (const t of [e.resumo, ...e.textos, e.curiosidade]) addDoc(t, e.nome, e.link);
+    for (const f of e.fatos) addDoc(`${f.rotulo}: ${f.valor}.`, e.nome, e.link);
+  }
+  for (const s of cidade.secoes) {
+    for (const t of [...(s.texto || []), ...(s.lista || []), s.curiosidade]) addDoc(t, s.titulo, `#/cidade/${s.id}`);
+    for (const f of s.fatos || []) addDoc(`${f.rotulo}: ${f.valor}.`, s.titulo, `#/cidade/${s.id}`);
+  }
+  for (const ev of linhaDoTempo.itens) addDoc(`${ev.ano}: ${ev.titulo}. ${ev.texto}`, 'Linha do tempo', '#/linha-do-tempo');
+
+  const df = new Map();
+  for (const d of docs) for (const t of d.termos) df.set(t, (df.get(t) || 0) + 1);
+  const idf = (t) => Math.log((docs.length + 1) / ((df.get(t) || 0) + 0.5));
+
+  // Perguntas frequentes: cada grupo é uma lista de expressões já limpas.
+  const intencoes = chat.intencoes.map((i) => ({ ...i, grupos: i.grupos.map((g) => g.map(limpar)) }));
+  const fora = Object.entries(chat.foraDoSite.temas).map(([tema, palavras]) => ({ tema, palavras: palavras.map(limpar) }));
+
+  return { chat, entidades, docs, idf, intencoes, fora };
+}
+
+function acharEntidade(base, q) {
+  let melhor = null;
+  for (const e of base.entidades) {
+    for (const a of e.apelidos) {
+      const pos = posicao(q, a);
+      if (pos < 0) continue;
+      const tamanho = a.split(' ').length;
+      if (!melhor || tamanho > melhor.tamanho || (tamanho === melhor.tamanho && pos < melhor.pos)) {
+        melhor = { entidade: e, tamanho, pos, apelido: a };
+      }
+    }
+  }
+  return melhor;
+}
+
+function acharIntencao(base, q) {
+  let melhor = null;
+  for (const i of base.intencoes) {
+    let pontos = 0;
+    let primeira = Infinity;
+    let ok = true;
+    for (const grupo of i.grupos) {
+      let melhorGrupo = 0;
+      for (const expr of grupo) {
+        const pos = posicao(q, expr);
+        if (pos >= 0) {
+          melhorGrupo = Math.max(melhorGrupo, expr.split(' ').length);
+          primeira = Math.min(primeira, pos);
+        }
+      }
+      if (!melhorGrupo) { ok = false; break; }
+      pontos += melhorGrupo;
+    }
+    if (!ok) continue;
+    // Intenções "curtas" (oi, obrigado) só valem quando a mensagem é curta.
+    if (i.curta && q.split(' ').length > 5) continue;
+    const candidato = { intencao: i, pontos, grupos: i.grupos.length, primeira };
+    if (!melhor || candidato.grupos > melhor.grupos ||
+      (candidato.grupos === melhor.grupos && (candidato.pontos > melhor.pontos ||
+        (candidato.pontos === melhor.pontos && candidato.primeira < melhor.primeira)))) {
+      melhor = candidato;
+    }
+  }
+  return melhor;
+}
+
+function acharForaDoSite(base, q) {
+  for (const f of base.fora) if (f.palavras.some((p) => posicao(q, p) >= 0)) return f.tema;
+  return null;
+}
+
+function tipoPergunta(q) {
+  const palavras = q.split(' ');
+  if (palavras.some((p) => PERGUNTA_ONDE.includes(p))) return 'onde';
+  if (palavras.some((p) => PERGUNTA_QUANDO.includes(p)) || /\b\d{4}\b/.test(q)) return 'quando';
+  return 'geral';
+}
+
+/** Frases da entidade mais ligadas à pergunta. */
+function frasesRelevantes(base, e, q, quantas, filtro = () => true) {
+  const qt = new Set(termos(q));
+  const candidatas = [];
+  for (const t of e.textos) for (const f of frases(t)) candidatas.push(f);
+  if (e.curiosidade) candidatas.push(e.curiosidade);
+  return candidatas
+    .filter(filtro)
+    .map((f, ordem) => {
+      let pontos = 0;
+      for (const t of new Set(termos(f))) if (qt.has(t)) pontos += base.idf(t);
+      return { f, pontos, ordem };
+    })
+    .filter((x) => x.pontos > 0)
+    .sort((a, b) => b.pontos - a.pontos || a.ordem - b.ordem)
+    .slice(0, quantas)
+    .sort((a, b) => a.ordem - b.ordem)
+    .map((x) => x.f);
+}
+
+function linksDaEntidade(e) {
+  const links = [{ texto: `Ver ${e.nome}`, url: e.link }];
+  if (e.temMapa) links.push({ texto: 'Ver no mapa', url: `#/mapa?foco=${e.id}` });
+  return links;
+}
+
+function sugestoesDaEntidade(e) {
+  if (e.tipo === 'patrimonio') return ['Onde fica?', 'Quando foi construída?', 'O que visitar em um dia?'];
+  if (e.tipo === 'cultura') return ['Quando é o carnaval?', 'Onde comprar artesanato?', 'Quem é o Homem da Meia-Noite?'];
+  return ['O que visitar em um dia?'];
+}
+
+function respostaEntidade(base, e, q) {
+  const tipo = tipoPergunta(q);
+  const paragrafos = [];
+  let lista;
+  if (tipo === 'onde') {
+    const local = frasesRelevantes(base, e, 'fica localizado onde alto rua largo praia perto lado colina', 2);
+    paragrafos.push(e.resumo);
+    if (local.length) paragrafos.push(...local);
+    paragrafos.push(e.temMapa ? 'Toque em "Ver no mapa" para ver a localização exata.' : 'A localização exata ainda não está no mapa do site.');
+  } else if (tipo === 'quando') {
+    const comAno = frasesRelevantes(base, e, q + ' ' + q, 2, (f) => /\b1[5-9]\d\d\b|\b20\d\d\b/.test(f));
+    paragrafos.push(e.resumo);
+    if (comAno.length) paragrafos.push(...comAno);
+    if (e.fatos.length) lista = e.fatos.map((f) => `${f.rotulo}: ${f.valor}`);
+  } else {
+    paragrafos.push(e.resumo);
+    const extra = frasesRelevantes(base, e, q, 2).filter((f) => f !== e.resumo);
+    if (extra.length) paragrafos.push(...extra);
+    else if (e.textos[0]) paragrafos.push(frases(e.textos[0]).slice(0, 2).join(' '));
+    if (e.fatos.length) lista = e.fatos.slice(0, 4).map((f) => `${f.rotulo}: ${f.valor}`);
+  }
+  return {
+    titulo: e.nome,
+    paragrafos: [...new Set(paragrafos.filter(Boolean))],
+    lista,
+    links: linksDaEntidade(e),
+    sugestoes: sugestoesDaEntidade(e),
+  };
+}
+
+function buscaLivre(base, q) {
+  const qt = [...new Set(termos(q))];
+  if (!qt.length) return null;
+  const pontuadas = base.docs
+    .map((d) => {
+      let pontos = 0;
+      let achados = 0;
+      for (const t of qt) if (d.termos.has(t)) { pontos += base.idf(t); achados++; }
+      return { d, pontos, achados };
+    })
+    .filter((x) => x.achados > 0)
+    .sort((a, b) => b.pontos - a.pontos);
+  const melhor = pontuadas[0];
+  // Exige um termo pouco comum (idf alto) ou vários termos encontrados.
+  if (!melhor || melhor.pontos < 3.5) return null;
+  const escolhidas = [melhor];
+  const segunda = pontuadas.find((x) => x.d.link !== melhor.d.link && x.pontos >= melhor.pontos * 0.8);
+  if (segunda) escolhidas.push(segunda);
+  return {
+    paragrafos: ['Encontrei isto no site:', ...escolhidas.map((x) => x.d.texto)],
+    links: [...new Map(escolhidas.map((x) => [x.d.link, { texto: `Ver ${x.d.titulo}`, url: x.d.link }])).values()],
+  };
+}
+
+function eCurtaComPergunta(q) {
+  const palavras = q.split(' ');
+  return palavras.length <= 5 && palavras.some((p) => PALAVRAS_PERGUNTA.has(p));
+}
+
+/**
+ * Responde a uma pergunta.
+ * contexto: { ultimaEntidade } — para entender perguntas como "onde fica?" depois de falar de um lugar.
+ * Devolve { resposta, contexto }, onde resposta = { titulo?, paragrafos, lista?, links?, sugestoes? }.
+ */
+export function responder(base, pergunta, contexto = {}) {
+  const q = limpar(pergunta);
+  if (!q) return { resposta: { paragrafos: ['Escreva a sua pergunta. 🙂'] }, contexto };
+
+  const achado = acharEntidade(base, q);
+  const intencao = acharIntencao(base, q);
+  const fora = acharForaDoSite(base, q);
+  const novo = (e) => ({ ultimaEntidade: e ? e.id : contexto.ultimaEntidade });
+
+  // Informação prática que o site não tem (horários, preços...).
+  if (fora && !(intencao && intencao.grupos >= 2)) {
+    const f = base.chat.foraDoSite;
+    const e = achado?.entidade;
+    const paragrafos = f.paragrafos.map((p) => p.replace('{tema}', fora));
+    if (e) paragrafos.push(`Sobre ${e.nome}: ${e.resumo}`);
+    return {
+      resposta: { paragrafos, links: [...(e ? linksDaEntidade(e) : []), ...f.links], sugestoes: ['O que visitar em um dia?', 'Dicas para visitar'] },
+      contexto: novo(e),
+    };
+  }
+
+  // Pergunta frequente bem específica (ex.: "quando é o carnaval") vence o nome do lugar.
+  if (intencao && intencao.grupos >= 2) return { resposta: intencao.intencao.resposta, contexto: novo(null) };
+
+  if (achado) return { resposta: respostaEntidade(base, achado.entidade, q), contexto: novo(achado.entidade) };
+
+  // "Onde fica?" logo depois de falar de um lugar.
+  if (contexto.ultimaEntidade && eCurtaComPergunta(q) && !intencao) {
+    const e = base.entidades.find((x) => x.id === contexto.ultimaEntidade);
+    if (e) return { resposta: respostaEntidade(base, e, q), contexto };
+  }
+
+  if (intencao) return { resposta: intencao.intencao.resposta, contexto: novo(null) };
+
+  const livre = buscaLivre(base, q);
+  if (livre) return { resposta: livre, contexto };
+
+  return { resposta: base.chat.naoSei, contexto };
+}
