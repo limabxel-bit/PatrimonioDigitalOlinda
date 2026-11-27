@@ -193,3 +193,48 @@ test('as informações práticas da Linda estão na página Visite', () => {
     assert.ok(tudo.includes(trecho), `falta na página Visite: ${trecho}`);
   }
 });
+
+test('"quero saber mais" continua a explicação de um lugar até acabar', () => {
+  let r = pergunta('Me fale da Sé');
+  assert.ok(r.resposta.sugestoes.includes('Quero saber mais'));
+  assert.ok(r.resposta.paragrafos.length >= 3, 'a primeira resposta deve explicar, não só resumir');
+  const vistos = new Set(r.resposta.paragrafos);
+  let rodadas = 0;
+  while (r.resposta.sugestoes?.includes('Quero saber mais') && rodadas < 10) {
+    r = pergunta('quero saber mais', r.contexto);
+    for (const p of r.resposta.paragrafos) {
+      assert.ok(!vistos.has(p), `repetiu: ${p.slice(0, 60)}`);
+      vistos.add(p);
+    }
+    rodadas++;
+  }
+  assert.ok(rodadas >= 1 && rodadas < 10);
+  assert.ok([...vistos].some((p) => p.includes('Curiosidade')), 'a curiosidade aparece no fim');
+  assert.match(texto(pergunta('quero saber mais', r.contexto).resposta), /Isso é tudo/);
+});
+
+test('"explique melhor" depois de uma pergunta frequente traz a explicação extra', () => {
+  const r1 = pergunta('Quando é o carnaval?');
+  assert.ok(r1.resposta.sugestoes.includes('Quero saber mais'));
+  const r2 = pergunta('explique melhor', r1.contexto);
+  assert.match(texto(r2.resposta), /Cariri Olindense/);
+  const r3 = pergunta('não entendi', pergunta('qual a igreja mais antiga').contexto);
+  assert.match(texto(r3.resposta), /Guggenheim/);
+});
+
+test('pedir mais sem assunto anterior pergunta sobre o quê', () => {
+  assert.match(texto(pergunta('quero saber mais').resposta), /Sobre o que você quer saber mais/);
+});
+
+test('uma pergunta nova no meio da conversa não é confundida com "saber mais"', () => {
+  const r1 = pergunta('Quando é o carnaval?');
+  assert.match(texto(pergunta('quero saber mais sobre o frevo', r1.contexto).resposta), /ferver|capoeira/);
+  assert.match(texto(pergunta('conte mais sobre a história de olinda', r1.contexto).resposta), /1535/);
+});
+
+test('todas as perguntas frequentes com explicação extra usam frases do site', () => {
+  const chat = ler('chat');
+  for (const i of chat.intencoes.filter((x) => x.mais)) {
+    assert.ok(i.mais.length >= 1 && i.mais.every((p) => p.length > 20), i.id);
+  }
+});

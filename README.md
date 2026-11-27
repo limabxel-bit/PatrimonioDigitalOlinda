@@ -20,7 +20,7 @@ Visual "casario colorido", com modo escuro automático e layout para computador 
 - **Acervo:** documentos oficiais (UNESCO, IPHAN), acervos abertos e leituras.
 - **Para escolas:** 5 atividades para professores.
 - **Sobre:** o projeto, de onde vem o conteúdo e os créditos de todas as fotos.
-- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas), com fotos que abrem em tamanho grande com o crédito. Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura. Ela só fala do conteúdo do site: perguntas fora do assunto (futebol, piadas, política, contas...) recebem uma recusa educada.
+- **Linda, a guia virtual:** botão "Pergunte à Linda" em todas as páginas. Responde em português a partir do conteúdo do site (lugares, cultura, história, roteiros, dicas), com fotos que abrem em tamanho grande com o crédito. Não usa IA nem servidor: funciona no GitHub Pages, sem custo. Quando a pergunta é sobre algo que o site não tem (horários, preços, hotéis, segurança), indica a Prefeitura. As respostas explicam o assunto (texto, fatos principais, onde fica e roteiro), e o botão "Quero saber mais" (ou "explique melhor", "não entendi") continua a explicação até a curiosidade final. Ela só fala do conteúdo do site: perguntas fora do assunto (futebol, piadas, política, contas...) recebem uma recusa educada.
 
 ## Usar no computador
 

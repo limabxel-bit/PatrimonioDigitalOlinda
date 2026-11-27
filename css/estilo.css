@@ -438,6 +438,7 @@ main { min-height: 60vh; outline: none; }
 .chat-fotos.fotos-1 .chat-foto { aspect-ratio: 16 / 10; }
 .chat-fotos.fotos-2 .chat-foto { aspect-ratio: 1; }
 .chat-fotos.fotos-3 { aspect-ratio: 16 / 10; }
+.chat-subtitulo { display: block; margin: -2px 0 8px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--tinta-suave); }
 .chat-titulo { display: block; font-family: var(--titulo); margin-bottom: 4px; color: var(--destaque); }
 .chat-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .chat-links a {

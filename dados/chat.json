@@ -196,7 +196,11 @@
           "Quem é o Homem da Meia-Noite?",
           "O que é o Encontro dos Bonecos?"
         ]
-      }
+      },
+      "mais": [
+        "Entre os bonecos mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974).",
+        "Na terça-feira de carnaval, os bonecos saem juntos no Encontro dos Bonecos Gigantes, que lota as ladeiras."
+      ]
     },
     {
       "id": "sede-meia-noite",
@@ -240,7 +244,11 @@
           "Quando sai o Homem da Meia-Noite?",
           "Onde ficam os bonecos gigantes?"
         ]
-      }
+      },
+      "mais": [
+        "O clube foi criado em 2 de fevereiro de 1931 por um grupo de trabalhadores de Olinda: um pintor de paredes, um carpinteiro, encadernadores e um sapateiro.",
+        "Nos primeiros anos, o desfile tinha apenas o estandarte, bordado com um relógio marcando doze horas, e o boneco gigante."
+      ]
     },
     {
       "id": "saudacao",
@@ -422,7 +430,11 @@
           "rua-do-amparo",
           "alto-da-se"
         ]
-      }
+      },
+      "mais": [
+        "Os destaques são a Sé e o Alto da Sé, o Mosteiro de São Bento, o Convento de São Francisco, a Igreja do Carmo, a Rua do Amparo, a Ladeira da Misericórdia e o Mercado da Ribeira.",
+        "Para ver o principal, reserve de meio dia a um dia inteiro. Se puder, vá de manhã para as igrejas e os museus e no fim da tarde para o pôr do sol e a tapioca no Alto da Sé."
+      ]
     },
     {
       "id": "carnaval-quando",
@@ -471,7 +483,11 @@
           "carnaval#3",
           "bonecos-gigantes#2"
         ]
-      }
+      },
+      "mais": [
+        "Quem abre a festa é o Homem da Meia-Noite, que sai à meia-noite do sábado de Zé Pereira para o domingo e depois entrega a chave da cidade ao Cariri Olindense.",
+        "O carnaval reúne mais de um milhão de pessoas e cerca de 500 grupos carnavalescos. Os pontos mais cheios são os Quatro Cantos, a Rua do Amparo, a Ladeira da Misericórdia, o Alto da Sé e a frente da Prefeitura."
+      ]
     },
     {
       "id": "carnaval-onde",
@@ -517,7 +533,11 @@
           "carnaval#2",
           "carnaval#6"
         ]
-      }
+      },
+      "mais": [
+        "Entre os blocos e troças mais tradicionais estão a Pitombeira dos Quatro Cantos (1947) e o Elefante de Olinda (1952), cujo hino \"Olinda nº 2\" é quase um hino da cidade.",
+        "Com tanta gente, combine um ponto de encontro com o seu grupo e leve só o necessário."
+      ]
     },
     {
       "id": "nome",
@@ -557,7 +577,11 @@
         "fotos": [
           "cidade#2"
         ]
-      }
+      },
+      "mais": [
+        "Duarte Coelho (c. 1485–1554), navegador e fidalgo português, foi o primeiro donatário da Capitania de Pernambuco e o fundador de Olinda.",
+        "Fundada em 1535, Olinda virou vila em 12 de março de 1537, data comemorada como o aniversário da cidade."
+      ]
     },
     {
       "id": "fundacao",
@@ -597,7 +621,11 @@
         "fotos": [
           "se-de-olinda"
         ]
-      }
+      },
+      "mais": [
+        "Antes da chegada dos portugueses, a região era ocupada pelos caetés, um povo tupi.",
+        "Com a cana-de-açúcar, Olinda enriqueceu depressa: escritores da época a chamavam de \"Lisboa pequena\", e entre 1624 e 1625 chegou a ser a sede do governo do Brasil colonial."
+      ]
     },
     {
       "id": "historia",
@@ -638,7 +666,11 @@
           "mosteiro-de-sao-bento",
           "igreja-do-carmo"
         ]
-      }
+      },
+      "mais": [
+        "Em 1676 Olinda virou cidade e sede do primeiro bispado de Pernambuco. Por volta de 1800, com o Seminário, e a partir de 1828, com o curso de Direito no Mosteiro de São Bento, tornou-se uma cidade de estudantes.",
+        "Em 1710, a rivalidade com o Recife levou à Guerra dos Mascates. E em 1860 o astrônomo Emmanuel Liais descobriu o Cometa Olinda, do Observatório do Alto da Sé."
+      ]
     },
     {
       "id": "unesco",
@@ -674,7 +706,11 @@
           "cidade#1",
           "alto-da-se"
         ]
-      }
+      },
+      "mais": [
+        "Para a UNESCO, o valor de Olinda está no equilíbrio entre as construções e os jardins e quintais, que vem da divisão original dos lotes. A cada esquina aparece uma igreja, um convento ou uma capela dos Passos, e a riqueza das igrejas contrasta com a simplicidade do casario colorido.",
+        "Em 2006, Olinda foi eleita a primeira Capital Brasileira da Cultura."
+      ]
     },
     {
       "id": "igrejas",
@@ -726,7 +762,11 @@
           "mosteiro-de-sao-bento",
           "igreja-do-carmo"
         ]
-      }
+      },
+      "mais": [
+        "A Sé é considerada a maior igreja quinhentista do Brasil. O Mosteiro de São Bento foi o primeiro mosteiro beneditino do país, e o seu altar-mor, de cedro folheado a ouro, chegou a ser exposto no Museu Guggenheim, em Nova York.",
+        "A Igreja do Rosário dos Homens Pretos é considerada a primeira igreja do Brasil de uma irmandade de negros, e a Igreja de São João Batista dos Militares foi uma das poucas construções que escaparam do incêndio de 1631."
+      ]
     },
     {
       "id": "museus",
@@ -800,7 +840,11 @@
           "cidade#2",
           "cidade#4"
         ]
-      }
+      },
+      "mais": [
+        "O Alto da Sé ocupa o ponto mais elevado do sítio histórico e é considerado o marco de nascimento da cidade. No largo ficam a Sé, o Museu de Arte Sacra, o Observatório e a Caixa d'Água.",
+        "Do Observatório da Sé, em 1860, o astrônomo Emmanuel Liais descobriu o Cometa Olinda."
+      ]
     },
     {
       "id": "comida",
@@ -847,7 +891,11 @@
           "Onde ver o pôr do sol?",
           "Onde comprar artesanato?"
         ]
-      }
+      },
+      "mais": [
+        "A tapioca é feita com a goma, o amido da mandioca. A cartola, banana frita com queijo derretido, açúcar e canela, é Patrimônio Imaterial de Pernambuco desde 2009.",
+        "O bolo de rolo tem massa fininha enrolada com goiabada."
+      ]
     },
     {
       "id": "artesanato",
@@ -890,7 +938,11 @@
           "artesanato#2",
           "artesanato#3"
         ]
-      }
+      },
+      "mais": [
+        "Muitos artesãos trabalham ali mesmo, na calçada, entalhando e pintando as peças.",
+        "O Mercado da Ribeira, de 1693, foi ocupado por artesãos a partir dos anos 1960 e hoje tem bancas de cerâmica, renda, couro e outros produtos típicos."
+      ]
     },
     {
       "id": "como-chegar",
@@ -930,7 +982,11 @@
           "O que visitar em um dia?",
           "Qual a melhor época para ir?"
         ]
-      }
+      },
+      "mais": [
+        "Use calçado confortável: as ladeiras são íngremes e calçadas de pedra.",
+        "Para ver o principal do sítio histórico, reserve de meio dia a um dia inteiro."
+      ]
     },
     {
       "id": "clima",
@@ -1052,7 +1108,10 @@
           "fortim-de-sao-francisco",
           "farol-de-olinda"
         ]
-      }
+      },
+      "mais": [
+        "O Fortim de São Francisco, apelidado de Fortim do Queijo por causa do formato arredondado, é uma pequena fortificação do período colonial que fazia parte da defesa da costa."
+      ]
     },
     {
       "id": "numeros",
@@ -1273,7 +1332,11 @@
           "carnaval",
           "carnaval#5"
         ]
-      }
+      },
+      "mais": [
+        "O carnaval reúne mais de um milhão de pessoas e cerca de 500 grupos carnavalescos, com blocos, troças, orquestras de frevo, maracatus e bonecos gigantes.",
+        "Com tanta gente, combine um ponto de encontro com o seu grupo e leve só o necessário."
+      ]
     },
     {
       "id": "blocos",
@@ -1328,7 +1391,11 @@
           "carnaval#4",
           "carnaval#7"
         ]
-      }
+      },
+      "mais": [
+        "A Pitombeira dos Quatro Cantos foi fundada em 17 de fevereiro de 1947 por foliões do Amparo e dos Quatro Cantos, que desfilaram cantando e levando galhos de pitombeira.",
+        "O Elefante de Olinda nasceu em 12 de fevereiro de 1952, quando jovens saíram pelas ruas com um elefante de porcelana. As cores são o branco e o encarnado, e o Trote do Elefante, semanas antes do carnaval, é uma das prévias mais tradicionais."
+      ]
     },
     {
       "id": "troca",
@@ -1479,7 +1546,11 @@
           "bonecos-gigantes",
           "sede-homem-da-meia-noite"
         ]
-      }
+      },
+      "mais": [
+        "O clube foi fundado em 2 de fevereiro de 1931. O boneco mede cerca de 3,5 metros, pesa quase 50 quilos e é Patrimônio Vivo de Pernambuco desde 2006.",
+        "Durante 57 anos, ele foi carregado pela mesma pessoa, o bonequeiro Cidinho."
+      ]
     },
     {
       "id": "encontro-bonecos",
@@ -1510,7 +1581,11 @@
           "bonecos-gigantes#5",
           "bonecos-gigantes#8"
         ]
-      }
+      },
+      "mais": [
+        "A tradição dos bonecos gigantes nasceu em Belém do São Francisco (PE), em 1919, e chegou a Olinda no início dos anos 1930.",
+        "Cada boneco é carregado sobre a cabeça e os ombros de um folião, que dança frevo por baixo da estrutura."
+      ]
     },
     {
       "id": "quanto-tempo",
@@ -1779,7 +1854,11 @@
           "ladeira-da-misericordia",
           "rua-do-amparo"
         ]
-      }
+      },
+      "mais": [
+        "A Ladeira da Misericórdia tem escadarias nas laterais e sobe entre casas coloridas. No carnaval, fica tomada por blocos, orquestras de frevo e foliões.",
+        "A Rua do Amparo é conhecida como o coração cultural de Olinda, com ateliês, galerias e o Sobrado Mourisco."
+      ]
     },
     {
       "id": "casas-coloridas",
@@ -1819,7 +1898,11 @@
           "casario-rua-prudente-de-morais#2",
           "sobrado-mourisco"
         ]
-      }
+      },
+      "mais": [
+        "O casario é de tradição portuguesa, com sacadas de pedra ou de madeira, balcões com muxarabis e grandes quintais nos fundos, adaptados ao clima quente.",
+        "Um exemplo raro é o Sobrado Mourisco, na Rua do Amparo, com balcão fechado por muxarabis, treliças de influência árabe."
+      ]
     },
     {
       "id": "arredores",
@@ -1893,7 +1976,11 @@
           "cidade#1",
           "alto-da-se"
         ]
-      }
+      },
+      "mais": [
+        "As ruas da Cidade Alta não são retas: seguem as curvas das colinas, num traçado irregular de influência medieval portuguesa. Ladeiras, becos e largos se abrem de repente para o mar ou para as torres das igrejas.",
+        "Para a UNESCO, o valor de Olinda está no equilíbrio entre as construções e os jardins e quintais, e no contraste entre a riqueza das igrejas e a simplicidade do casario colorido."
+      ]
     },
     {
       "id": "outros-ritmos",
@@ -1938,7 +2025,11 @@
           "outros-ritmos#3",
           "outros-ritmos#4"
         ]
-      }
+      },
+      "mais": [
+        "Afoxé: também chamado de candomblé de rua, é um cortejo afro-brasileiro de raízes iorubás que sai no carnaval; os integrantes costumam ser ligados a terreiros de candomblé ou umbanda.",
+        "Caboclinhos: grupos vestidos de indígenas, com cocares e adornos de penas, representam cenas de caça e combate ao som de gaita, maracas, surdo e das preacas, em forma de arco e flecha. Coco: dança de roda nascida no século XVIII nos engenhos da antiga Capitania de Pernambuco."
+      ]
     },
     {
       "id": "significa-se",
@@ -2333,5 +2424,33 @@
     "eventos",
     "show",
     "shows"
+  ],
+  "pedirMais": [
+    "quero saber mais",
+    "saber mais",
+    "conte mais",
+    "conta mais",
+    "me conte mais",
+    "me conta mais",
+    "mais detalhes",
+    "mais informacoes",
+    "mais informacao",
+    "explique melhor",
+    "explica melhor",
+    "explique mais",
+    "explica mais",
+    "nao entendi",
+    "pode explicar melhor",
+    "pode explicar mais",
+    "continua",
+    "continue",
+    "fale mais",
+    "fala mais",
+    "me fala mais",
+    "e o que mais",
+    "que mais",
+    "aprofunde",
+    "aprofunda",
+    "detalhe mais"
   ]
 }

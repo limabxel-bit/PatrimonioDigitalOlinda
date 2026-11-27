@@ -90,6 +90,14 @@ export function construirBase(dados) {
     });
   }
 
+  // Roteiros de que cada lugar faz parte.
+  for (const r of roteiros.itens) {
+    for (const p of r.paradas) {
+      const e = entidades.find((x) => x.id === p.id);
+      if (e) (e.roteiros ||= []).push(r.nome);
+    }
+  }
+
   // Frases de todo o site, para a busca livre.
   const docs = [];
   const addDoc = (texto, titulo, link) => {
@@ -142,7 +150,9 @@ export function construirBase(dados) {
   ].flatMap((x) => termos(x)));
   const foraDoAssunto = (chat.foraDoAssunto?.palavras || []).map(limpar);
 
-  return { chat, entidades, docs, idf, intencoes, fora, resolverFoto, entidadePorLink, dominio, foraDoAssunto };
+  const pedirMais = (chat.pedirMais || []).map(limpar);
+
+  return { chat, entidades, docs, idf, intencoes, fora, resolverFoto, entidadePorLink, dominio, foraDoAssunto, pedirMais };
 }
 
 function acharEntidade(base, q) {
@@ -229,41 +239,104 @@ function linksDaEntidade(e) {
   return links;
 }
 
+const QUERO_MAIS = 'Quero saber mais';
+
 function sugestoesDaEntidade(e) {
-  if (e.tipo === 'patrimonio') return ['Onde fica?', 'Quando foi construída?', 'O que visitar em um dia?'];
-  if (e.tipo === 'cultura') return ['Quando é o carnaval?', 'Onde comprar artesanato?', 'Quem é o Homem da Meia-Noite?'];
-  return ['O que visitar em um dia?'];
+  if (e.tipo === 'patrimonio') return [QUERO_MAIS, 'Onde fica?', 'Quando foi construída?'];
+  if (e.tipo === 'cultura') return [QUERO_MAIS, 'Quando é o carnaval?', 'Quem é o Homem da Meia-Noite?'];
+  return [QUERO_MAIS, 'O que visitar em um dia?'];
 }
 
+/** Todas as frases da entidade, na ordem do site (sem o resumo, que é dito primeiro). */
+function frasesDaEntidade(e) {
+  return e.textos.flatMap((t) => frases(t)).filter((f) => f !== e.resumo);
+}
+
+function linhaOndeFica(e) {
+  const partes = [];
+  if (e.endereco) partes.push(`Endereço: ${e.endereco}.`);
+  if (e.roteiros?.length) partes.push(`Faz parte do roteiro ${e.roteiros.map((r) => `"${r}"`).join(' e ')}.`);
+  return partes.join(' ');
+}
+
+/**
+ * Explicação completa de um lugar ou tema: resumo, o primeiro parágrafo inteiro (ou as frases mais ligadas
+ * à pergunta), os fatos principais e onde fica. Devolve também as frases já ditas, para o "Quero saber mais".
+ */
 function respostaEntidade(base, e, q) {
   const tipo = tipoPergunta(q);
-  const paragrafos = [];
+  const todas = frasesDaEntidade(e);
+  let escolhidas;
   let lista;
+  const extras = [];
+
   if (tipo === 'onde') {
-    const local = frasesRelevantes(base, e, 'fica localizado onde alto rua largo praia perto lado colina', 2);
-    paragrafos.push(e.resumo);
-    if (local.length) paragrafos.push(...local);
-    if (e.endereco) paragrafos.push(`Endereço: ${e.endereco}.`);
-    paragrafos.push(e.temMapa ? 'Toque em "Ver no mapa" para ver a localização exata.' : 'A localização exata ainda não está no mapa do site.');
+    escolhidas = frasesRelevantes(base, e, 'fica localizado onde alto rua largo praia perto lado colina frente', 2);
+    const onde = linhaOndeFica(e);
+    if (onde) extras.push(onde);
+    extras.push(e.temMapa ? 'Toque em "Ver no mapa" para ver a localização exata.' : 'A localização exata ainda não está no mapa do site.');
   } else if (tipo === 'quando') {
-    const comAno = frasesRelevantes(base, e, q + ' ' + q, 2, (f) => /\b1[5-9]\d\d\b|\b20\d\d\b/.test(f));
-    paragrafos.push(e.resumo);
-    if (comAno.length) paragrafos.push(...comAno);
+    escolhidas = frasesRelevantes(base, e, q + ' ' + q, 3, (f) => /\b1[5-9]\d\d\b|\b20\d\d\b/.test(f));
+    if (!escolhidas.length) escolhidas = todas.slice(0, 2);
     if (e.fatos.length) lista = e.fatos.map((f) => `${f.rotulo}: ${f.valor}`);
   } else {
-    paragrafos.push(e.resumo);
-    const extra = frasesRelevantes(base, e, q, 2).filter((f) => f !== e.resumo);
-    if (extra.length) paragrafos.push(...extra);
-    else if (e.textos[0]) paragrafos.push(frases(e.textos[0]).slice(0, 2).join(' '));
-    if (e.fatos.length) lista = e.fatos.slice(0, 4).map((f) => `${f.rotulo}: ${f.valor}`);
+    // Começa pelo primeiro parágrafo inteiro, que explica o que é; junta a frase mais ligada à pergunta, se for outra.
+    const primeiro = e.textos[0] ? frases(e.textos[0]).filter((f) => f !== e.resumo) : [];
+    const relevantes = frasesRelevantes(base, e, q, 2).filter((f) => !primeiro.includes(f));
+    escolhidas = [...primeiro.slice(0, 3), ...relevantes.slice(0, 1)];
+    if (e.fatos.length) lista = e.fatos.slice(0, 5).map((f) => `${f.rotulo}: ${f.valor}`);
+    const onde = linhaOndeFica(e);
+    if (onde) extras.push(onde);
   }
+
+  const restantes = todas.filter((f) => !escolhidas.includes(f)).length + (e.curiosidade ? 1 : 0);
   return {
-    titulo: e.nome,
-    paragrafos: [...new Set(paragrafos.filter(Boolean))],
-    lista,
-    links: linksDaEntidade(e),
-    fotos: e.fotos.slice(0, 3),
-    sugestoes: sugestoesDaEntidade(e),
+    resposta: {
+      titulo: e.nome,
+      subtitulo: e.categoria || (e.tipo === 'cultura' ? 'Cultura' : e.tipo === 'roteiro' ? 'Roteiro a pé' : ''),
+      paragrafos: [...new Set([e.resumo, ...escolhidas, ...extras].filter(Boolean))],
+      lista,
+      links: linksDaEntidade(e),
+      fotos: e.fotos.slice(0, 3),
+      sugestoes: restantes ? sugestoesDaEntidade(e) : sugestoesDaEntidade(e).filter((x) => x !== QUERO_MAIS),
+    },
+    mostradas: escolhidas,
+  };
+}
+
+/** Continua a explicação de um lugar ou tema com o que ainda não foi dito. */
+function maisSobreEntidade(e, mostradas) {
+  const jaDitas = new Set(mostradas);
+  const faltam = frasesDaEntidade(e).filter((f) => !jaDitas.has(f));
+  const proximas = faltam.slice(0, 4);
+  const paragrafos = [];
+  // Junta as frases em blocos de duas, para ler melhor.
+  for (let i = 0; i < proximas.length; i += 2) paragrafos.push(proximas.slice(i, i + 2).join(' '));
+  const acabou = faltam.length <= proximas.length;
+  const curiosidadeJaDita = jaDitas.has(e.curiosidade);
+  if (acabou && e.curiosidade && !curiosidadeJaDita) paragrafos.push(`💡 Curiosidade: ${e.curiosidade}`);
+  const novasMostradas = [...mostradas, ...proximas, ...(acabou && e.curiosidade ? [e.curiosidade] : [])];
+  if (!paragrafos.length) {
+    return {
+      resposta: {
+        titulo: e.nome,
+        paragrafos: [`Isso é tudo o que o site tem sobre ${e.nome} por enquanto. Na página você encontra também as fotos e as fontes.`],
+        links: linksDaEntidade(e),
+        sugestoes: ['O que visitar em um dia?', 'Quais são as igrejas?', 'Quando é o carnaval?'],
+      },
+      mostradas: novasMostradas,
+    };
+  }
+  const aindaTem = frasesDaEntidade(e).some((f) => !novasMostradas.includes(f)) || (e.curiosidade && !novasMostradas.includes(e.curiosidade));
+  return {
+    resposta: {
+      titulo: `${e.nome} (continuação)`,
+      paragrafos,
+      links: linksDaEntidade(e),
+      fotos: e.fotos.slice(3, 5).length ? e.fotos.slice(3, 5) : [],
+      sugestoes: aindaTem ? [QUERO_MAIS, ...sugestoesDaEntidade(e).slice(1)] : sugestoesDaEntidade(e).slice(1),
+    },
+    mostradas: novasMostradas,
   };
 }
 
@@ -302,8 +375,9 @@ function eCurtaComPergunta(q) {
 
 /**
  * Responde a uma pergunta.
- * contexto: { ultimaEntidade } — para entender perguntas como "onde fica?" depois de falar de um lugar.
- * Devolve { resposta, contexto }, onde resposta = { titulo?, paragrafos, lista?, links?, sugestoes? }.
+ * contexto: { ultimaEntidade, mostradas, ultimaIntencao, maisDito } — para entender "onde fica?" ou
+ * "quero saber mais" depois de falar de um assunto.
+ * Devolve { resposta, contexto }, onde resposta = { titulo?, subtitulo?, paragrafos, lista?, links?, fotos?, sugestoes? }.
  */
 export function responder(base, pergunta, contexto = {}) {
   const q = limpar(pergunta);
@@ -312,13 +386,51 @@ export function responder(base, pergunta, contexto = {}) {
   const achado = acharEntidade(base, q);
   const intencao = acharIntencao(base, q);
   const fora = acharForaDoSite(base, q);
+  const pedeMais = base.pedirMais.some((p) => posicao(q, p) >= 0);
 
   // Assunto que não tem nada a ver com o site (futebol, piadas, política...): recusa educadamente.
   const assuntoAlheio = base.foraDoAssunto.some((p) => posicao(q, p) >= 0);
   if (assuntoAlheio && !achado && !(intencao && intencao.grupos >= 2)) {
     return { resposta: base.chat.foraDoAssunto, contexto };
   }
-  const novo = (e) => ({ ultimaEntidade: e ? e.id : contexto.ultimaEntidade });
+
+  const sobreEntidade = (e, r) => ({ resposta: r.resposta, contexto: { ultimaEntidade: e.id, mostradas: r.mostradas } });
+  const sobreIntencao = (i) => {
+    const resposta = { ...i.resposta };
+    if (i.mais?.length) resposta.sugestoes = [QUERO_MAIS, ...(i.resposta.sugestoes || [])].slice(0, 3);
+    return { resposta, contexto: { ultimaIntencao: i.id, ultimaEntidade: contexto.ultimaEntidade } };
+  };
+
+  // "Quero saber mais", "explique melhor": continua o último assunto.
+  const outraPergunta = intencao && intencao.intencao.id !== contexto.ultimaIntencao && !intencao.intencao.curta;
+  if (pedeMais && (!achado || achado.entidade.id === contexto.ultimaEntidade) && !outraPergunta) {
+    if (contexto.ultimaIntencao) {
+      const i = base.intencoes.find((x) => x.id === contexto.ultimaIntencao);
+      if (i?.mais?.length && !contexto.maisDito) {
+        return {
+          resposta: { paragrafos: i.mais, links: i.resposta.links, fotos: [], sugestoes: i.resposta.sugestoes },
+          contexto: { ...contexto, maisDito: true },
+        };
+      }
+      if (i) {
+        return {
+          resposta: {
+            paragrafos: ['Isso é o que o site traz sobre esse assunto. Os links abaixo levam às páginas com mais detalhes e fotos.'],
+            links: i.resposta.links, sugestoes: ['O que visitar em um dia?', 'Quais são as igrejas?', 'Quando é o carnaval?'],
+          },
+          contexto,
+        };
+      }
+    }
+    const e = base.entidades.find((x) => x.id === contexto.ultimaEntidade);
+    if (e) return sobreEntidade(e, maisSobreEntidade(e, contexto.mostradas || []));
+    if (!achado) {
+      return {
+        resposta: { paragrafos: ['Claro! Sobre o que você quer saber mais? Pode ser uma igreja, uma rua, o carnaval, os bonecos gigantes ou a história da cidade.'], sugestoes: base.chat.sugestoesIniciais.slice(0, 3) },
+        contexto,
+      };
+    }
+  }
 
   // Informação prática que o site não tem (horários, preços...).
   if (fora && !(intencao && intencao.grupos >= 2)) {
@@ -331,22 +443,25 @@ export function responder(base, pergunta, contexto = {}) {
         paragrafos, links: [...(e ? linksDaEntidade(e) : []), ...f.links],
         fotos: e ? e.fotos.slice(0, 1) : [], sugestoes: ['O que visitar em um dia?', 'Dicas para visitar'],
       },
-      contexto: novo(e),
+      contexto: e ? { ultimaEntidade: e.id, mostradas: [] } : contexto,
     };
   }
 
   // Pergunta frequente bem específica (ex.: "quando é o carnaval") vence o nome do lugar.
-  if (intencao && intencao.grupos >= 2) return { resposta: intencao.intencao.resposta, contexto: novo(null) };
+  if (intencao && intencao.grupos >= 2) return sobreIntencao(intencao.intencao);
 
-  if (achado) return { resposta: respostaEntidade(base, achado.entidade, q), contexto: novo(achado.entidade) };
+  if (achado) return sobreEntidade(achado.entidade, respostaEntidade(base, achado.entidade, q));
 
   // "Onde fica?" logo depois de falar de um lugar.
   if (contexto.ultimaEntidade && eCurtaComPergunta(q) && !intencao) {
     const e = base.entidades.find((x) => x.id === contexto.ultimaEntidade);
-    if (e) return { resposta: respostaEntidade(base, e, q), contexto };
+    if (e) {
+      const r = respostaEntidade(base, e, q);
+      return { resposta: r.resposta, contexto: { ultimaEntidade: e.id, mostradas: [...new Set([...(contexto.mostradas || []), ...r.mostradas])] } };
+    }
   }
 
-  if (intencao) return { resposta: intencao.intencao.resposta, contexto: novo(null) };
+  if (intencao) return sobreIntencao(intencao.intencao);
 
   const livre = buscaLivre(base, q);
   if (livre) return { resposta: livre, contexto };

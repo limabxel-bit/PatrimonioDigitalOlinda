@@ -22,6 +22,7 @@ async function obterBase() {
 function htmlResposta(r) {
   const partes = [];
   if (r.titulo) partes.push(`<strong class="chat-titulo">${esc(r.titulo)}</strong>`);
+  if (r.subtitulo) partes.push(`<small class="chat-subtitulo">${esc(r.subtitulo)}</small>`);
   if (r.fotos?.length) {
     partes.push(`<div class="chat-fotos fotos-${Math.min(r.fotos.length, 3)}">${r.fotos.slice(0, 3).map((f, i) => `
       <button type="button" class="chat-foto" data-indice="${i}" aria-label="Ampliar foto: ${esc(f.legenda || '')}">
@@ -51,7 +52,8 @@ function adicionar(quem, html) {
 function mostrarSugestoes(lista, { ultimaPergunta = '', rolar = true } = {}) {
   mensagens.querySelector('.chat-sugestoes')?.remove();
   const igual = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
-  const opcoes = (lista || []).filter((s) => !igual(s, ultimaPergunta));
+  // Não repete a pergunta que acabou de ser feita, exceto "Quero saber mais", que continua a explicação.
+  const opcoes = (lista || []).filter((s) => igual(s, 'Quero saber mais') || !igual(s, ultimaPergunta));
   if (!opcoes.length) return;
   const div = document.createElement('div');
   div.className = 'chat-sugestoes';
