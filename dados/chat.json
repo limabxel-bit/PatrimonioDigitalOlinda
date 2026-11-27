@@ -56,10 +56,10 @@
         "custo",
         "ingresso",
         "ingressos",
+        "entrada",
         "pagar",
         "pago",
-        "paga",
-        "entrada"
+        "paga"
       ],
       "hospedagem": [
         "hotel",
@@ -110,6 +110,23 @@
         "banheiro",
         "banheiros",
         "sanitario"
+      ],
+      "serviços": [
+        "cartao",
+        "credito",
+        "debito",
+        "pix",
+        "dinheiro",
+        "caixa eletronico",
+        "banco",
+        "wifi",
+        "wi fi",
+        "internet",
+        "farmacia",
+        "hospital",
+        "medico",
+        "upa",
+        "posto de saude"
       ]
     },
     "paragrafos": [
@@ -255,7 +272,6 @@
         [
           "visitar",
           "conhecer",
-          "fazer",
           "passear",
           "passeio",
           "imperdivel",
@@ -269,10 +285,11 @@
           "roteiros",
           "um dia",
           "dia inteiro",
-          "manha",
-          "tarde",
           "o que ver",
-          "onde ir"
+          "onde ir",
+          "o que fazer",
+          "fazer em olinda",
+          "fazer na cidade"
         ]
       ],
       "resposta": {
@@ -400,6 +417,11 @@
           "por que se chama",
           "por que o nome",
           "porque o nome"
+        ],
+        [
+          "olinda",
+          "cidade",
+          "nome"
         ]
       ],
       "resposta": {
@@ -650,13 +672,22 @@
           "gastronomia",
           "lanche",
           "prato tipico",
-          "comida tipica"
+          "comida tipica",
+          "bolo de rolo",
+          "cartola",
+          "doce",
+          "doces",
+          "sobremesa",
+          "tipico",
+          "tipica",
+          "tipicos"
         ]
       ],
       "resposta": {
         "paragrafos": [
           "A tapioca é um dos símbolos de Olinda. No Alto da Sé, as tapioqueiras preparam na hora tapiocas doces e salgadas, com coco, queijo coalho, carne de sol e muito mais.",
-          "Restaurantes específicos eu não indico, mas na Rua do Amparo e no sítio histórico há várias opções."
+          "Prove também dois doces típicos de Pernambuco: o bolo de rolo, de massa fininha enrolada com goiabada, e a cartola, banana frita com queijo derretido, açúcar e canela.",
+          "Restaurantes específicos eu não indico, mas no sítio histórico há várias opções."
         ],
         "links": [
           {
@@ -733,7 +764,7 @@
       ],
       "resposta": {
         "paragrafos": [
-          "O sítio histórico de Olinda fica a cerca de 6 km do centro do Recife e tem linhas de ônibus integradas ao sistema metropolitano (Grande Recife).",
+          "O sítio histórico de Olinda fica a cerca de 6 km do centro do Recife e tem linhas de ônibus integradas ao sistema metropolitano (Grande Recife). O aeroporto da região fica no Recife.",
           "Para horários e linhas atualizadas, consulte o Grande Recife Consórcio de Transporte ou a Prefeitura."
         ],
         "links": [
@@ -757,7 +788,6 @@
       "grupos": [
         [
           "clima",
-          "tempo",
           "chuva",
           "chove",
           "calor",
@@ -766,7 +796,10 @@
           "melhor mes",
           "quando ir",
           "estacao",
-          "sol"
+          "sol",
+          "previsao do tempo",
+          "como e o tempo",
+          "tempo faz"
         ]
       ],
       "resposta": {
@@ -1022,6 +1055,688 @@
           }
         ]
       }
+    },
+    {
+      "id": "carnaval-gratis",
+      "grupos": [
+        [
+          "carnaval",
+          "folia",
+          "bloco",
+          "blocos"
+        ],
+        [
+          "pago",
+          "paga",
+          "pagar",
+          "gratis",
+          "gratuito",
+          "gratuita",
+          "ingresso",
+          "ingressos",
+          "abada",
+          "custa",
+          "cobrado",
+          "cobra",
+          "entrada"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O carnaval de Olinda é de rua e gratuito: não precisa de ingresso nem abadá para acompanhar os blocos nas ladeiras.",
+          "Algumas agremiações vendem camisas, que ajudam a pagar os custos do desfile, mas ninguém precisa delas para brincar."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          }
+        ],
+        "sugestoes": [
+          "Quando é o carnaval?",
+          "Quais são os blocos mais famosos?"
+        ]
+      }
+    },
+    {
+      "id": "blocos",
+      "grupos": [
+        [
+          "blocos",
+          "bloco",
+          "agremiacao",
+          "agremiacoes",
+          "clubes",
+          "orquestra",
+          "orquestras"
+        ],
+        [
+          "famosos",
+          "famoso",
+          "principais",
+          "tradicionais",
+          "tradicional",
+          "antigo",
+          "antigos",
+          "melhores",
+          "quais",
+          "conhecidos",
+          "o que e",
+          "o que sao"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Alguns dos blocos e troças mais tradicionais do carnaval de Olinda:"
+        ],
+        "lista": [
+          "O Homem da Meia-Noite (1931): abre o carnaval à meia-noite do sábado de Zé Pereira",
+          "Cariri Olindense (desde 1921): recebe a chave da cidade do Homem da Meia-Noite",
+          "Pitombeira dos Quatro Cantos (1947)",
+          "Elefante de Olinda (1952): o hino \"Olinda nº 2\" é quase um hino da cidade",
+          "Eu Acho É Pouco, Bacalhau do Batata e Enquanto Isso na Sala da Justiça (o dos super-heróis)"
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          }
+        ],
+        "sugestoes": [
+          "Quando sai o Homem da Meia-Noite?",
+          "O carnaval é pago?"
+        ]
+      }
+    },
+    {
+      "id": "troca",
+      "grupos": [
+        [
+          "troca",
+          "trocas"
+        ],
+        [
+          "o que e",
+          "o que sao",
+          "significa",
+          "que e"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Troça é uma agremiação de carnaval, geralmente menor e mais brincalhona que um clube. Sai pelas ruas com estandarte e orquestra de frevo. A Pitombeira dos Quatro Cantos e o Cariri Olindense são troças famosas de Olinda."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          },
+          {
+            "texto": "Pequeno glossário",
+            "url": "#/cidade/glossario"
+          }
+        ]
+      }
+    },
+    {
+      "id": "elefante",
+      "grupos": [
+        [
+          "elefante"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Elefante de Olinda é um dos blocos de frevo mais queridos da cidade. Foi fundado em 12 de fevereiro de 1952, depois que um grupo de jovens saiu pelas ruas com um elefante de porcelana. As cores são o branco e o encarnado (vermelho).",
+          "O hino do bloco, \"Olinda nº 2\", de Cláudio Nigro e Clóvis Pereira, é um dos frevos mais tocados de Pernambuco e é quase um hino de Olinda. O Trote do Elefante, semanas antes do carnaval, é uma das prévias mais tradicionais."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          }
+        ],
+        "sugestoes": [
+          "O que é a Pitombeira?",
+          "Quais são os blocos mais famosos?"
+        ]
+      }
+    },
+    {
+      "id": "pitombeira",
+      "grupos": [
+        [
+          "pitombeira"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "A Pitombeira dos Quatro Cantos é uma das troças mais famosas do carnaval de Olinda. Foi fundada em 17 de fevereiro de 1947 por foliões do Amparo e dos Quatro Cantos, que desfilaram cantando e levando galhos de pitombeira. O hino da Pitombeira está entre os mais cantados no carnaval."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          },
+          {
+            "texto": "Quatro Cantos",
+            "url": "#/patrimonio/quatro-cantos"
+          }
+        ],
+        "sugestoes": [
+          "O que é o Elefante de Olinda?",
+          "Quais são os blocos mais famosos?"
+        ]
+      }
+    },
+    {
+      "id": "cariri",
+      "grupos": [
+        [
+          "cariri",
+          "velho do cariri"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Cariri Olindense é uma troça que, desde 1921, abria o carnaval de Olinda: o Velho do Cariri descia as ladeiras montado num jumento, às 4 da manhã. Desde 1932, depois do desfile do Homem da Meia-Noite, o Cariri recebe dele a chave simbólica do carnaval e segue a tradição de abrir a festa."
+        ],
+        "links": [
+          {
+            "texto": "Carnaval de Olinda",
+            "url": "#/cultura/carnaval"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meia-noite-quando",
+      "grupos": [
+        [
+          "meia noite"
+        ],
+        [
+          "quando",
+          "que horas",
+          "hora",
+          "horas",
+          "horario",
+          "sai",
+          "saida",
+          "que dia",
+          "dia",
+          "abre"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Homem da Meia-Noite sai, como diz o nome, à meia-noite do sábado de Zé Pereira para o domingo de carnaval, e com isso abre o carnaval de Olinda. Depois do desfile, entrega a chave da cidade ao Cariri Olindense.",
+          "A sede do clube fica em frente à Igreja do Rosário dos Homens Pretos."
+        ],
+        "links": [
+          {
+            "texto": "Bonecos gigantes",
+            "url": "#/cultura/bonecos-gigantes"
+          },
+          {
+            "texto": "Igreja do Rosário",
+            "url": "#/patrimonio/igreja-do-rosario-dos-pretos"
+          }
+        ],
+        "sugestoes": [
+          "Quem é a Mulher do Dia?",
+          "O que é o Encontro dos Bonecos?"
+        ]
+      }
+    },
+    {
+      "id": "encontro-bonecos",
+      "grupos": [
+        [
+          "encontro dos bonecos",
+          "encontro de bonecos",
+          "desfile dos bonecos",
+          "corrida de bonecos"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Encontro dos Bonecos Gigantes acontece na terça-feira de carnaval: dezenas de bonecos (em 2011 foram mais de 100) desfilam juntos pelas ladeiras, acompanhados por orquestras de frevo e uma multidão de foliões."
+        ],
+        "links": [
+          {
+            "texto": "Bonecos gigantes",
+            "url": "#/cultura/bonecos-gigantes"
+          }
+        ],
+        "sugestoes": [
+          "Quando sai o Homem da Meia-Noite?",
+          "Onde ficam os bonecos fora do carnaval?"
+        ]
+      }
+    },
+    {
+      "id": "quanto-tempo",
+      "grupos": [
+        [
+          "quanto tempo",
+          "quantos dias",
+          "quantas horas",
+          "tempo preciso",
+          "tempo leva",
+          "tempo para conhecer",
+          "tempo pra conhecer",
+          "da para conhecer em",
+          "um dia e suficiente",
+          "meio dia"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Para ver o principal do sítio histórico, reserve de meio dia a um dia inteiro. Cada roteiro a pé do site leva de 1h30 a 2h30.",
+          "Se puder, vá em dois períodos: de manhã para as igrejas e museus, e no fim da tarde para o pôr do sol e a tapioca no Alto da Sé."
+        ],
+        "links": [
+          {
+            "texto": "Ver os roteiros",
+            "url": "#/roteiros"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Onde ver o pôr do sol?"
+        ]
+      }
+    },
+    {
+      "id": "vale-a-pena",
+      "grupos": [
+        [
+          "vale a pena",
+          "compensa",
+          "por que visitar",
+          "porque visitar",
+          "por que ir",
+          "vale ir",
+          "e bonito",
+          "e bonita",
+          "e legal"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Vale muito! Olinda tem um dos conjuntos históricos mais completos do Brasil, Patrimônio Mundial da UNESCO desde 1982: igrejas e conventos dos séculos XVI a XVIII, casario colorido, ladeiras com vista para o mar e uma cultura popular fortíssima, com frevo, maracatu e bonecos gigantes.",
+          "E fica a apenas 6 km do Recife."
+        ],
+        "links": [
+          {
+            "texto": "A cidade",
+            "url": "#/cidade"
+          },
+          {
+            "texto": "Destaques",
+            "url": "#/patrimonio"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Quanto tempo preciso para conhecer?"
+        ]
+      }
+    },
+    {
+      "id": "noite",
+      "grupos": [
+        [
+          "noite",
+          "noturna",
+          "noturno",
+          "musica ao vivo",
+          "show",
+          "shows",
+          "balada",
+          "festa",
+          "festas",
+          "bar",
+          "bares",
+          "barzinho",
+          "sair a noite",
+          "a noite",
+          "o que fazer a noite",
+          "fazer a noite",
+          "de noite"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O sítio histórico tem vida cultural o ano todo: rodas de samba, maracatus, afoxés, música ao vivo e feirinhas, além de bares e restaurantes culturais. No carnaval e nas prévias, a festa toma as ladeiras dia e noite.",
+          "A programação muda bastante. Para saber o que vai acontecer nos dias da sua visita, consulte a agenda da Prefeitura de Olinda."
+        ],
+        "links": [
+          {
+            "texto": "Calendário da cidade",
+            "url": "#/cidade/calendario"
+          },
+          {
+            "texto": "Prefeitura de Olinda",
+            "url": "https://www.olinda.pe.gov.br"
+          }
+        ],
+        "sugestoes": [
+          "Quando é o carnaval?",
+          "O que é afoxé?"
+        ]
+      }
+    },
+    {
+      "id": "acessibilidade",
+      "grupos": [
+        [
+          "acessibilidade",
+          "acessivel",
+          "cadeirante",
+          "cadeira de rodas",
+          "mobilidade",
+          "deficiencia",
+          "deficiente",
+          "pcd",
+          "muleta",
+          "andador"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O sítio histórico fica sobre colinas: as ladeiras são íngremes e calçadas de pedra irregular, o que pode dificultar a vida de quem usa cadeira de rodas ou tem mobilidade reduzida. Muitas igrejas têm degraus na entrada.",
+          "Antes de ir, procure a Prefeitura de Olinda para saber sobre acessibilidade e transporte até os pontos mais altos, como o Alto da Sé."
+        ],
+        "links": [
+          {
+            "texto": "Prefeitura de Olinda",
+            "url": "https://www.olinda.pe.gov.br"
+          }
+        ],
+        "sugestoes": [
+          "Dicas para visitar"
+        ]
+      }
+    },
+    {
+      "id": "criancas-idosos",
+      "grupos": [
+        [
+          "crianca",
+          "criancas",
+          "filho",
+          "filhos",
+          "bebe",
+          "bebes",
+          "idoso",
+          "idosos",
+          "idosa",
+          "terceira idade",
+          "familia",
+          "carrinho"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Olinda é um ótimo passeio em família, mas vá com calma: as ladeiras cansam, e o sol é forte. Prefira a manhã ou o fim da tarde, leve água, protetor solar e chapéu, e faça pausas nas igrejas e nos mirantes.",
+          "Carrinho de bebê sofre no calçamento de pedra. No carnaval, as ladeiras ficam muito cheias; com crianças pequenas ou idosos, prefira horários e lugares mais tranquilos, como o Encontro dos Bonecos visto de longe."
+        ],
+        "links": [
+          {
+            "texto": "Dicas para visitar",
+            "url": "#/cidade/visitar"
+          },
+          {
+            "texto": "Para escolas",
+            "url": "#/escolas"
+          }
+        ],
+        "sugestoes": [
+          "Quanto tempo preciso para conhecer?",
+          "Onde comer tapioca?"
+        ]
+      }
+    },
+    {
+      "id": "guia",
+      "grupos": [
+        [
+          "guia turistico",
+          "guias turisticos",
+          "guia de turismo",
+          "guia local",
+          "guias",
+          "guia credenciado",
+          "contratar guia",
+          "visita guiada",
+          "tour"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Eu sou uma guia virtual e posso ajudar com os roteiros do site. Para contratar um guia de turismo credenciado, procure o atendimento ao turista da Prefeitura de Olinda."
+        ],
+        "links": [
+          {
+            "texto": "Ver os roteiros",
+            "url": "#/roteiros"
+          },
+          {
+            "texto": "Prefeitura de Olinda",
+            "url": "https://www.olinda.pe.gov.br"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ladeira-famosa",
+      "grupos": [
+        [
+          "ladeira",
+          "ladeiras"
+        ],
+        [
+          "famosa",
+          "famosas",
+          "principal",
+          "principais",
+          "conhecida",
+          "mais bonita",
+          "qual",
+          "quais",
+          "melhores"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "A ladeira mais famosa é a Ladeira da Misericórdia, íngreme e calçada de pedra, que sobe até a Igreja da Misericórdia, perto do Alto da Sé. Também são muito conhecidas a Rua do Amparo, com seu casario e ateliês, a Rua Prudente de Morais e os Quatro Cantos."
+        ],
+        "links": [
+          {
+            "texto": "Ladeira da Misericórdia",
+            "url": "#/patrimonio/ladeira-da-misericordia"
+          },
+          {
+            "texto": "Ladeiras e ruas",
+            "url": "#/patrimonio?tipo=ladeiras"
+          }
+        ]
+      }
+    },
+    {
+      "id": "casas-coloridas",
+      "grupos": [
+        [
+          "casas",
+          "casa",
+          "casario",
+          "fachadas",
+          "fachada"
+        ],
+        [
+          "coloridas",
+          "colorida",
+          "cores",
+          "cor",
+          "pintadas"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O casario de Olinda é de tradição portuguesa, com fachadas coladas umas nas outras, sacadas e grandes quintais. Ao longo dos séculos, muitas fachadas ganharam platibandas e ornamentos, e as cores fortes (amarelo, azul, vermelho, verde, rosa) viraram a marca da cidade.",
+          "A UNESCO destaca justamente o contraste entre a riqueza das igrejas e a simplicidade do casario pintado de cores vivas."
+        ],
+        "links": [
+          {
+            "texto": "Casas, ruas e quintais",
+            "url": "#/cidade/arquitetura"
+          },
+          {
+            "texto": "Casarios",
+            "url": "#/patrimonio?tipo=casarios"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arredores",
+      "grupos": [
+        [
+          "recife antigo",
+          "marco zero",
+          "porto de galinhas",
+          "itamaraca",
+          "boa viagem",
+          "fernando de noronha",
+          "caruaru",
+          "joao pessoa",
+          "maragogi",
+          "igarassu",
+          "paulista",
+          "jaboatao",
+          "outras cidades",
+          "perto de olinda",
+          "proximo de olinda",
+          "arredores"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Eu sou a guia de Olinda e só conheço o que está neste site. Sobre outras cidades e passeios fora de Olinda, procure os serviços de turismo do Recife e de Pernambuco.",
+          "O que posso dizer é que o Recife fica a 6 km e dá para combinar as duas cidades no mesmo dia."
+        ],
+        "links": [
+          {
+            "texto": "Como chegar",
+            "url": "#/cidade/visitar"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?"
+        ]
+      }
+    },
+    {
+      "id": "sitio-historico",
+      "grupos": [
+        [
+          "sitio historico",
+          "centro historico",
+          "cidade alta",
+          "parte antiga",
+          "cidade velha"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "O Sítio Histórico, também chamado de Cidade Alta, é a parte antiga de Olinda, sobre as colinas, onde ficam as igrejas, os conventos, o casario colorido e as ladeiras. Quase um terço do município é tombado.",
+          "É Monumento Nacional desde 1980 e Patrimônio Mundial da UNESCO desde 1982, com 190,9 hectares protegidos."
+        ],
+        "links": [
+          {
+            "texto": "O Sítio Histórico",
+            "url": "#/cidade/sitio-historico"
+          },
+          {
+            "texto": "Abrir o mapa",
+            "url": "#/mapa"
+          }
+        ],
+        "sugestoes": [
+          "O que visitar em um dia?",
+          "Quais são as igrejas?"
+        ]
+      }
+    },
+    {
+      "id": "outros-ritmos",
+      "grupos": [
+        [
+          "afoxe",
+          "afoxes",
+          "caboclinho",
+          "caboclinhos",
+          "coco",
+          "coco de roda",
+          "ciranda",
+          "cirandas",
+          "ritmo",
+          "ritmos",
+          "danca",
+          "dancas"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Além do frevo e do maracatu, aparecem em Olinda outras manifestações pernambucanas:"
+        ],
+        "lista": [
+          "Afoxé: cortejo afro-brasileiro de raízes iorubás, o \"candomblé de rua\"",
+          "Caboclinhos: grupos vestidos de indígenas, com cocares de penas, que representam cenas de caça e combate",
+          "Coco: dança de roda com canto e poesia, nascida nos engenhos do Nordeste",
+          "Ciranda: dança de roda; Lia de Itamaracá é uma grande cirandeira"
+        ],
+        "links": [
+          {
+            "texto": "Afoxé, caboclinhos, coco e ciranda",
+            "url": "#/cultura/outros-ritmos"
+          }
+        ],
+        "sugestoes": [
+          "O que é frevo?",
+          "O que é maracatu?"
+        ]
+      }
+    },
+    {
+      "id": "significa-se",
+      "grupos": [
+        [
+          "significa se",
+          "significado de se",
+          "quer dizer se",
+          "o que e uma se",
+          "por que se chama se",
+          "por que se chama sé"
+        ]
+      ],
+      "resposta": {
+        "paragrafos": [
+          "Sé é a igreja principal de uma diocese, onde fica a cadeira (em latim, \"sedes\") do bispo. A de Olinda é a Catedral de São Salvador do Mundo, que virou sé em 1676, quando foi criado o bispado de Olinda."
+        ],
+        "links": [
+          {
+            "texto": "Sé de Olinda",
+            "url": "#/patrimonio/se-de-olinda"
+          },
+          {
+            "texto": "Pequeno glossário",
+            "url": "#/cidade/glossario"
+          }
+        ]
+      }
     }
   ],
   "apelidos": {
@@ -1161,8 +1876,7 @@
       "homem da meia noite",
       "meia noite",
       "mulher do dia",
-      "menino da tarde",
-      "encontro dos bonecos"
+      "menino da tarde"
     ],
     "frevo": [
       "frevo",
@@ -1190,6 +1904,7 @@
       "mural",
       "murais",
       "arte de rua"
-    ]
+    ],
+    "outros-ritmos": []
   }
 }

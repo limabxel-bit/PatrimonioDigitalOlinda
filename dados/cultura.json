@@ -5,9 +5,11 @@
       "nome": "Carnaval de Olinda",
       "resumo": "Carnaval de rua, gratuito, que toma conta das ladeiras.",
       "texto": [
-        "O carnaval de Olinda é feito na rua e de graça: blocos, troças, clubes, orquestras de frevo, maracatus e bonecos gigantes sobem e descem as ladeiras do sítio histórico.",
+        "O carnaval de Olinda é feito na rua e de graça: blocos, troças, clubes, orquestras de frevo, maracatus e bonecos gigantes sobem e descem as ladeiras do sítio histórico. Reúne mais de um milhão de pessoas e cerca de 500 grupos carnavalescos.",
         "A festa oficial vai do sábado de Zé Pereira à Quarta-feira de Cinzas, mas as prévias animam as ruas durante semanas antes. Muita gente vai fantasiada, com críticas bem-humoradas, personagens de filmes ou roupas improvisadas.",
-        "Os pontos mais cheios são os Quatro Cantos, a Rua do Amparo, a Ladeira da Misericórdia e o Alto da Sé."
+        "Quem abre o carnaval é o Homem da Meia-Noite, que sai à meia-noite do sábado de Zé Pereira para o domingo. Depois do desfile, ele entrega a chave da cidade ao Cariri Olindense, troça que desde 1921 abria a festa com o Velho do Cariri descendo as ladeiras num jumento, às 4 da manhã.",
+        "Entre os blocos e troças mais tradicionais estão a Pitombeira dos Quatro Cantos, fundada em 1947 por foliões do Amparo e dos Quatro Cantos, e o Elefante de Olinda, fundado em 1952, cujo hino \"Olinda nº 2\" é quase um hino da cidade. O Trote do Elefante, semanas antes do carnaval, é uma das prévias mais tradicionais. Também desfilam o Cariri Olindense, o Eu Acho É Pouco, o Bacalhau do Batata e o Enquanto Isso na Sala da Justiça, famoso pelos foliões fantasiados de super-heróis.",
+        "Os pontos mais cheios são os Quatro Cantos, a Rua do Amparo, a Ladeira da Misericórdia, o Alto da Sé e a frente da Prefeitura, onde se concentram muitos blocos e troças."
       ],
       "fotos": [
         {
@@ -71,6 +73,36 @@
         {
           "titulo": "Carnaval de Olinda (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        },
+        {
+          "titulo": "O Homem da Meia-Noite (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/O_Homem_da_Meia-Noite"
+        },
+        {
+          "titulo": "Elefante de Olinda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Elefante_de_Olinda"
+        },
+        {
+          "titulo": "Pitombeira dos Quatro Cantos (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Pitombeira_dos_Quatro_Cantos"
+        }
+      ],
+      "fatos": [
+        {
+          "rotulo": "Público",
+          "valor": "Mais de um milhão de pessoas"
+        },
+        {
+          "rotulo": "Agremiações",
+          "valor": "Cerca de 500 grupos carnavalescos"
+        },
+        {
+          "rotulo": "Quanto custa",
+          "valor": "Nada: é um carnaval de rua, gratuito"
+        },
+        {
+          "rotulo": "Abertura",
+          "valor": "O Homem da Meia-Noite, à meia-noite do sábado de Zé Pereira"
         }
       ]
     },
@@ -79,6 +111,14 @@
       "nome": "Frevo",
       "resumo": "Música e dança pernambucanas, patrimônio imaterial da humanidade.",
       "fatos": [
+        {
+          "rotulo": "Origem",
+          "valor": "Pernambuco, fim do século XIX"
+        },
+        {
+          "rotulo": "Tipos",
+          "valor": "Frevo de rua, frevo-canção e frevo de bloco"
+        },
         {
           "rotulo": "IPHAN",
           "valor": "Patrimônio Cultural Imaterial do Brasil (2007)"
@@ -89,8 +129,10 @@
         }
       ],
       "texto": [
-        "O frevo nasceu no fim do século XIX nas ruas do Recife e de Olinda, misturando marchas, maxixe e os movimentos da capoeira. A palavra vem de \"ferver\": a música é rápida e a dança, cheia de saltos e passos acrobáticos.",
-        "Os passistas dançam com pequenas sombrinhas coloridas. As orquestras de metais e percussão acompanham os blocos pelas ladeiras."
+        "O frevo nasceu em Pernambuco no fim do século XIX. A música mistura marcha, maxixe, dobrado e polca, e a dança foi influenciada pela capoeira: os capoeiristas iam à frente dos blocos, e os passos acrobáticos vêm daí.",
+        "O nome vem de \"ferver\" (o povo dizia \"frever\"): efervescência, agitação, o vai e vem da multidão no carnaval. Um dos primeiros registros impressos da palavra é de 9 de fevereiro de 1907, num jornal do Recife.",
+        "Desde a década de 1930 se fala em três tipos de frevo: o frevo de rua, só instrumental, tocado por orquestras de metais; o frevo-canção, que tem letra; e o frevo de bloco, tocado por orquestras de pau e corda, com violões, cavaquinhos e flautas.",
+        "Os passistas dançam com pequenas sombrinhas coloridas. As orquestras acompanham os blocos pelas ladeiras de Olinda."
       ],
       "fotos": [
         {
@@ -117,9 +159,10 @@
       "nome": "Maracatu",
       "resumo": "Cortejos de origem afro-brasileira, com batuque, reis, rainhas e caboclos de lança.",
       "texto": [
-        "O maracatu nação (de baque virado) tem raízes nas coroações de reis e rainhas negros do período colonial. O cortejo leva rei, rainha, damas do paço com a boneca calunga e um batuque forte de alfaias, caixas e gonguês.",
-        "O maracatu rural (de baque solto) vem da Zona da Mata de Pernambuco e é conhecido pelos caboclos de lança, com golas bordadas e cabeleiras coloridas.",
-        "Os dois tipos foram registrados pelo IPHAN como patrimônio cultural imaterial do Brasil."
+        "O maracatu é ritmo, dança e ritual de origem pernambucana. Há dois tipos, conforme o \"baque\" (a batida).",
+        "O maracatu nação, de baque virado, tem raízes nas coroações de reis e rainhas negros do período colonial e é considerado o ritmo afro-brasileiro mais antigo. O cortejo leva rei, rainha, damas do paço com a boneca calunga e um batuque forte de alfaias, caixas e gonguês. É comum na região metropolitana do Recife, incluindo Olinda.",
+        "O maracatu rural, de baque solto, é típico da Zona da Mata Norte de Pernambuco, especialmente de Nazaré da Mata, e é conhecido pelos caboclos de lança, com golas bordadas e cabeleiras coloridas.",
+        "Os dois tipos foram registrados pelo IPHAN como patrimônio cultural do Brasil."
       ],
       "fotos": [
         {
@@ -162,15 +205,15 @@
         },
         {
           "rotulo": "Homem da Meia-Noite",
-          "valor": "O primeiro boneco de Olinda, criado em 1932"
+          "valor": "Clube fundado em 1931; abre o carnaval à meia-noite do sábado de Zé Pereira"
         },
         {
           "rotulo": "Mulher do Dia",
-          "valor": "Criada em 1967 para acabar com a solidão do Homem da Meia-Noite"
+          "valor": "Criada em 1967; desfila de dia no domingo de carnaval"
         },
         {
           "rotulo": "Menino da Tarde",
-          "valor": "Criado em 1974 pelo artista Silvio Botelho"
+          "valor": "Criado em 1974"
         },
         {
           "rotulo": "Encontro dos Bonecos Gigantes",
@@ -179,10 +222,11 @@
       ],
       "texto": [
         "A tradição dos bonecos gigantes nasceu em Belém do São Francisco (PE), criada em 1919 por Gumercindo Pires, e chegou a Olinda no início dos anos 1930.",
-        "O mais famoso é o Homem da Meia-Noite, de cartola, bigode fino e dente de ouro, criado em 1932. Em 1967 ganhou companhia: a Mulher do Dia. Em 1974, o artista plástico Silvio Botelho criou o Menino da Tarde. Os três viraram símbolos do carnaval olindense.",
+        "O mais famoso é o Homem da Meia-Noite, de cartola, bigode fino e dente de ouro. O clube que o leva às ruas foi fundado em 2 de fevereiro de 1931 e, desde então, abre o carnaval de Olinda: o boneco sai à meia-noite do sábado de Zé Pereira para o domingo. Ele mede cerca de 3,5 metros, pesa quase 50 quilos e é Patrimônio Vivo de Pernambuco desde 2006. A sede do clube fica em frente à Igreja do Rosário dos Homens Pretos.",
+        "Em 1967 o Homem da Meia-Noite ganhou companhia: a Mulher do Dia, que desfila de dia no domingo de carnaval. Em 1974 surgiu o Menino da Tarde e, em 1977, a Menina da Tarde. Os bonecos viraram símbolos do carnaval olindense.",
         "Hoje há bonecos que retratam de personagens da cultura popular a artistas e celebridades. Na terça-feira de carnaval, eles saem juntos no Encontro dos Bonecos Gigantes, que lota as ladeiras. Fora do carnaval, ficam expostos na Casa dos Bonecos Gigantes."
       ],
-      "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
+      "curiosidade": "Cada boneco é carregado sobre a cabeça e os ombros de um folião, que dança frevo por baixo da estrutura. O Homem da Meia-Noite, de quase 50 quilos, foi carregado pela mesma pessoa, o bonequeiro Cidinho, durante 57 anos.",
       "fotos": [
         {
           "commons": "Homem da Meia Noite (3236834622) (2).jpg",
@@ -258,6 +302,70 @@
         {
           "titulo": "Carnaval de Olinda (Wikipédia)",
           "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Olinda"
+        },
+        {
+          "titulo": "O Homem da Meia-Noite (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/O_Homem_da_Meia-Noite"
+        }
+      ]
+    },
+    {
+      "id": "outros-ritmos",
+      "nome": "Afoxé, caboclinhos, coco e ciranda",
+      "resumo": "Outras manifestações da cultura popular pernambucana que aparecem em Olinda.",
+      "texto": [
+        "Afoxé: também chamado de candomblé de rua, é um cortejo afro-brasileiro de raízes iorubás que sai no carnaval. Os integrantes costumam ser ligados a terreiros de candomblé ou umbanda. Olinda tem grupos de afoxé.",
+        "Caboclinhos: dança do carnaval pernambucano em que grupos vestidos de indígenas, com cocares e adornos de penas, representam cenas de caça e combate, ao som de gaita, maracas, surdo e das preacas, em forma de arco e flecha.",
+        "Coco: dança de roda com canto, poesia e ritmo próprios, nascida no litoral do Nordeste no século XVIII, nos engenhos da antiga Capitania de Pernambuco, da mistura de batuques africanos com bailados indígenas.",
+        "Ciranda: dança de roda com música e canto, popular em Pernambuco desde as décadas de 1960 e 1970. Uma das grandes cirandeiras é Lia de Itamaracá.",
+        "No sítio histórico de Olinda há, ao longo do ano, rodas de samba, maracatus, afoxés e música ao vivo."
+      ],
+      "fotos": [
+        {
+          "commons": "Afoxe Omô Nilê Ogunjá - 05.jpg",
+          "legenda": "Afoxé Omô Nilê Ogunjá na Rua Prudente de Morais, no carnaval",
+          "autor": "Carnaval de Olinda",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Desfile de Afoxé nas prévias do carnaval 2009 (3250698306) (2).jpg",
+          "legenda": "Desfile de afoxé nas prévias do carnaval, com o Mosteiro de São Bento ao fundo",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Caboclinho na Casa da Rabeca (3209651274).jpg",
+          "legenda": "Caboclinhos no carnaval de Olinda",
+          "autor": "Prefeitura de Olinda from Brasil",
+          "licenca": "CC BY 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "commons": "Roda de coco em Olinda, Brasil.jpg",
+          "legenda": "Roda de coco em Olinda",
+          "autor": "Anizio (Olinda) da Silva",
+          "licenca": "CC BY-SA 2.0",
+          "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Afoxé (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Afox%C3%A9_(cortejo)"
+        },
+        {
+          "titulo": "Caboclinhos (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Caboclinhos"
+        },
+        {
+          "titulo": "Coco (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Coco_(dan%C3%A7a)"
+        },
+        {
+          "titulo": "Ciranda (Wikipédia)",
+          "url": "https://pt.wikipedia.org/wiki/Ciranda"
         }
       ]
     },

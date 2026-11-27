@@ -109,10 +109,17 @@ async function navegar() {
   // Telas com seções (ex.: #/cultura/frevo) rolam até a seção pedida.
   const idAlvo = query.ir || (tela.ancoraPorId ? resto[0] : '');
   const alvo = idAlvo && main.querySelector(`#${CSS.escape(idAlvo)}`);
-  if (alvo) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  else window.scrollTo({ top: 0 });
+  if (alvo) {
+    alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // Fotos que terminam de carregar acima empurram a página: confere de novo depois.
+    setTimeout(() => {
+      if (Math.abs(alvo.getBoundingClientRect().top) > 120) alvo.scrollIntoView({ block: 'start' });
+    }, 900);
+  } else window.scrollTo({ top: 0 });
 }
 
+// O próprio site decide a rolagem (topo da página ou seção do link); o navegador não restaura a antiga.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 montarEstrutura();
 montarChat();
 window.addEventListener('hashchange', navegar);

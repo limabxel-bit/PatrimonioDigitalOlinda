@@ -20,8 +20,10 @@ const pergunta = (p, ctx) => responder(base, p, ctx);
 
 test('limpar e raiz', () => {
   assert.equal(limpar('  Quando é o CARNAVAL?!  '), 'quando e o carnaval');
-  assert.equal(raiz('igrejas'), 'igreja');
-  assert.equal(raiz('procissoes'), 'procissao');
+  assert.equal(raiz('igrejas'), raiz('igreja'));
+  assert.equal(raiz('procissoes'), raiz('procissao'));
+  assert.equal(raiz('pesa'), raiz('pesar'));
+  assert.equal(raiz('construida'), raiz('construido'));
   assert.equal(raiz('sol'), 'sol');
 });
 
@@ -32,7 +34,7 @@ const casos = [
   ['Quais os pontos turísticos?', /roteiros/i, '#/roteiros'],
   ['Quando é o carnaval?', /fevereiro ou março/, '#/cultura/carnaval'],
   ['Onde o carnaval é mais cheio?', /Quatro Cantos/, '#/cultura/carnaval'],
-  ['Quem é o Homem da Meia-Noite?', /1932/, '#/cultura/bonecos-gigantes'],
+  ['Quem é o Homem da Meia-Noite?', /1931/, '#/cultura/bonecos-gigantes'],
   ['e o menino da tarde?', /1974/, '#/cultura/bonecos-gigantes'],
   ['Onde comer tapioca?', /Alto da Sé/, '#/cidade/sabores'],
   ['Por que o nome Olinda?', /linda/, '#/cidade/nome'],
@@ -47,9 +49,38 @@ const casos = [
   ['tem praia?', /Fortim/, null],
   ['cometa', /1860/, '#/patrimonio/observatorio-alto-da-se'],
   ['o que foi a guerra dos mascates', /Mascates/, null],
-  ['quem foi o padre antônio vieira', /Vieira/, '#/patrimonio/igreja-da-graca'],
+  ['quem foi o padre antônio vieira', /Vieira.*Graça|Graça.*Vieira/, null],
   ['quantos habitantes tem olinda', /349\.976/, null],
   ['obrigado', /Por nada/, null],
+  // Conteúdo acrescentado depois: carnaval, blocos, ritmos, comidas, personagens, glossário e dicas.
+  ['quanto tempo preciso para conhecer olinda', /meio dia a um dia/, '#/roteiros'],
+  ['vale a pena ir a olinda', /UNESCO/, null],
+  ['o carnaval é pago?', /gratuito/, '#/cultura/carnaval'],
+  ['quais são os blocos mais famosos', /Pitombeira/, '#/cultura/carnaval'],
+  ['o que é o elefante de olinda', /1952/, null],
+  ['o que é a pitombeira', /1947/, null],
+  ['o que é troça', /agremiação/, null],
+  ['que horas sai o homem da meia noite', /meia-noite do sábado de Zé Pereira/, null],
+  ['o que é o encontro dos bonecos', /terça-feira de carnaval/, null],
+  ['quanto pesa um boneco gigante', /50 quilos/, null],
+  ['o que é afoxé', /candomblé de rua/, '#/cultura/outros-ritmos'],
+  ['o que é ciranda', /Lia de Itamaracá/, null],
+  ['quais os tipos de frevo', /frevo-canção/, '#/cultura/frevo'],
+  ['o que é mamulengo', /teatro de bonecos/, null],
+  ['bolo de rolo', /goiabada/, null],
+  ['tem acessibilidade para cadeirante', /cadeira de rodas/, null],
+  ['dá para ir com criança', /família/, null],
+  ['tem guia turístico', /guia de turismo/, null],
+  ['o que fazer à noite', /música ao vivo/, null],
+  ['qual a ladeira mais famosa', /Misericórdia/, '#/patrimonio/ladeira-da-misericordia'],
+  ['por que as casas são coloridas', /cores/, null],
+  ['o que é o sítio histórico', /Cidade Alta/, null],
+  ['porto de galinhas', /guia de Olinda/, null],
+  ['quem foi duarte coelho', /fundador de Olinda/, '#/cidade/personagens'],
+  ['quem foi maurício de nassau', /Nassau/, '#/cidade/personagens'],
+  ['o que significa sé', /bispo/, null],
+  ['o que é barroco', /Barroco: estilo/, '#/cidade/glossario'],
+  ['o que é platibanda', /Platibanda:/, '#/cidade/glossario'],
 ];
 
 for (const [p, esperado, link] of casos) {

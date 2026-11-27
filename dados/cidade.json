@@ -78,6 +78,23 @@
       }
     },
     {
+      "id": "personagens",
+      "titulo": "Personagens da história",
+      "cor": "#8a6bbf",
+      "lista": [
+        "Duarte Coelho (c. 1485–1554): navegador e fidalgo português, primeiro donatário da Capitania de Pernambuco e fundador de Olinda.",
+        "Maurício de Nassau (1604–1679): conde alemão-neerlandês que governou a colônia holandesa a partir do Recife, depois que Olinda foi incendiada.",
+        "Bernardo Vieira de Melo (1658–1714): sargento-mor que, em 10 de novembro de 1710, no Senado da Câmara de Olinda, fez o discurso visto como um primeiro grito pela independência.",
+        "Padre Antônio Vieira: o famoso pregador jesuíta ensinou Retórica no colégio da Igreja da Graça.",
+        "Emmanuel Liais: astrônomo francês que, em 1860, descobriu o Cometa Olinda no Observatório do Alto da Sé.",
+        "Silvio Botelho: mestre bonequeiro, um dos grandes nomes dos bonecos gigantes de Olinda."
+      ],
+      "link": {
+        "texto": "Veja a linha do tempo",
+        "url": "#/linha-do-tempo"
+      }
+    },
+    {
       "id": "sitio-historico",
       "titulo": "O Sítio Histórico",
       "cor": "#2e9e6b",
@@ -154,7 +171,8 @@
       "titulo": "Sabores e fazeres",
       "cor": "#c8553d",
       "texto": [
-        "A tapioca é um dos símbolos da cidade. No Alto da Sé, as tapioqueiras preparam na hora versões doces e salgadas, com coco, queijo coalho, carne de sol e muito mais.",
+        "A tapioca é um dos símbolos da cidade. É feita com a goma (o amido) da mandioca; no Alto da Sé, as tapioqueiras preparam na hora versões doces e salgadas, com coco, queijo coalho, carne de sol e muito mais.",
+        "Dois doces típicos de Pernambuco aparecem muito por aqui: o bolo de rolo, de massa fininha enrolada com goiabada, e a cartola, banana frita com queijo derretido, açúcar e canela, que é Patrimônio Imaterial de Pernambuco desde 2009.",
         "Olinda também é conhecida pela cerâmica, pela talha em madeira e pelos ateliês de pintores e gravadores. Nas ruas, artesãos vendem miniaturas do casario, sombrinhas de frevo e bonecos."
       ],
       "link": {
@@ -202,6 +220,36 @@
         "texto": "Escolha um roteiro a pé",
         "url": "#/roteiros"
       }
+    },
+    {
+      "id": "glossario",
+      "titulo": "Pequeno glossário",
+      "cor": "#d99a00",
+      "texto": [
+        "Palavras que aparecem muito quando se fala do patrimônio de Olinda:"
+      ],
+      "lista": [
+        "Sé: a igreja principal de uma diocese, onde fica a cadeira (a \"sé\") do bispo. Em Olinda, é a Catedral de São Salvador do Mundo.",
+        "Adro: o terreno aberto em frente ou em volta de uma igreja.",
+        "Cruzeiro: grande cruz de pedra ou madeira colocada no adro das igrejas.",
+        "Ladeira: rua muito inclinada. A Cidade Alta é cheia delas.",
+        "Casario: conjunto de casas antigas de uma rua ou de um bairro.",
+        "Sobrado: casa de dois ou mais andares.",
+        "Platibanda: mureta no alto da fachada que esconde o telhado, muitas vezes com ornamentos.",
+        "Muxarabi: treliça de madeira em janelas e balcões, de origem árabe, que deixa passar ar e luz e permite ver a rua sem ser visto.",
+        "Talha dourada: escultura em madeira coberta com folhas de ouro, usada nos altares das igrejas.",
+        "Azulejo português: ladrilho de cerâmica pintado, geralmente azul e branco, que forma painéis nas igrejas e conventos.",
+        "Barroco: estilo dos séculos XVII e XVIII, cheio de curvas, movimento e decoração dourada.",
+        "Maneirismo: estilo de transição entre o Renascimento e o Barroco, de fachadas mais simples e geométricas.",
+        "Taipa: técnica de construção com barro, usada nas primeiras capelas.",
+        "Tombamento: proteção legal de um bem histórico, que não pode ser destruído nem descaracterizado.",
+        "Irmandade: associação de fiéis leigos que cuidava de uma igreja e ajudava os seus membros.",
+        "Troça: agremiação de carnaval, geralmente menor e mais brincalhona que um clube.",
+        "Estandarte: bandeira bordada que vai à frente de um bloco ou troça.",
+        "Prévias: festas e desfiles nas semanas antes do carnaval.",
+        "Passista: dançarino de frevo.",
+        "Calunga: boneca levada pelas damas do paço no maracatu nação."
+      ]
     }
   ],
   "fotos": [
@@ -244,6 +292,22 @@
     {
       "titulo": "Prefeitura de Olinda",
       "url": "https://www.olinda.pe.gov.br"
+    },
+    {
+      "titulo": "Cartola (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Cartola_(doce)"
+    },
+    {
+      "titulo": "Bolo de rolo (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Bolo_de_rolo"
+    },
+    {
+      "titulo": "Duarte Coelho (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Duarte_Coelho"
+    },
+    {
+      "titulo": "João Maurício de Nassau (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Maur%C3%ADcio_de_Nassau"
     }
   ]
 }

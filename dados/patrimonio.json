@@ -646,7 +646,7 @@
         },
         {
           "rotulo": "Primeiro boneco",
-          "valor": "Homem da Meia-Noite, criado em 1932"
+          "valor": "Homem da Meia-Noite, que desfila desde 1931"
         },
         {
           "rotulo": "Mestre bonequeiro",
@@ -655,7 +655,7 @@
       ],
       "texto": [
         "A Casa dos Bonecos Gigantes guarda o acervo fora da folia e expõe as figuras, que retratam personagens da cultura popular, artistas e celebridades, para moradores e visitantes durante o ano todo.",
-        "Entre os mais queridos estão o Homem da Meia-Noite (1932), a Mulher do Dia (1967) e o Menino da Tarde (1974).",
+        "Entre os mais queridos estão o Homem da Meia-Noite (1931), a Mulher do Dia (1967) e o Menino da Tarde (1974).",
         "Leia mais sobre a tradição na página de Cultura."
       ],
       "curiosidade": "Cada boneco pode pesar cerca de 18 kg e é carregado sobre a cabeça de um folião, que dança frevo com a estrutura por até uma hora seguida.",
@@ -776,7 +776,8 @@
       "tipo": "monumentos",
       "resumo": "Museu dedicado ao mamulengo, o teatro popular de bonecos do Nordeste.",
       "texto": [
-        "O mamulengo é o teatro de bonecos popular de Pernambuco, com personagens que criticam e fazem rir, e diálogo direto com a plateia.",
+        "O mamulengo é o teatro de bonecos popular do Nordeste, especialmente de Pernambuco. O nome viria de \"mão molenga\": a mão mole que dá movimentos vivos ao boneco. Um ou mais bonequeiros dão voz e movimento aos personagens, em cenas cômicas ou satíricas do dia a dia, com diálogo direto com a plateia.",
+        "Praticado desde a época colonial em praças e festas religiosas, o mamulengo foi reconhecido pelo IPHAN como Patrimônio Cultural do Brasil em 2015.",
         "O museu reúne bonecos de vários mestres mamulengueiros."
       ],
       "lat": -8.01631,

@@ -22,10 +22,20 @@ export function limpar(texto) {
   return normalizar(texto).replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-/** Raiz simples para comparar singular e plural ("igrejas" -> "igreja", "museus" -> "museu"). */
+// Terminações cortadas para comparar formas da mesma palavra
+// ("igrejas" e "igreja", "pesa" e "pesar", "construída" e "construído").
+const TERMINACOES = ['amento', 'imento', 'mente', 'acao', 'icao', 'ando', 'endo', 'indo',
+  'ados', 'adas', 'idos', 'idas', 'ado', 'ada', 'ido', 'ida', 'ar', 'er', 'ir',
+  'as', 'es', 'os', 'is', 'a', 'e', 'o', 's'];
+
+/** Radical simples de uma palavra já limpa (sem acentos, minúscula). */
 export function raiz(palavra) {
   if (palavra.length <= 3) return palavra;
-  return palavra.replace(/(oes|aes)$/, 'ao').replace(/s$/, '');
+  const p = palavra.replace(/(oes|aes)$/, 'ao');
+  for (const t of TERMINACOES) {
+    if (p.endsWith(t) && p.length - t.length >= 3) return p.slice(0, -t.length);
+  }
+  return p;
 }
 
 function termos(texto) {
@@ -39,7 +49,7 @@ function posicao(textoLimpo, expressao) {
 }
 
 function frases(texto) {
-  return String(texto || '').split(/(?<=[.!?])\s+/).map((f) => f.trim()).filter(Boolean);
+  return String(texto || '').split(/(?<=[.!?])(?<![\s(][A-Za-z]\.)\s+/).map((f) => f.trim()).filter(Boolean);
 }
 
 /**
@@ -81,7 +91,12 @@ export function construirBase(dados) {
   // Frases de todo o site, para a busca livre.
   const docs = [];
   const addDoc = (texto, titulo, link) => {
-    for (const f of frases(texto)) docs.push({ texto: f, titulo, link, termos: new Set(termos(f + ' ' + titulo)) });
+    for (const f of frases(texto)) {
+      // "Termo: definição" (glossário, personagens): guarda o termo para dar prioridade a ele.
+      const [antes, depois] = f.split(/:\s/);
+      const termo = depois && antes.length <= 40 ? termos(antes.replace(/\(.*\)/, '')) : [];
+      docs.push({ texto: f, titulo, link, termos: new Set(termos(f + ' ' + titulo)), termo });
+    }
   };
   for (const e of entidades) {
     for (const t of [e.resumo, ...e.textos, e.curiosidade]) addDoc(t, e.nome, e.link);
@@ -232,13 +247,16 @@ function buscaLivre(base, q) {
       let pontos = 0;
       let achados = 0;
       for (const t of qt) if (d.termos.has(t)) { pontos += base.idf(t); achados++; }
+      // Definição do próprio termo perguntado ("o que é barroco" -> "Barroco: ...") vem primeiro.
+      if (d.termo.length && d.termo.every((t) => qt.includes(t))) pontos += 4;
       return { d, pontos, achados };
     })
     .filter((x) => x.achados > 0)
     .sort((a, b) => b.pontos - a.pontos);
   const melhor = pontuadas[0];
-  // Exige um termo pouco comum (idf alto) ou vários termos encontrados.
-  if (!melhor || melhor.pontos < 3.5) return null;
+  // Exige pontuação mínima e que a frase cubra boa parte da pergunta
+  // (evita responder "vida noturna" com uma frase qualquer sobre "vida").
+  if (!melhor || melhor.pontos < 3.5 || melhor.achados / qt.length < 0.6) return null;
   const escolhidas = [melhor];
   const segunda = pontuadas.find((x) => x.d.link !== melhor.d.link && x.pontos >= melhor.pontos * 0.8);
   if (segunda) escolhidas.push(segunda);

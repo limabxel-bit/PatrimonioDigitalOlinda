@@ -131,9 +131,9 @@
       "patrimonio": "observatorio-alto-da-se"
     },
     {
-      "ano": "1932",
+      "ano": "1931",
       "titulo": "Homem da Meia-Noite",
-      "texto": "É criado o primeiro boneco gigante de Olinda, o Homem da Meia-Noite.",
+      "texto": "Em 2 de fevereiro é fundado o clube O Homem da Meia-Noite, cujo boneco gigante passa a abrir o carnaval de Olinda.",
       "cultura": "bonecos-gigantes"
     },
     {
@@ -210,6 +210,10 @@
     {
       "titulo": "Centro Histórico de Olinda (Wikipédia)",
       "url": "https://pt.wikipedia.org/wiki/Centro_Hist%C3%B3rico_de_Olinda"
+    },
+    {
+      "titulo": "O Homem da Meia-Noite (Wikipédia)",
+      "url": "https://pt.wikipedia.org/wiki/O_Homem_da_Meia-Noite"
     }
   ]
 }
